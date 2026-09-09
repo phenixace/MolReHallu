@@ -39,6 +39,7 @@ tree; they are simply not shipped.
 | R5 region attention + draft-copy | `R5_region_attention` | `raw/region_<model>.json` (`region_attr`) |
 | R5 per-token heatmap examples | `R5_token_examples` | terminal — the sheet is the per-token data; the rendered heatmap bundle is an intermediate and is not shipped |
 | Fig 4a,c causal perturbation | `Fig4_attention_perturbation` | `raw/region_<model>.json` (`perturb`, `matched`) |
+| Fig 4d paired input-versus-trace flips | computed directly by `figures/fig4_data.py` | `raw/drift_<model>.json` (`per_example`, `wrong_input_dperf`, `all_wrong_cot_dperf`) |
 
 Every sheet in the first eight rows above has been **recomputed from `raw/` and matches the shipped
 values exactly** (max deviation 0.0). `attention_perturbation.csv` likewise reproduces for the four
@@ -69,8 +70,16 @@ Everything else recomputes from the released data alone, and does:
 | `R3_condentropy`, `R3_condentropy_task` | `data/raw/condsent_<model>.json` | 106/106 and 218/218 cells |
 | `R5_grad_enrichment`, `R5_region_attention` | `data/raw/{gradattr,region}_<model>.json` | 288/288 and 120/120 cells |
 
-The `wrong_input` rows of `R2_drift` are computed separately and are not in `per_example`, so they
-are outside that check. `R3_condentropy`'s agreement means the sheet matches the probe output it
+The released `per_example` records do include `wrong_input_dperf` where that condition was
+available. Fig. 4d recomputes both intervention rates on their shared originally-correct
+subset, separately for translation and S2, for the three models shown in Fig. 4c.
+It does not use the workbook's legacy `R2_paired_flips` snapshot. Regenerating Fig. 4 also
+writes `figures/fig4_mechanism_source.json`, containing the actual sample counts, flip counts,
+unrounded percentages, Wald intervals, discordant-pair counts and two-sided exact McNemar
+test results. The corresponding public caption is `figures/fig4_caption.md`.
+Fig. 4b is checked against the workbook's displayed rates, but its intervals
+are computed from unrounded raw rates and condition-specific sample counts (in particular,
+missing synonym trials are excluded). `R3_condentropy`'s agreement means the sheet matches the probe output it
 came from; the ER strata inside that probe output are the stale ones noted below.
 
 ## Two metric notes that matter (matched to the paper)
@@ -94,6 +103,10 @@ $PY eval/verify_paper_metric.py     # re-derives the R2/R3 headline numbers and 
 # Figures — reproduces the six shipped main-display PDFs/PNGs from source_data.xlsx:
 cd figures && $PY -c "import make_nmi_figures as m; m.main()"
 ```
+Fig. 4 additionally reads the released `raw/drift_*.json` files. To rebuild only that figure,
+run `python -c "import make_nmi_figures as m; m.fig4_mechanism()"` from `figures/`.
+Run `python -m unittest discover -s figures -p test_fig4_data.py` from the repository root
+to check paired filtering, exact-test boundaries and the six released count pairs.
 The three scripts that **rewrite** files in this folder (`eval/export_stats.py`,
 `eval/stage_ladder_metrics.py`, `eval/build_source_data.py`) require the full diagnosed evaluation
 tree and therefore refuse to run by default: against this release's subset they would silently

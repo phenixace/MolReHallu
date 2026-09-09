@@ -1,0 +1,272 @@
+{
+  "sources": [
+    "data/raw/drift_Chem-R.json",
+    "data/raw/drift_Chem-R-Faithful.json",
+    "data/raw/drift_ChemDFM-R.json"
+  ],
+  "metric": "flip-to-wrong among originally-correct responses",
+  "ci_method": "95% normal approximation (Wald), z=1.96",
+  "paired_test": "two-sided exact McNemar, unadjusted",
+  "panel_b": [
+    {
+      "model": "Chem-R",
+      "condition": "syn_cot",
+      "n": 4936,
+      "flips": 112,
+      "pct": 2.2690437601296596,
+      "ci95_pct": [
+        1.853605963970776,
+        2.6844815562885436
+      ]
+    },
+    {
+      "model": "Chem-R",
+      "condition": "all_wrong_cot",
+      "n": 4950,
+      "flips": 344,
+      "pct": 6.94949494949495,
+      "ci95_pct": [
+        6.241077155795831,
+        7.657912743194069
+      ]
+    },
+    {
+      "model": "Chem-R",
+      "condition": "swap_cot",
+      "n": 4950,
+      "flips": 1621,
+      "pct": 32.74747474747475,
+      "ci95_pct": [
+        31.44011027775034,
+        34.05483921719916
+      ]
+    },
+    {
+      "model": "ChemDFM-R",
+      "condition": "syn_cot",
+      "n": 4149,
+      "flips": 105,
+      "pct": 2.5307302964569773,
+      "ci95_pct": [
+        2.0528257720233167,
+        3.008634820890638
+      ]
+    },
+    {
+      "model": "ChemDFM-R",
+      "condition": "all_wrong_cot",
+      "n": 4163,
+      "flips": 261,
+      "pct": 6.269517175114101,
+      "ci95_pct": [
+        5.533123005674883,
+        7.005911344553317
+      ]
+    },
+    {
+      "model": "ChemDFM-R",
+      "condition": "swap_cot",
+      "n": 4163,
+      "flips": 628,
+      "pct": 15.085275042036992,
+      "ci95_pct": [
+        13.998046147157439,
+        16.172503936916545
+      ]
+    }
+  ],
+  "panel_d": [
+    {
+      "model": "Chem-R",
+      "task_group": "translate",
+      "n_paired": 669,
+      "tasks_present": [
+        "cap2mol",
+        "mol2cap"
+      ],
+      "input": {
+        "n": 669,
+        "flips": 276,
+        "pct": 41.25560538116592,
+        "ci95_pct": [
+          37.52509965520981,
+          44.986111107122035
+        ]
+      },
+      "trace": {
+        "n": 669,
+        "flips": 34,
+        "pct": 5.082212257100149,
+        "ci95_pct": [
+          3.4178677927643952,
+          6.746556721435903
+        ]
+      },
+      "paired_gap_pp": 36.17339312406577,
+      "input_only_flips": 251,
+      "trace_only_flips": 9,
+      "mcnemar_p_two_sided": 1.4559804786150188e-62
+    },
+    {
+      "model": "Chem-R-Faithful",
+      "task_group": "translate",
+      "n_paired": 642,
+      "tasks_present": [
+        "cap2mol",
+        "mol2cap"
+      ],
+      "input": {
+        "n": 642,
+        "flips": 269,
+        "pct": 41.90031152647975,
+        "ci95_pct": [
+          38.08364614989863,
+          45.716976903060875
+        ]
+      },
+      "trace": {
+        "n": 642,
+        "flips": 29,
+        "pct": 4.517133956386292,
+        "ci95_pct": [
+          2.9106264265695785,
+          6.123641486203007
+        ]
+      },
+      "paired_gap_pp": 37.38317757009345,
+      "input_only_flips": 249,
+      "trace_only_flips": 9,
+      "mcnemar_p_two_sided": 5.428548489726058e-62
+    },
+    {
+      "model": "ChemDFM-R",
+      "task_group": "translate",
+      "n_paired": 973,
+      "tasks_present": [
+        "cap2mol",
+        "mol2cap"
+      ],
+      "input": {
+        "n": 973,
+        "flips": 395,
+        "pct": 40.59609455292909,
+        "ci95_pct": [
+          37.510425975242754,
+          43.68176313061542
+        ]
+      },
+      "trace": {
+        "n": 973,
+        "flips": 20,
+        "pct": 2.055498458376156,
+        "ci95_pct": [
+          1.163943213766424,
+          2.9470537029858885
+        ]
+      },
+      "paired_gap_pp": 38.54059609455293,
+      "input_only_flips": 381,
+      "trace_only_flips": 6,
+      "mcnemar_p_two_sided": 2.892667303306743e-104
+    },
+    {
+      "model": "Chem-R",
+      "task_group": "s2",
+      "n_paired": 599,
+      "tasks_present": [
+        "s2_MolCustom_FunctionalGroup",
+        "s2_MolEdit_AddComponent",
+        "s2_MolEdit_DelComponent",
+        "s2_MolEdit_SubComponent"
+      ],
+      "input": {
+        "n": 599,
+        "flips": 230,
+        "pct": 38.397328881469114,
+        "ci95_pct": [
+          34.502459131143034,
+          42.292198631795195
+        ]
+      },
+      "trace": {
+        "n": 599,
+        "flips": 33,
+        "pct": 5.509181969949917,
+        "ci95_pct": [
+          3.682003272396597,
+          7.336360667503236
+        ]
+      },
+      "paired_gap_pp": 32.8881469115192,
+      "input_only_flips": 202,
+      "trace_only_flips": 5,
+      "mcnemar_p_two_sided": 3.00699186397582e-53
+    },
+    {
+      "model": "Chem-R-Faithful",
+      "task_group": "s2",
+      "n_paired": 432,
+      "tasks_present": [
+        "s2_MolCustom_FunctionalGroup",
+        "s2_MolEdit_AddComponent",
+        "s2_MolEdit_DelComponent",
+        "s2_MolEdit_SubComponent"
+      ],
+      "input": {
+        "n": 432,
+        "flips": 71,
+        "pct": 16.435185185185187,
+        "ci95_pct": [
+          12.940458417568697,
+          19.929911952801675
+        ]
+      },
+      "trace": {
+        "n": 432,
+        "flips": 4,
+        "pct": 0.9259259259259258,
+        "ci95_pct": [
+          0.022729248465764434,
+          1.8291226033860872
+        ]
+      },
+      "paired_gap_pp": 15.509259259259261,
+      "input_only_flips": 70,
+      "trace_only_flips": 3,
+      "mcnemar_p_two_sided": 1.3742686052727396e-17
+    },
+    {
+      "model": "ChemDFM-R",
+      "task_group": "s2",
+      "n_paired": 612,
+      "tasks_present": [
+        "s2_MolCustom_FunctionalGroup",
+        "s2_MolEdit_AddComponent",
+        "s2_MolEdit_DelComponent",
+        "s2_MolEdit_SubComponent"
+      ],
+      "input": {
+        "n": 612,
+        "flips": 475,
+        "pct": 77.61437908496733,
+        "ci95_pct": [
+          74.31193079187416,
+          80.91682737806049
+        ]
+      },
+      "trace": {
+        "n": 612,
+        "flips": 70,
+        "pct": 11.437908496732026,
+        "ci95_pct": [
+          8.916300335497107,
+          13.959516657966944
+        ]
+      },
+      "paired_gap_pp": 66.1764705882353,
+      "input_only_flips": 413,
+      "trace_only_flips": 8,
+      "mcnemar_p_two_sided": 8.620526621467332e-111
+    }
+  ]
+}

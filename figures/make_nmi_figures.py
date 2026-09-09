@@ -24,9 +24,10 @@ Design:
       Fig 5  model-specific molecular scratchpad
       Fig 6  structural drafts are causally load-bearing
 
-Series come from ``data/source_data.xlsx`` (+ ``attention_perturbation.csv`` for
-the teacher-forced Delta-logp, + the raw cap2mol details JSONL for the
-per-response distribution).  Do not hand-edit numbers here.
+Series come from ``data/source_data.xlsx``, released drift records for Fig. 4b,d,
+and raw cap2mol details JSONL for the per-response distribution. Fig. 4 exports
+its behavioural counts and tests to ``fig4_mechanism_source.json``.
+Do not hand-edit numbers here.
 """
 
 from __future__ import annotations
@@ -45,6 +46,7 @@ from matplotlib.lines import Line2D
 from matplotlib.patches import Rectangle
 
 import nature_figures as nf  # applies the Nature rcParams on import
+from fig4_data import MODELS as FIG4_MODELS, fig4_statistics
 
 # --------------------------------------------------------------------------- #
 # Paths / data
@@ -438,8 +440,9 @@ def fig3_accuracy_gap() -> None:
 def fig4_mechanism() -> None:
     ap = sheet("Fig4_attention_perturbation").set_index("model")
     drift = sheet("R2_drift")
-    fig = plt.figure(figsize=(nf.COL2, nf.COL2 * 0.36), layout="constrained")
-    gs = fig.add_gridspec(1, 3, width_ratios=[1.15, 1.2, 0.85])
+    stats = fig4_statistics(DATA / "raw")
+    fig = plt.figure(figsize=(nf.COL2, nf.COL2 * 0.82), layout="constrained")
+    gs = fig.add_gridspec(2, 2, height_ratios=[1, 1.1], hspace=0.12, wspace=0.08)
 
     # (a) teacher-forced Delta log p — lollipop
     axa = fig.add_subplot(gs[0, 0])
@@ -468,7 +471,8 @@ def fig4_mechanism() -> None:
     axa.legend(loc="lower left", fontsize=5.2, handletextpad=0.2, borderpad=0.3)
     title(axa, "Corrupt the claim vs the input")
 
-    # (b) behavioural drift flip-to-wrong (translate) with 95% CI
+    # (b) Same plotted conditions as before. Use each condition's actual denominator
+    # and unrounded rate for the CI; n_orig_correct includes missing synonym trials.
     axb = fig.add_subplot(gs[0, 1])
     plabel(axb, "b")
     dconds = [("syn_cot", "synonym\n(ctrl)"), ("all_wrong_cot", "FG claims\nin trace"),
@@ -479,20 +483,24 @@ def fig4_mechanism() -> None:
         vals, errs = [], []
         for cond, _ in dconds:
             row = sub[sub.condition == cond]
-            p = float(row["flip_to_wrong_pct"].iloc[0]) / 100
-            nn = float(row["n_orig_correct"].iloc[0])
-            vals.append(p * 100); errs.append(1.96 * np.sqrt(p * (1 - p) / nn) * 100)
+            result = next(r for r in stats["panel_b"]
+                          if r["model"] == raw and r["condition"] == cond)
+            if not np.isclose(float(row["flip_to_wrong_pct"].iloc[0]),
+                              round(result["pct"], 2), atol=1e-10, rtol=0):
+                raise ValueError(f"Fig. 4b workbook/raw mismatch: {raw}, {cond}")
+            vals.append(result["pct"])
+            errs.append(result["ci95_pct"][1] - result["pct"])
         axb.bar(x + off, vals, w, yerr=errs, color=PAL[disp], label=disp,
                 error_kw=dict(lw=0.6, ecolor="0.3"))
     axb.set_xticks(x); axb.set_xticklabels([l for _, l in dconds], fontsize=5.6)
     axb.set_ylabel("flip-to-wrong among\noriginally-correct (%)")
     axb.legend(loc="upper left", fontsize=5.2, borderpad=0.3)
-    title(axb, "Claims inert; whole trace is not")
+    title(axb, "Claim corruption versus whole-trace swap")
 
     # (c) for a functional-group word that appears in BOTH the input and the trace,
     #     what share of the answer's attention lands on each copy?  This reframes the
     #     input/trace ratio (20x, 21x, 4x) as an intuitive 100%-split bar.
-    axc = fig.add_subplot(gs[0, 2])
+    axc = fig.add_subplot(gs[1, 0])
     plabel(axc, "c")
     order = [("Chem-R", "Chem-R"), ("Faithful", "Chem-R-Faithful"),
              ("ChemDFM-R", "ChemDFM-R")]
@@ -512,6 +520,53 @@ def fig4_mechanism() -> None:
     axc.set_xticks([0, 50, 100])
     axc.set_xlabel("attention on the input (dark)\nvs trace (light) copy, %")
     title(axc, "Same word: answer looks at input")
+
+    # (d) Each connected pair is computed on the SAME originally-correct responses.
+    # Translation and S2 are kept separate: the 77.6% input effect is ChemDFM-R/S2.
+    axd = fig.add_subplot(gs[1, 1])
+    plabel(axd, "d")
+    ticks, ticklabels = [], []
+    for group, ytop, header in [("translate", 6.5, "Translation"), ("s2", 2.5, "S2")]:
+        group_rows = [r for r in stats["panel_d"] if r["task_group"] == group]
+        axd.text(0, ytop + 0.75, header, fontsize=6, fontweight="bold", va="center")
+        max_p = max(r["mcnemar_p_two_sided"] for r in group_rows)
+        ptext = r"all $p<10^{-15}$" if max_p < 1e-15 else f"max paired p = {max_p:.2g}"
+        axd.text(89, ytop + 0.75, ptext, fontsize=5.4, ha="right", va="center", color="0.35")
+        for i, model in enumerate(FIG4_MODELS):
+            result = next(r for r in group_rows if r["model"] == model)
+            yy = ytop - i
+            color = PAL[model]
+            trace_pct, input_pct = result["trace"]["pct"], result["input"]["pct"]
+            axd.plot([trace_pct, input_pct], [yy, yy], color="0.75", lw=0.7, zorder=1)
+            for condition, filled in [("trace", False), ("input", True)]:
+                point = result[condition]
+                p = point["pct"]
+                lower, upper = point["ci95_pct"]
+                axd.errorbar(p, yy, xerr=[[p - lower], [upper - p]], fmt="o",
+                             ms=3.7, mfc=color if filled else "white", mec=color,
+                             mew=0.8, ecolor=color, elinewidth=0.6, capsize=1.5, zorder=3)
+                axd.annotate(f"{p:.1f}%", (p, yy), xytext=(0, 6),
+                             textcoords="offset points", ha="center", va="bottom",
+                             fontsize=5.1, color=color)
+            ticks.append(yy)
+            ticklabels.append(f"{SHORT[model]}\n(n={result['n_paired']})")
+    axd.axhline(3.65, color="0.88", lw=0.5)
+    axd.set_yticks(ticks); axd.set_yticklabels(ticklabels, fontsize=5.5)
+    axd.tick_params(axis="y", length=0)
+    axd.spines["left"].set_visible(False)
+    axd.set_xlim(-2, 90); axd.set_ylim(-0.4, 7.85)
+    axd.set_xticks([0, 20, 40, 60, 80])
+    axd.set_xlabel("flip-to-wrong on paired samples (%)")
+    handles = [Line2D([], [], marker="o", ls="", mfc="white", mec=GRAYD, ms=3.7,
+                      label="Trace FG corruption"),
+               Line2D([], [], marker="o", ls="", mfc=GRAYD, mec=GRAYD, ms=3.7,
+                      label="Input FG corruption")]
+    axd.legend(handles=handles, loc="lower left", ncol=2, fontsize=5.0,
+               columnspacing=0.8, handletextpad=0.3, borderpad=0.1)
+    title(axd, "Input versus trace: paired answer flips")
+    with (HERE / "fig4_mechanism_source.json").open("w") as stream:
+        json.dump(stats, stream, indent=2, allow_nan=False)
+        stream.write("\n")
     save(fig, "fig4_mechanism")
 
 
