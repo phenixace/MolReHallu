@@ -3,7 +3,7 @@
 
 ``main()`` produces every plotted figure shipped in this folder:
 fig1_measures, fig2_widespread, fig3_accuracy_gap, fig4_mechanism,
-fig_scratchpad (fig5) and fig_draft (fig6).
+fig_draft (Fig. 5) and fig_scratchpad (Fig. 6).
 
 ed_fig1_ladder() is kept but is no longer produced by main(): the training ladder
 it showed is now in Fig. 2e.
@@ -20,9 +20,9 @@ Design:
   * One argument beat per figure:
       Fig 2  pervasive, not explained by confidence or length
       Fig 3  decoupled from answer correctness
-      Fig 4  answer grounded in the input; verbal claims inert
-      Fig 5  model-specific molecular scratchpad
-      Fig 6  structural drafts are causally load-bearing
+      Fig 4  input and trace group substitutions
+      Fig 5  SMILES draft perturbations
+      Fig 6  model-specific attribution patterns
 
 Series come from ``data/source_data.xlsx``, released drift records for Fig. 4b,d,
 and raw cap2mol details JSONL for the per-response distribution. Fig. 4 exports
@@ -361,7 +361,7 @@ def fig3_accuracy_gap() -> None:
     axa.text(0.5, 0.99, f"Pearson$(ER,$ exact$) = {r:.2f}$;  $n = {len(er)}$",
              transform=axa.transAxes, ha="center", va="top", fontsize=5.8,
              bbox=dict(boxstyle="round,pad=0.25", fc="white", ec="0.8", lw=0.4))
-    title(axa, "Correct and wrong answers fabricate alike")
+    title(axa, "Similar ER for correct and wrong answers")
 
     # (b) mosaic -- each cell's AREA is its share of responses (width = fabricating vs
     #     faithful, height within a column = correct vs wrong)
@@ -374,10 +374,10 @@ def fig3_accuracy_gap() -> None:
     wc = np.sum((exact == 0) & (er == 0)) / n
     fab, faith = rf + wf, rc + wc
     g = 0.012
-    cells = [(0, fab, 1 - rf / fab, rf / fab, C_BAD, rf, "right-yet\nfabricating", "white"),
-             (0, fab, 0, wf / fab, BAD_LT, wf, "wrong &\nfabricating", "0.15"),
-             (fab, faith, 1 - rc / faith, rc / faith, C_GOOD, rc, "right &\nfaithful", "white"),
-             (fab, faith, 0, wc / faith, GOOD_LT, wc, "wrong-yet\nfaithful", "0.15")]
+    cells = [(0, fab, 1 - rf / fab, rf / fab, C_BAD, rf, "correct\nER > 0", "white"),
+             (0, fab, 0, wf / fab, BAD_LT, wf, "wrong\nER > 0", "0.15"),
+             (fab, faith, 1 - rc / faith, rc / faith, C_GOOD, rc, "correct\nER = 0", "white"),
+             (fab, faith, 0, wc / faith, GOOD_LT, wc, "wrong\nER = 0", "0.15")]
     for x0, w, y0, h, c, pct, lab, tc in cells:
         axb.add_patch(Rectangle((x0 + g / 2, y0 + g / 2), w - g, h - g, facecolor=c,
                                 edgecolor="none"))
@@ -387,11 +387,11 @@ def fig3_accuracy_gap() -> None:
                  fontsize=4.7, color=tc)
     axb.set_xlim(0, 1); axb.set_ylim(0, 1); axb.set_aspect("equal")
     axb.set_xticks([fab / 2, fab + faith / 2])
-    axb.set_xticklabels(["fabricating", "faithful"], fontsize=5.2)
+    axb.set_xticklabels(["detected ER", "no detected ER"], fontsize=5.2)
     axb.set_yticks([]); axb.tick_params(length=0)
     for s in axb.spines.values():
         s.set_visible(False)
-    title(axb, r"Correct $\neq$ faithful")
+    title(axb, r"Answer and trace outcomes")
 
     # (c) clean vs fabricating performance scatter
     SURV5 = ["Chem-R", "Chem-R-Faithful", "ChemDFM-R", "ether-0", "DeepSeek-R1-Distill"]
@@ -405,9 +405,9 @@ def fig3_accuracy_gap() -> None:
                     alpha=0.9, zorder=3)
     axc.plot([0, 72], [0, 72], color=GRAYREF, ls=(0, (4, 3)), lw=0.7, zorder=0)
     axc.set_xlim(-3, 72); axc.set_ylim(-3, 72)
-    axc.set_xlabel("performance, clean traces (ER = 0)")
-    axc.set_ylabel("performance,\nfabricating traces (ER > 0)")
-    title(axc, "Fabrication barely moves accuracy")
+    axc.set_xlabel("performance at ER = 0")
+    axc.set_ylabel("performance at ER > 0")
+    title(axc, "Task scores by ER status")
     tleg = [Line2D([], [], marker=mk[f], ls="", color="0.45", markersize=3.2,
                    label=f.replace("retrosynthesis", "retro")) for f in mk]
     mleg = [Line2D([], [], marker="s", ls="", color=pc(m), markersize=3.2, label=DISPLAY[m])
@@ -428,9 +428,9 @@ def fig3_accuracy_gap() -> None:
         axd.bar(x + (k - 2) * w, vals, w, color=pc(m))
     axd.set_xticks(x)
     axd.set_xticklabels(["cap2mol", "mol2cap", "retro", "s2"], rotation=25, ha="right", fontsize=5.2)
-    axd.set_ylabel("clean traces (%)")
+    axd.set_ylabel("traces with ER = 0 (%)")
     axd.set_ylim(0, 100)
-    title(axd, "Clean traces are scarce on hard tasks")
+    title(axd, "Detection varies by task")
     save(fig, "fig3_accuracy_gap")
 
 
@@ -448,8 +448,8 @@ def fig4_mechanism() -> None:
     axa = fig.add_subplot(gs[0, 0])
     plabel(axa, "a")
     rows = [("Chem-R", "Chem-R"), ("ChemDFM-R", "ChemDFM-R")]
-    conds = [("corrupt claim\nin trace", "d_wrong_cot"), ("synonym\ncontrol", "d_syn_cot"),
-             ("corrupt fact\nin input", "d_wrong_input")]
+    conds = [("replace group\nin trace", "d_wrong_cot"), ("synonym\ncontrol", "d_syn_cot"),
+             ("replace group\nin input", "d_wrong_input")]
     y = np.arange(len(conds))
     for off, (disp, raw) in zip([0.16, -0.16], rows):
         vals = [float(ap.loc[raw, c]) for _, c in conds]
@@ -462,14 +462,14 @@ def fig4_mechanism() -> None:
     axa.axvline(0, color="0.3", lw=0.6)
     # the two trace/synonym conditions are measured but ~0 -- say so, so they don't
     # read as missing data
-    axa.annotate("both $|\\Delta\\log p| < 0.001$\n(the claim is inert)", (0, 0.5),
+    axa.annotate("both $|\\Delta\\log p| < 0.001$", (0, 0.5),
                  xytext=(6, 0), textcoords="offset points", ha="left", va="center",
                  fontsize=5.0, color="0.4")
     axa.set_yticks(y); axa.set_yticklabels([c for c, _ in conds], fontsize=5.6)
     axa.set_xlabel(r"$\Delta\log p$(correct answer)")
     axa.set_xlim(-0.21, 0.075)
     axa.legend(loc="lower left", fontsize=5.2, handletextpad=0.2, borderpad=0.3)
-    title(axa, "Corrupt the claim vs the input")
+    title(axa, "Group substitution in trace and input")
 
     # (b) Same plotted conditions as before. Use each condition's actual denominator
     # and unrounded rate for the CI; n_orig_correct includes missing synonym trials.
@@ -495,7 +495,7 @@ def fig4_mechanism() -> None:
     axb.set_xticks(x); axb.set_xticklabels([l for _, l in dconds], fontsize=5.6)
     axb.set_ylabel("flip-to-wrong among\noriginally-correct (%)")
     axb.legend(loc="upper left", fontsize=5.2, borderpad=0.3)
-    title(axb, "Claim corruption versus whole-trace swap")
+    title(axb, "Group substitution and whole-trace swap")
 
     # (c) for a functional-group word that appears in BOTH the input and the trace,
     #     what share of the answer's attention lands on each copy?  This reframes the
@@ -558,9 +558,9 @@ def fig4_mechanism() -> None:
     axd.set_xticks([0, 20, 40, 60, 80])
     axd.set_xlabel("flip-to-wrong on paired samples (%)")
     handles = [Line2D([], [], marker="o", ls="", mfc="white", mec=GRAYD, ms=3.7,
-                      label="Trace FG corruption"),
+                      label="Trace FG substitution"),
                Line2D([], [], marker="o", ls="", mfc=GRAYD, mec=GRAYD, ms=3.7,
-                      label="Input FG corruption")]
+                      label="Input FG substitution")]
     axd.legend(handles=handles, loc="lower left", ncol=2, fontsize=5.0,
                columnspacing=0.8, handletextpad=0.3, borderpad=0.1)
     title(axd, "Input versus trace: paired answer flips")
@@ -571,7 +571,7 @@ def fig4_mechanism() -> None:
 
 
 # --------------------------------------------------------------------------- #
-# Fig 5 — model-specific molecular scratchpad
+# Fig 6 — model-specific molecular scratchpad
 # --------------------------------------------------------------------------- #
 def _token_strip(ax, model_raw, task, ex_id, heading, focus="SMILES_frag", win=120,
                  region=None):
@@ -591,7 +591,7 @@ def _token_strip(ax, model_raw, task, ex_id, heading, focus="SMILES_frag", win=1
         base = focus_sal if focus_sal.sum() > 0 else sal
         s0 = int(np.argmax(np.convolve(base, np.ones(win), "valid")))
         sal = sal[s0:s0 + win]; cats = cats[s0:s0 + win]
-    v = (sal - sal.min()) / (sal.ptp() + 1e-9)
+    v = (sal - sal.min()) / (np.ptp(sal) + 1e-9)
     ax.imshow(v[None, :], cmap=CMAP, aspect="auto", extent=[0, len(v), 0, 1])
     # contiguous SMILES-fragment runs -> one shaded span below (a written-out SMILES
     # string tokenizes into many adjacent SMILES tokens); FG words -> ticks above
@@ -615,7 +615,7 @@ def _token_strip(ax, model_raw, task, ex_id, heading, focus="SMILES_frag", win=1
     ax.set_title(heading, fontsize=5.8, pad=8, loc="left")
 
 
-def fig5_scratchpad() -> None:
+def fig6_scratchpad() -> None:
     grad = sheet("R5_grad_enrichment")
     reg = sheet("R5_region_attention")
     models3 = [("Chem-R", "Chem-R"), ("Chem-R-Faithful", "Chem-R-Faithful"),
@@ -626,19 +626,19 @@ def fig5_scratchpad() -> None:
     # (a) token-saliency strips
     axa = fig.add_subplot(gs[0, :]); axa.set_axis_off()
     plabel(axa, "a")
-    axa.set_title("Answer-saliency where each model proposes the reactant answer",
+    axa.set_title("Answer saliency in three retrosynthesis traces",
                   fontsize=7, fontweight="bold", loc="left", pad=2)
     s1 = axa.inset_axes([0.0, 0.70, 1.0, 0.19])
     _token_strip(s1, "Chem-R-Faithful", "retrosynthesis", "uspto_test_1",
-                 "Chem-R-Faithful  —  drafts the reactants as partial SMILES fragments (each attended)",
+                 "Chem-R-Faithful  —  names both precursors but leaves the reacting oxygen unclear",
                  region=(0.70, 1.0))
     s2 = axa.inset_axes([0.0, 0.39, 1.0, 0.19])
     _token_strip(s2, "ChemDFM-R", "retrosynthesis", "uspto_test_31",
-                 "ChemDFM-R  —  proposes them in words and naming; no SMILES",
+                 "ChemDFM-R  —  describes conversion of the side-chain aldehyde to an alcohol",
                  region=(0.55, 1.0))
     s3 = axa.inset_axes([0.0, 0.08, 1.0, 0.19])
     _token_strip(s3, "ether-0", "retrosynthesis", "uspto_test_76",
-                 "ether-0  —  also drafts the reactants as SMILES fragments")
+                 "ether-0  —  restates the input product SMILES")
     axa.legend(handles=[Rectangle((0, 0), 1, 1, color=C_SMILES),
                         Line2D([], [], color=C_FG, lw=1.4)],
                labels=["SMILES string", "FG token"],
@@ -681,9 +681,9 @@ def fig5_scratchpad() -> None:
 
 
 # --------------------------------------------------------------------------- #
-# Fig 6 — structural drafts are causally load-bearing  (use task_group == "all")
+# Fig 5 — SMILES draft perturbations  (use task_group == "all")
 # --------------------------------------------------------------------------- #
-def fig6_draft() -> None:
+def fig5_draft() -> None:
     dp = sheet("R2_draft_perturbation")
     dp = dp[dp.task_group == "all"].set_index("model")
     grad = sheet("R5_grad_enrichment")
@@ -694,7 +694,7 @@ def fig6_draft() -> None:
     axa = fig.add_subplot(gs[0, 0:2])
     plabel(axa, "a")
     conds = [("all_wrong_flip_pct", "FG-name\nclaim"), ("mask_draft_flip_pct", "mask\ndraft"),
-             ("corrupt_draft_flip_pct", "corrupt\ndraft"), ("swap_flip_pct", "swap\ntrace")]
+             ("corrupt_draft_flip_pct", "replace\ndraft"), ("swap_flip_pct", "swap\ntrace")]
     x = np.arange(len(conds)); w = 0.38
     for off, (raw, disp) in zip([-w / 2, w / 2],
                                 [("Chem-R", "Chem-R"), ("Chem-R-Faithful", "Chem-R-Faithful")]):
@@ -703,7 +703,7 @@ def fig6_draft() -> None:
     axa.set_xticks(x); axa.set_xticklabels([l for _, l in conds], fontsize=5.6)
     axa.set_ylabel("flip-to-wrong among\noriginally-correct (%)")
     axa.legend(loc="upper left", fontsize=5.2, borderpad=0.3)
-    title(axa, "Corrupting the draft flips answers")
+    title(axa, "Replacing the draft changes answers")
 
     # (b) draft coverage — negative control
     axb = fig.add_subplot(gs[0, 2])
@@ -739,7 +739,7 @@ def fig6_draft() -> None:
                      fontsize=5.0, color=c, ha=ha)
     axc.set_xlim(0.9, 3.7)
     axc.set_xlabel("trace SMILES saliency enrichment")
-    axc.set_ylabel("corrupt-draft\nflip-to-wrong (%)")
+    axc.set_ylabel("draft replacement\nflip-to-wrong (%)")
     title(axc, "Two probes agree")
 
     # (d) early-answer rate: complete answer SMILES already written in the trace
@@ -771,7 +771,7 @@ def fig6_draft() -> None:
     axd.bar_label(b1, fmt="%.0f", fontsize=4.6, padding=1)
     axd.bar_label(b2, fmt="%.0f", fontsize=4.6, padding=1)
     axd.set_xticks(xx); axd.set_xticklabels([d for _, d in m2], fontsize=5.4)
-    axd.set_ylabel("corrupt-draft\nflip-to-wrong (%)")
+    axd.set_ylabel("draft replacement\nflip-to-wrong (%)")
     axd.legend(loc="upper left", fontsize=4.8, borderpad=0.3, handlelength=1.0)
     title(axd, "Not just early answers")
     save(fig, "fig_draft")
@@ -836,8 +836,8 @@ def main() -> None:
     fig2_widespread()
     fig3_accuracy_gap()
     fig4_mechanism()
-    fig5_scratchpad()
-    fig6_draft()
+    fig5_draft()
+    fig6_scratchpad()
 
 
 if __name__ == "__main__":

@@ -6,12 +6,15 @@ In this paper, we made reasoning hallucination in chemical reasoning models stru
 chain-of-thought states functional-group claims that can be decided against the molecular graph,
 so the rationale can be audited claim by claim rather than judged as fluent text.
 
-This repository holds the detector, the analysis pipeline, the verification-grounded training
-recipe, and the data behind every figure and number in the paper.
+This repository contains the detector, the verification-grounded training recipe,
+the original evaluation records and the plotting code. See [Additional analyses](eval/extended/README.md)
+for the new paired reaction tests, matched SMILES edits, blinded assessment,
+reaction-site checks and sensitivity to negation and self-correction.
 
-Reproducing the reported numbers needs nothing but this repository. The benchmark corpora
-are not shipped as corpora (`data/CORPORA.md` says where to get them); you need them only to
-regenerate responses from scratch.
+You can recompute the statistics from saved records and derived counts on CPU.
+See [benchmark sources](data/CORPORA.md) for the upstream corpora. The additional
+paired analyses release derived outcomes. Repeating the model calls requires
+separate access to the inputs and models.
 
 ---
 
@@ -88,7 +91,7 @@ print(s['accuracy'], s['accuracy_raw'])
           |  eval/pull_fullvol.py  <---------+  aggregates the R5 tables
           |  eval/verify_paper_metric.py <---+  re-derives the R2/R3 headline numbers
           v
-  [5] FIGURES                        figures/make_nmi_figures.py    CPU, workbook only
+  [5] FIGURES                        figures/make_nmi_figures.py    CPU, workbook and records
                                      -> the six main-display figures
 ```
 
@@ -119,7 +122,7 @@ Separately, the training branch that produces Chem-R-Faithful:
 | file | what it does |
 |---|---|
 | `run_multitask_se.py` | vLLM harness. Samples responses per prompt and writes `output.json`. Needs a GPU and the model weights. |
-| `data_loaders.py` | Task registry: which corpus, which split, how a prompt is built. 18 tasks (the twelve reported, plus five MoleculeNet classification tasks and forward reaction prediction, which the paper does not report). Splits are derived in code and deterministic; see `data/CORPORA.md` for the corpora it expects and where they go. |
+| `data_loaders.py` | Task registry covering the twelve main tasks, five MoleculeNet classification tasks and forward reaction prediction. See [benchmark sources](data/CORPORA.md) for the input layout. |
 | `semantic_entropy.py` | Multi-sample sampling and task-aware clustering for the semantic-entropy measure. |
 
 ### Analysis
@@ -140,7 +143,7 @@ Separately, the training branch that produces Chem-R-Faithful:
 ### Figures and training
 | file | what it does |
 |---|---|
-| `figures/make_nmi_figures.py` | `main()` regenerates all six main-display figures from `data/source_data.xlsx` alone. The rendered output is committed alongside it — `figures/*.pdf` are the exact files in the paper, `figures/*.png` are previews. |
+| `figures/make_nmi_figures.py` | Regenerates the plotted panels of Figures 1–6 from the workbook, per-response records and drift data. The hand-drawn framework in Figure 1 is separate. The PDFs and PNG previews accompany the code. |
 | `reward/verification_grounded_reward.py` | The process reward. `0.1·format + 0.4·accuracy + 0.4·(1−hallucination) + 0.2·grounded`, and with `COUPLED=1` **the accuracy term is paid only when ER = 0**. |
 | `training/` | Both GRPO configs, the submission scripts as run, the dataset builders, the exact parquets, and the three EasyR1 files that must be patched. See `training/README.md`. |
 
@@ -148,8 +151,9 @@ Separately, the training branch that produces Chem-R-Faithful:
 
 ## Data
 
-`data/source_data.xlsx` is the single source for every shipped table — 21 sheets, described in
-`data/SOURCE_DATA.md`. Alongside it:
+`data/source_data.xlsx` contains 21 sheets described in [Source data](data/SOURCE_DATA.md).
+Separate, anonymized CSVs in [eval/extended](eval/extended/README.md) cover the additional
+comparisons. The original evaluation files follow this layout.
 
 ```
 data/results/<model>/<task>/*_hallucination_details.jsonl.gz   per-response claim records
@@ -197,11 +201,14 @@ detector's verdict:
 instance with `uid`, `task`, `er`, `base_correct` (was the unperturbed answer right?), `n_draft`
 (did the trace draft a SMILES?), and then for each condition a `_drift` flag (did the answer
 change at all?) and a `_dperf` (−1 means it turned wrong). Conditions: `syn_cot` synonym control,
-`wrong_cot` one claim corrupted, `all_wrong_cot` every claim corrupted, `drop_cot` empty trace,
+`wrong_cot` one group substitution, `all_wrong_cot` one substitution per matched group category, `drop_cot` empty trace,
 `swap_cot` another molecule's trace, `mask_draft` and `corrupt_draft` for the drafted SMILES, and
 `wrong_input` — the same corruption applied to the *input* instead of the trace, which is the
 positive control the paper contrasts against.
-**The paper's flip-to-wrong is `dperf == −1` among `base_correct == 1`**, not the `_drift` flag.
+**Flip-to-wrong** counts `dperf == −1` among originally correct responses with an available
+result for that condition. In these probes a caption counts as correct when the lowercased
+whitespace-token sets have Jaccard similarity of at least 0.5. The main captioning task
+score is sentence-level BLEU-4.
 
 **`data/raw/condsent_<model>.json`** — conditional entropy. `per_example` gives `H_realCoT`,
 `H_noCoT`, `H_corrCoT`, `H_swapCoT` (answer entropy under each trace condition) and the
@@ -257,8 +264,11 @@ submitted numbers with incomplete ones.
 - **The RL run** needs an EasyR1 checkout with `training/verl_patch/` applied. Without that patch
   the reward silently scores every task with the caption-to-molecule verifier.
 
-Everything downstream of the released records — metrics, the workbook, all six figures, and the
-96.9% claim-extraction audit — reproduces from this repository with no GPU.
+For exact record comparisons, use Python 3.10 and the pinned packages in `requirements.txt`.
+On Python 3.13.15 with RDKit 2026.03.1, 71 of 112,749 aggregate scores differed by
+0.01 from the release. Sequential addition of the weighted components reproduced
+the saved totals. Individual component scores, validity, predicted SMILES and exact
+matches agreed across all records.
 
 ## License
 CC BY 4.0 (`SPDX-License-Identifier: CC-BY-4.0`), see `LICENSE`. Model weights are not
