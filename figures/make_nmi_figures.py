@@ -634,7 +634,7 @@ def fig6_scratchpad() -> None:
                  region=(0.70, 1.0))
     s2 = axa.inset_axes([0.0, 0.39, 1.0, 0.19])
     _token_strip(s2, "ChemDFM-R", "retrosynthesis", "uspto_test_31",
-                 "ChemDFM-R  —  describes conversion of the side-chain aldehyde to an alcohol",
+                 "ChemDFM-R  —  identifies the aldehyde but says to replace –CHO with –OH",
                  region=(0.55, 1.0))
     s3 = axa.inset_axes([0.0, 0.08, 1.0, 0.19])
     _token_strip(s3, "ether-0", "retrosynthesis", "uspto_test_76",
@@ -693,7 +693,7 @@ def fig5_draft() -> None:
     # (a) flip-to-wrong by perturbation, Chem-R vs Chem-R-Faithful
     axa = fig.add_subplot(gs[0, 0:2])
     plabel(axa, "a")
-    conds = [("all_wrong_flip_pct", "FG-name\nclaim"), ("mask_draft_flip_pct", "mask\ndraft"),
+    conds = [("all_wrong_flip_pct", "substitute\nFG names"), ("mask_draft_flip_pct", "mask\ndraft"),
              ("corrupt_draft_flip_pct", "replace\ndraft"), ("swap_flip_pct", "swap\ntrace")]
     x = np.arange(len(conds)); w = 0.38
     for off, (raw, disp) in zip([-w / 2, w / 2],
