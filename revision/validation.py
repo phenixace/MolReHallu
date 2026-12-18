@@ -18,53 +18,6 @@ def rows(name):
         return list(csv.DictReader(f))
 
 
-def paired_forward():
-    wb = load_workbook(BASE / "Source_Data/Supplementary_Table_1.xlsx",
-                       read_only=True, data_only=True)
-    records = list(wb["USPTO records"].values)[1:]
-    subsets = list(wb["USPTO subsets"].values)[1:]
-    summary = {r[0]: r for r in list(wb["USPTO checks"].values)[4:] if len(r) == 11 and r[1] == "Forward"}
-    wb.close()
-    assert len(records) == len(subsets) == 5007
-    assert len({r[0] for r in records}) == len(records)
-    pairs = []
-    for r, s in zip(records, subsets):
-        assert r[:2] == s[:2]
-        joint = bool(r[4] and r[8])
-        overlap = bool(s[7])
-        assert joint == s[2] and (not overlap or (s[5] and s[6]))
-        assert (joint and not overlap) == s[8]
-        if joint:
-            pairs.append((r[2], r[5], r[9], overlap))
-    assert sum(r[3] for r in pairs) == 15
-    for key, cohort in (("Both correct", pairs),
-                        ("Pair excluded", [p for p in pairs if not p[3]])):
-        n = len(cohort)
-        groups = defaultdict(lambda: [0, 0])
-        for patent, r, f, _ in cohort:
-            groups[patent][0] += 1
-            groups[patent][1] += r - f
-        # Each draw resamples patents, retaining the paired outcomes of all
-        # reactions from each sampled patent. The estimand is per reaction.
-        weights, delta = np.array(list(groups.values())).T
-        rng = np.random.default_rng(20261205)
-        samples = []
-        for _ in range(100):
-            idx = rng.integers(len(groups), size=(100, len(groups)), dtype=np.int32)
-            samples.extend(100 * delta[idx].sum(axis=1) / weights[idx].sum(axis=1))
-        lo, hi = np.percentile(samples, [2.5, 97.5])
-        r = sum(x[1] for x in cohort)
-        f = sum(x[2] for x in cohort)
-        gap = 100 * (r - f) / n
-        # The workbook uses Chem-RF minus Chem-R. Here we report the reduction.
-        row = summary[key]
-        assert (n, len(groups), r, f) == tuple(row[2:6]), (n,len(groups),r,f,row)
-        np.testing.assert_allclose([r/n, f/n, -gap, -hi, -lo], row[6:11], atol=1e-8)
-        print(f"{key} ({n} reactions, {len(groups)} patents) "
-              f"Chem-R {r}/{n} ({100*r/n:.3f}%), Chem-RF {f}/{n} ({100*f/n:.3f}%), "
-              f"reduction {gap:.4f} pp, 95% interval {lo:.4f} to {hi:.4f}")
-
-
 def chemiq():
     items = rows("ChemIQ_ER_check/per_prompt.csv")
     assert len(items) == 144
@@ -132,7 +85,6 @@ def check_provenance():
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Run without -O so validation checks are active.")
-    paired_forward()
     chemiq()
     edits()
     check_provenance()

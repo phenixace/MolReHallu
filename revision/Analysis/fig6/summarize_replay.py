@@ -180,7 +180,20 @@ def load_model(path, data, partial):
         assert examples.keys() <= records.keys()
         if model == 'ether-0':
             assert n_sample == min(1500, sum(x['n'] <= 3000 for x in rows))
-    meta = dict(model=model, complete=int(not live), n_input=len(originals), n_all=len(rows),
+    # Validate all frozen records before restricting summary denominators.
+    with (ROOT / "revision/cohort.csv").open() as f:
+        keep = {r["id"] for r in csv.DictReader(f) if int(r["keep"])}
+    assert len(keep) == 4956
+    eligible = lambda k: k[0] != "retrosynthesis" or k[1] in keep
+    n_input = sum(eligible(k) for k in originals)
+    records = {k: v for k, v in records.items() if eligible(k)}
+    assert examples.keys() <= records.keys()
+    rows = list(records.values())
+    n_sample = sum(x['gradient_sample'] for x in rows)
+    n_mass = sum('mass' in x for x in rows)
+    if not live:
+        assert n_input == 16056 and n_input - len(rows) == sum(skip.values())
+    meta = dict(model=model, complete=int(not live), n_input=n_input, n_all=len(rows),
                 n_gradients=n_mass, n_gradient_sample=n_sample, n_examples=len(examples),
                 n_cross_start=sum(x['cross_start'] for x in rows),
                 n_cross_end=sum(x['cross_end'] for x in rows),
@@ -388,6 +401,7 @@ def summarize(raw, out, data, models=None, partial=False):
         '\n'.join(f"- {r['model']} has {r['n_all']:,} records, {r['n_gradient_sample']:,} gradient "
                   f"records, {r['n_examples']} saved examples and completion flag {r['complete']}."
                   for r in reports) + '\n\n' +
+        'We retained the archived gradient sample after filtering on revision/cohort.csv. Five excluded reactions belonged to the ether-0 sample of 1,500.\n\n'
         'In panel 6a, sal_norm divides by total trace saliency. strip_value is the within-window min–max scale.\n')
     print(status, out)
     for r in reports:

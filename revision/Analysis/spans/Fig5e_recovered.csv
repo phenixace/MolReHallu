@@ -251,7 +251,6 @@ Chem-R,retrosynthesis|uspto_test_2586,1,trim_parentheses_and_optional_period,,58
 Chem-R,retrosynthesis|uspto_test_117,1,trim_parentheses_and_optional_period,,481,488,488,495,CC(N)=O,CC(N)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_494,1,trim_parentheses_and_optional_period,,469,477,476,484,COC(C)=O,COC(C)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_494,2,trim_parentheses_and_optional_period,,1777,1787,1784,1794,CCCNC(=O)N,CCCNC(N)=O,0,0,1,0,0
-Chem-R,retrosynthesis|uspto_test_4816,1,trim_parentheses_and_optional_period,,615,624,622,631,CN2CCOCC2,CN1CCOCC1,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_3178,1,trim_parentheses_and_optional_period,,558,565,565,572,CC(C)=O,CC(C)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_33,1,trim_parentheses_and_optional_period,,519,526,526,533,CC(N)=O,CC(N)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_4362,1,trim_parentheses_and_optional_period,,583,591,590,598,COC(C)=O,COC(C)=O,0,0,1,0,0
@@ -350,7 +349,6 @@ Chem-R,retrosynthesis|uspto_test_3034,4,trim_parentheses_and_optional_period,,16
 Chem-R,retrosynthesis|uspto_test_1559,1,trim_parentheses_and_optional_period,,195,202,202,209,COC(=O),COC=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_1559,2,trim_parentheses_and_optional_period,,556,564,563,571,COC(C)=O,COC(C)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_3593,1,trim_parentheses_and_optional_period,,572,580,579,587,COC(C)=O,COC(C)=O,0,0,1,0,0
-Chem-R,retrosynthesis|uspto_test_1071,1,trim_parentheses_and_optional_period,,525,531,532,538,CN(C)C,CN(C)C,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_1129,1,trim_parentheses_and_optional_period,,668,675,675,682,CC(C)=O,CC(C)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_1422,1,trim_parentheses_and_optional_period,,626,632,633,639,CN(C)C,CN(C)C,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_3597,1,trim_parentheses_and_optional_period,,592,602,599,609,CC(=O)[OH],CC(=O)O,0,0,1,0,0
@@ -566,8 +564,6 @@ Chem-R,retrosynthesis|uspto_test_2678,1,trim_parentheses_and_optional_period,,61
 Chem-R,retrosynthesis|uspto_test_811,1,trim_parentheses_and_optional_period,,609,617,616,624,CSC(C)=O,CSC(C)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_811,2,trim_parentheses_and_optional_period,,661,668,668,675,CC(N)=O,CC(N)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_811,3,trim_parentheses_and_optional_period,,692,698,699,705,CN(C)C,CN(C)C,0,0,1,0,0
-Chem-R,retrosynthesis|uspto_test_14,1,trim_parentheses_and_optional_period,,448,455,455,462,NC(O)=O,NC(=O)O,0,0,1,0,0
-Chem-R,retrosynthesis|uspto_test_14,2,trim_parentheses_and_optional_period,,609,619,616,626,CC(=O)[OH],CC(=O)O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_2529,1,trim_parentheses_and_optional_period,,478,485,485,492,CS(C)=O,CS(C)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_2529,2,trim_parentheses_and_optional_period,,528,535,535,542,CC(N)=O,CC(N)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_2529,3,trim_parentheses_and_optional_period,,1757,1783,1764,1790,CSc1cc(C)nc(SC)c1NC(=O)CBr,CSc1cc(C)nc(SC)c1NC(=O)CBr,0,1,0,0,0
@@ -718,8 +714,6 @@ Chem-R,retrosynthesis|uspto_test_2509,1,trim_parentheses_and_optional_period,,54
 Chem-R,retrosynthesis|uspto_test_2383,1,trim_parentheses_and_optional_period,,232,240,239,247,COC(C)=O,COC(C)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_2383,2,trim_parentheses_and_optional_period,,755,763,762,770,COC(C)=O,COC(C)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_1853,1,trim_parentheses_and_optional_period,,747,768,754,775,C(=O)N4CCC[C@@H](O)C4,O=CN1CCC[C@@H](O)C1,0,0,1,0,0
-Chem-R,retrosynthesis|uspto_test_4646,1,trim_parentheses_and_optional_period,,131,138,138,145,COC(=O),COC=O,0,0,1,0,0
-Chem-R,retrosynthesis|uspto_test_4646,2,trim_parentheses_and_optional_period,,453,461,460,468,COC(C)=O,COC(C)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_1259,1,trim_parentheses_and_optional_period,,497,503,504,510,CN(C)C,CN(C)C,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_147,1,trim_parentheses_and_optional_period,,492,500,499,507,COC(C)=O,COC(C)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_1534,1,trim_parentheses_and_optional_period,,462,469,469,476,CC(C)=O,CC(C)=O,0,0,1,0,0
@@ -1129,10 +1123,6 @@ Chem-R,retrosynthesis|uspto_test_2649,2,trim_period,,2316,2351,2323,2358,O=C(O)[
 Chem-R,retrosynthesis|uspto_test_2624,1,trim_parentheses_and_optional_period,,643,649,650,656,CN(C)C,CN(C)C,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_2624,2,trim_parentheses_and_optional_period,,665,672,672,679,CS(C)=O,CS(C)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_2624,3,trim_parentheses_and_optional_period,,706,713,713,720,CC(N)=O,CC(N)=O,0,0,1,0,0
-Chem-R,retrosynthesis|uspto_test_38,1,trim_parentheses_and_optional_period,,201,211,208,218,OCc1ccccc1,OCc1ccccc1,0,0,1,0,0
-Chem-R,retrosynthesis|uspto_test_38,2,trim_parentheses_and_optional_period,,320,330,327,337,N1CCC(O)C1,OC1CCNC1,0,1,0,0,0
-Chem-R,retrosynthesis|uspto_test_38,3,trim_parentheses_and_optional_period,,463,470,470,477,NC(O)=O,NC(=O)O,0,0,1,0,0
-Chem-R,retrosynthesis|uspto_test_38,4,trim_parentheses_and_optional_period,,657,665,664,672,c1ccccc1,c1ccccc1,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_4443,1,trim_parentheses_and_optional_period,,620,628,627,635,COC(C)=O,COC(C)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_862,1,trim_parentheses_and_optional_period,,497,503,504,510,CN(C)C,CN(C)C,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_862,2,trim_parentheses_and_optional_period,,546,553,553,560,CC(N)=O,CC(N)=O,0,0,1,0,0
@@ -1215,8 +1205,6 @@ Chem-R,retrosynthesis|uspto_test_2737,1,trim_parentheses_and_optional_period,,63
 Chem-R,retrosynthesis|uspto_test_2737,2,trim_parentheses_and_optional_period,,652,663,659,670,CS(C)(=O)=O,CS(C)(=O)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_2737,3,trim_parentheses_and_optional_period,,696,703,703,710,CC(N)=O,CC(N)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_2737,4,trim_period,,2329,2353,2336,2360,Cc1ccc(N2CCNCC2=O)c(C)c1,Cc1ccc(N2CCNCC2=O)c(C)c1,0,1,0,0,0
-Chem-R,retrosynthesis|uspto_test_17,1,trim_parentheses_and_optional_period,,495,502,502,509,NC(O)=O,NC(=O)O,0,0,1,0,0
-Chem-R,retrosynthesis|uspto_test_17,2,trim_parentheses_and_optional_period,,539,546,546,553,CC(=O)O,CC(=O)O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_3327,1,trim_parentheses_and_optional_period,,574,580,581,587,CN(C)C,CN(C)C,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_3327,2,trim_parentheses_and_optional_period,,629,636,636,643,CC(N)=O,CC(N)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_3327,3,trim_parentheses_and_optional_period,,1127,1134,1134,1141,CC(N)=O,CC(N)=O,0,0,1,0,0
@@ -1359,8 +1347,6 @@ Chem-R,retrosynthesis|uspto_test_3348,2,trim_parentheses_and_optional_period,,60
 Chem-R,retrosynthesis|uspto_test_4889,1,trim_parentheses_and_optional_period,,187,203,194,210,c1ccc2[nH]ccc2c1,c1ccc2[nH]ccc2c1,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_4889,2,trim_parentheses_and_optional_period,,506,513,513,520,NC(O)=O,NC(=O)O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_4889,3,trim_parentheses_and_optional_period,,2127,2144,2134,2151,Nc1ccc2[nH]ccc2c1,Nc1ccc2[nH]ccc2c1,0,1,0,0,0
-Chem-R,retrosynthesis|uspto_test_1142,1,trim_parentheses_and_optional_period,,591,597,598,604,CN(C)C,CN(C)C,0,0,1,0,0
-Chem-R,retrosynthesis|uspto_test_1142,2,trim_parentheses_and_optional_period,,613,620,620,627,NC(O)=O,NC(=O)O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_2722,1,trim_parentheses_and_optional_period,,460,466,467,473,CN(C)C,CN(C)C,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_2722,2,trim_parentheses_and_optional_period,,1619,1625,1626,1632,CN(C)C,CN(C)C,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_4951,1,trim_period,,1834,1860,1841,1867,CC1(C)C2CC[C@@]1(C)C(=O)C2,CC1(C)C2CC[C@@]1(C)C(=O)C2,0,1,0,0,0
@@ -1468,16 +1454,12 @@ Chem-R,retrosynthesis|uspto_test_3332,1,trim_parentheses_and_optional_period,,13
 Chem-R,retrosynthesis|uspto_test_3332,2,trim_parentheses_and_optional_period,,522,533,529,540,CS(=O)(=O)O,CS(=O)(=O)O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_647,1,trim_parentheses_and_optional_period,,573,580,580,587,NC(O)=O,NC(=O)O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_647,2,trim_parentheses_and_optional_period,,621,629,628,636,COC(C)=O,COC(C)=O,0,0,1,0,0
-Chem-R,retrosynthesis|uspto_test_1511,1,trim_parentheses_and_optional_period,,202,210,209,217,C(C)(C)C,CC(C)C,0,0,1,0,0
-Chem-R,retrosynthesis|uspto_test_1511,2,trim_period,,1660,1694,1667,1701,Cc1cc(C(C)(C)C)cc(C)c1[N+](=O)[O-],Cc1cc(C(C)(C)C)cc(C)c1[N+](=O)[O-],0,1,0,0,1
 Chem-R,retrosynthesis|uspto_test_2540,1,trim_parentheses_and_optional_period,,560,567,567,574,CC(N)=O,CC(N)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_2540,2,trim_parentheses_and_optional_period,,711,718,718,725,CC(N)=O,CC(N)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_2540,3,trim_parentheses_and_optional_period,,883,891,890,898,C(F)(F)F,FC(F)F,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_803,1,trim_parentheses_and_optional_period,,284,293,291,300,OC(F)(F)F,OC(F)(F)F,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_923,1,trim_parentheses_and_optional_period,,357,365,364,372,C(F)(F)F,FC(F)F,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_3872,1,trim_parentheses_and_optional_period,,553,561,560,568,COC(C)=O,COC(C)=O,0,0,1,0,0
-Chem-R,retrosynthesis|uspto_test_2284,1,trim_parentheses_and_optional_period,,495,501,502,508,CN(C)C,CN(C)C,0,0,1,0,0
-Chem-R,retrosynthesis|uspto_test_2284,2,trim_parentheses_and_optional_period,,534,542,541,549,COC(C)=O,COC(C)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_836,1,trim_parentheses_and_optional_period,,522,529,529,536,CC(C)=N,CC(C)=N,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_836,2,trim_parentheses_and_optional_period,,543,550,550,557,CC(N)=O,CC(N)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_836,3,trim_parentheses_and_optional_period,,634,641,641,648,CC(N)=O,CC(N)=O,0,0,1,0,0
@@ -1669,7 +1651,6 @@ Chem-R,retrosynthesis|uspto_test_4649,2,trim_parentheses_and_optional_period,,15
 Chem-R,retrosynthesis|uspto_test_2271,1,trim_parentheses_and_optional_period,,486,492,493,499,CN(C)C,CN(C)C,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_3252,1,trim_parentheses_and_optional_period,,591,597,598,604,CN(C)C,CN(C)C,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_3252,2,trim_parentheses_and_optional_period,,663,671,670,678,COC(C)=O,COC(C)=O,0,0,1,0,0
-Chem-R,retrosynthesis|uspto_test_1477,1,trim_period,,1561,1588,1568,1595,O=C(OC(=O)C(F)(F)F)C(F)(F)F,O=C(OC(=O)C(F)(F)F)C(F)(F)F,0,1,0,0,0
 Chem-R,retrosynthesis|uspto_test_3721,1,trim_parentheses_and_optional_period,,177,190,184,197,C(=O)C(F)(F)F,O=CC(F)(F)F,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_2307,1,trim_parentheses_and_optional_period,,259,269,266,276,OCc1ccccc1,OCc1ccccc1,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_2307,2,trim_parentheses_and_optional_period,,282,298,289,305,C(=O)OCCN1CCOCC1,O=COCCN1CCOCC1,0,0,1,0,0
@@ -1829,7 +1810,6 @@ Chem-R,retrosynthesis|uspto_test_2936,1,trim_parentheses_and_optional_period,,48
 Chem-R,retrosynthesis|uspto_test_2936,2,trim_parentheses_and_optional_period,,514,522,521,529,COC(C)=O,COC(C)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_2936,3,trim_parentheses_and_optional_period,,623,631,630,638,COC(C)=O,COC(C)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_538,1,trim_parentheses_and_optional_period,,676,684,683,691,COC(C)=O,COC(C)=O,0,0,1,0,0
-Chem-R,retrosynthesis|uspto_test_2434,1,trim_parentheses_and_optional_period,,453,461,460,468,COC(C)=O,COC(C)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_1811,1,trim_parentheses_and_optional_period,,554,564,561,571,CC(=O)[OH],CC(=O)O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_1811,2,trim_parentheses_and_optional_period,,630,638,637,645,COC(C)=O,COC(C)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_1811,3,trim_parentheses_and_optional_period,,1038,1046,1045,1053,COC(C)=O,COC(C)=O,0,0,1,0,0
@@ -1891,7 +1871,6 @@ Chem-R,retrosynthesis|uspto_test_4410,2,trim_parentheses_and_optional_period,,53
 Chem-R,retrosynthesis|uspto_test_4410,3,trim_parentheses_and_optional_period,,668,676,675,683,COC(C)=O,COC(C)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_4410,4,trim_parentheses_and_optional_period,,1190,1198,1197,1205,COC(C)=O,COC(C)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_3508,1,trim_parentheses_and_optional_period,,516,523,523,530,CC(N)=O,CC(N)=O,0,0,1,0,0
-Chem-R,retrosynthesis|uspto_test_21,1,trim_parentheses_and_optional_period,,595,606,602,613,CO[CH](C)OC,COC(C)OC,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_3194,1,trim_parentheses_and_optional_period,,424,431,431,438,CC(C)=O,CC(C)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_807,1,trim_parentheses_and_optional_period,,590,600,597,607,CC(=O)[OH],CC(=O)O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_807,2,trim_parentheses_and_optional_period,,626,632,633,639,CN(C)C,CN(C)C,0,0,1,0,0
@@ -2197,9 +2176,6 @@ Chem-R,retrosynthesis|uspto_test_1089,1,trim_parentheses_and_optional_period,,59
 Chem-R,retrosynthesis|uspto_test_1089,2,trim_parentheses_and_optional_period,,636,643,643,650,CC(N)=O,CC(N)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_1182,1,trim_parentheses_and_optional_period,,645,652,652,659,CC(N)=O,CC(N)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_1182,2,trim_parentheses_and_optional_period,,1161,1168,1168,1175,CC(N)=O,CC(N)=O,0,0,1,0,0
-Chem-R,retrosynthesis|uspto_test_3392,1,trim_parentheses_and_optional_period,,230,238,237,245,COC(C)=O,COC(C)=O,0,0,1,0,0
-Chem-R,retrosynthesis|uspto_test_3392,2,trim_parentheses_and_optional_period,,530,538,537,545,COC(C)=O,COC(C)=O,0,0,1,0,0
-Chem-R,retrosynthesis|uspto_test_3392,3,trim_parentheses_and_optional_period,,1746,1754,1753,1761,COC(C)=O,COC(C)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_4401,1,trim_parentheses_and_optional_period,,532,538,539,545,CN(C)C,CN(C)C,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_590,1,trim_parentheses_and_optional_period,,214,225,221,232,CS(C)(=O)=O,CS(C)(=O)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_590,2,trim_parentheses_and_optional_period,,248,256,255,263,COC(C)=O,COC(C)=O,0,0,1,0,0
@@ -2278,7 +2254,6 @@ Chem-R,retrosynthesis|uspto_test_4742,1,trim_parentheses_and_optional_period,,54
 Chem-R,retrosynthesis|uspto_test_166,1,trim_parentheses_and_optional_period,,464,470,471,477,CN(C)C,CN(C)C,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_166,2,trim_parentheses_and_optional_period,,515,522,522,529,CC(N)=O,CC(N)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_1348,1,trim_parentheses_and_optional_period,,535,542,542,549,CC(C)=O,CC(C)=O,0,0,1,0,0
-Chem-R,retrosynthesis|uspto_test_853,1,trim_parentheses_and_optional_period,,613,623,620,630,CC(=O)[OH],CC(=O)O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_4902,1,trim_parentheses_and_optional_period,,496,506,503,513,CS(=O)(=O),C[SH](=O)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_4902,2,trim_parentheses_and_optional_period,,712,718,719,725,CN(C)C,CN(C)C,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_4730,1,trim_parentheses_and_optional_period,,584,592,591,599,COC(C)=O,COC(C)=O,0,0,1,0,0
@@ -2561,7 +2536,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_3319,3,trim_parentheses_and_optional_p
 Chem-R-Faithful,retrosynthesis|uspto_test_2981,1,trim_parentheses_and_optional_period,,1981,1996,1988,2003,NC(=O)OC(C)(C)C,CC(C)(C)OC(N)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_4600,1,trim_parentheses_and_optional_period,,537,545,544,552,CC(=O)OC,COC(C)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_1514,1,trim_parentheses_and_optional_period,,531,537,538,544,CN(C)C,CN(C)C,0,0,1,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_4312,1,trim_period,,455,462,462,469,CC(C)=O,CC(C)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_4625,1,trim_parentheses_and_optional_period,,470,477,477,484,NC(O)=O,NC(=O)O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_4531,1,trim_parentheses_and_optional_period,,535,542,542,549,CC(N)=O,CC(N)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_2511,1,trim_parentheses_and_optional_period,,469,482,476,489,C[N+](=O)[O-],C[N+](=O)[O-],0,0,1,0,0
@@ -2643,7 +2617,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_1174,1,trim_parentheses_and_optional_p
 Chem-R-Faithful,retrosynthesis|uspto_test_1174,2,trim_parentheses_and_optional_period,,532,544,539,551,c1ccc(Cl)cc1,Clc1ccccc1,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_1174,3,trim_parentheses_and_optional_period,,564,571,571,578,c2ncco2,c1cocn1,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_3997,1,trim_parentheses_and_optional_period,,508,516,515,523,COC(C)=O,COC(C)=O,0,0,1,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_4026,1,trim_parentheses_and_optional_period,,481,490,488,497,CN2CCOCC2,CN1CCOCC1,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_3778,1,trim_parentheses_and_optional_period,,737,746,744,753,CSC(=O)NC,CNC(=O)SC,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_3060,1,trim_parentheses_and_optional_period,,2588,2595,2595,2602,C(=O)OC,COC=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_551,1,trim_parentheses_and_optional_period,,516,523,523,530,C(=O)NC,CNC=O,0,0,1,0,0
@@ -2805,7 +2778,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_404,1,trim_parentheses_and_optional_pe
 Chem-R-Faithful,retrosynthesis|uspto_test_666,1,trim_parentheses_and_optional_period,,286,294,293,301,c1ccccc1,c1ccccc1,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_3665,1,trim_parentheses_and_optional_period,,450,458,457,465,C[NH]C=O,CNC=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_4481,1,trim_parentheses_and_optional_period,,471,478,478,485,COC(=O),COC=O,0,0,1,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_1071,1,trim_parentheses_and_optional_period,,618,624,625,631,CN(C)C,CN(C)C,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_4210,1,trim_parentheses_and_optional_period,,288,296,295,303,CC(C)(C),CC(C)C,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_123,1,trim_parentheses_and_optional_period,,695,702,702,709,CC(N)=O,CC(N)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_123,2,trim_parentheses_and_optional_period,,844,850,851,857,CN(C)C,CN(C)C,0,0,1,0,0
@@ -3359,10 +3331,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_2412,1,trim_parentheses_and_optional_p
 Chem-R-Faithful,retrosynthesis|uspto_test_2412,2,trim_parentheses_and_optional_period,,549,560,556,567,NS(C)(=O)=O,CS(N)(=O)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_2412,3,trim_parentheses_and_optional_period,,1424,1432,1431,1439,COC(C)=O,COC(C)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_2412,4,trim_parentheses_and_optional_period,,1482,1491,1489,1498,C=CC(=O)O,C=CC(=O)O,0,0,1,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_1477,1,trim_parentheses_and_optional_period,,230,242,237,249,c1ccc(Br)cc1,Brc1ccccc1,0,0,1,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_1477,2,trim_parentheses_and_optional_period,,320,328,327,335,C(F)(F)F,FC(F)F,0,0,1,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_1477,3,trim_parentheses_and_optional_period,,565,573,572,580,C[NH]C=O,CNC=O,0,0,1,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_1477,4,trim_parentheses_and_optional_period,,624,631,631,638,CC(N)=O,CC(N)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_1018,1,trim_parentheses_and_optional_period,,510,518,517,525,COC(C)=O,COC(C)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_920,1,trim_parentheses_and_optional_period,,553,561,560,568,C[NH]C=O,CNC=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_920,2,trim_parentheses_and_optional_period,,624,632,631,639,CN(C)C=O,CN(C)C=O,0,0,1,0,0
@@ -3469,9 +3437,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_2881,1,trim_parentheses_and_optional_p
 Chem-R-Faithful,retrosynthesis|uspto_test_665,1,trim_parentheses_and_optional_period,,744,752,751,759,C[NH]C=O,CNC=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_665,2,trim_parentheses_and_optional_period,,890,898,897,905,CN(C)C=O,CN(C)C=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_1074,1,trim_parentheses_and_optional_period,,464,472,471,479,COC(C)=O,COC(C)=O,0,0,1,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_14,1,trim_parentheses_and_optional_period,,577,584,584,591,NC(O)=O,NC(=O)O,0,0,1,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_14,2,trim_parentheses_and_optional_period,,604,611,611,618,CC(=O)O,CC(=O)O,0,0,1,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_14,3,trim_parentheses_and_optional_period,,625,632,632,639,CC(N)=O,CC(N)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_1261,1,trim_parentheses_and_optional_period,,437,445,444,452,COC(C)=O,COC(C)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_1261,2,trim_parentheses_and_optional_period,,458,465,465,472,CC(N)=O,CC(N)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_3437,1,trim_parentheses_and_optional_period,,500,508,507,515,COC(C)=O,COC(C)=O,0,0,1,0,0
@@ -3653,7 +3618,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_117,1,trim_parentheses_and_optional_pe
 Chem-R-Faithful,retrosynthesis|uspto_test_2612,1,trim_parentheses_and_optional_period,,2344,2355,2351,2362,S(=O)(=O)Cl,O=[SH](=O)Cl,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_508,1,trim_parentheses_and_optional_period,,607,613,614,620,CN(C)C,CN(C)C,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_508,2,trim_parentheses_and_optional_period,,629,636,636,643,NC(O)=O,NC(=O)O,0,0,1,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_3056,1,trim_period,,2696,2715,2703,2722,CC(=O)CCC(C)=O.NCCO,CC(=O)CCC(C)=O.NCCO,0,1,0,0,1
 Chem-R-Faithful,retrosynthesis|uspto_test_2922,1,trim_parentheses_and_optional_period,,519,527,526,534,C[NH]C=O,CNC=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_2922,2,trim_parentheses_and_optional_period,,568,575,575,582,CC(C)=O,CC(C)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_2922,3,trim_parentheses_and_optional_period,,600,606,607,613,CN(C)C,CN(C)C,0,0,1,0,0
@@ -3683,8 +3647,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_4283,2,trim_period,,2038,2069,2045,207
 Chem-R-Faithful,retrosynthesis|uspto_test_450,1,trim_parentheses_and_optional_period,,2234,2242,2241,2249,c1ccccc1,c1ccccc1,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_277,1,trim_parentheses_and_optional_period,,551,558,558,565,NC(O)=O,NC(=O)O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_1052,1,trim_period,,2171,2190,2178,2197,Fc1ccc(Oc2cccs2)cc1,Fc1ccc(Oc2cccs2)cc1,1,0,0,1,0
-Chem-R-Faithful,retrosynthesis|uspto_test_3954,1,trim_parentheses_and_optional_period,,513,519,520,526,CN(C)C,CN(C)C,0,0,1,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_3954,2,trim_parentheses_and_optional_period,,547,554,554,561,CC(N)=O,CC(N)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_3812,1,trim_parentheses_and_optional_period,,555,563,562,570,CN2CCCC2,CN1CCCC1,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_3812,2,trim_parentheses_and_optional_period,,595,613,602,620,Oc3c(C)cc(Cl)cc3Cl,Cc1cc(Cl)cc(Cl)c1O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_441,1,trim_parentheses_and_optional_period,,642,650,649,657,C[NH]C=O,CNC=O,0,0,1,0,0
@@ -3845,9 +3807,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_3776,1,trim_parentheses_and_optional_p
 Chem-R-Faithful,retrosynthesis|uspto_test_3776,2,trim_parentheses_and_optional_period,,800,814,807,821,CN4CCn5cnnc5C4,CN1CCn2cnnc2C1,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_3107,1,trim_parentheses_and_optional_period,,521,529,528,536,COC(C)=O,COC(C)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_4990,1,trim_parentheses_and_optional_period,,2127,2137,2134,2144,CCc3ccccc3,CCc1ccccc1,0,0,1,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_3101,1,trim_parentheses_and_optional_period,,743,749,750,756,CN(C)C,CN(C)C,0,0,1,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_3101,2,trim_parentheses_and_optional_period,,763,770,770,777,NC(O)=O,NC(=O)O,0,0,1,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_3101,3,trim_parentheses_and_optional_period,,784,791,791,798,CC(N)=O,CC(N)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_2791,1,trim_parentheses_and_optional_period,,487,494,494,501,CC(C)=N,CC(C)=N,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_963,1,trim_parentheses_and_optional_period,,588,595,595,602,CC(N)=O,CC(N)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_963,2,trim_parentheses_and_optional_period,,609,616,616,623,O=CNC=O,O=CNC=O,0,0,1,0,0
@@ -3938,7 +3897,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_2676,2,trim_parentheses_and_optional_p
 Chem-R-Faithful,retrosynthesis|uspto_test_3418,1,trim_parentheses_and_optional_period,,2216,2227,2223,2234,N-C(=O)-O-C,COC(N)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_1772,1,trim_parentheses_and_optional_period,,464,472,471,479,COC(C)=O,COC(C)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_1772,2,trim_parentheses_and_optional_period,,485,492,492,499,CC(N)=O,CC(N)=O,0,0,1,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_613,1,trim_parentheses_and_optional_period,,722,731,729,738,OC(C)(C)C,CC(C)(C)O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_390,1,trim_parentheses_and_optional_period,,488,495,495,502,CNC(=O),CNC=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_2703,1,trim_parentheses_and_optional_period,,2121,2128,2128,2135,COC(=O),COC=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_2738,1,trim_parentheses_and_optional_period,,532,542,539,549,CN(C)C(=O),CN(C)C=O,0,0,1,0,0
@@ -3964,9 +3922,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_3611,3,trim_parentheses_and_optional_p
 Chem-R-Faithful,retrosynthesis|uspto_test_3611,4,trim_parentheses_and_optional_period,,548,555,555,562,CC(N)=O,CC(N)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_194,1,trim_parentheses_and_optional_period,,466,474,473,481,C[NH]C=O,CNC=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_194,2,trim_parentheses_and_optional_period,,491,498,498,505,NC(O)=O,NC(=O)O,0,0,1,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_4236,1,trim_parentheses_and_optional_period,,532,540,539,547,CN(C)C=O,CN(C)C=O,0,0,1,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_4236,2,trim_parentheses_and_optional_period,,562,570,569,577,NC(=O)OC,COC(N)=O,0,0,1,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_4236,3,trim_parentheses_and_optional_period,,591,597,598,604,CN(C)C,CN(C)C,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_4541,1,trim_parentheses_and_optional_period,,739,752,746,759,C[N+](=O)[O-],C[N+](=O)[O-],0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_4485,1,trim_parentheses_and_optional_period,,630,638,637,645,COC(C)=O,COC(C)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_4762,1,trim_parentheses_and_optional_period,,594,602,601,609,C[NH]C=O,CNC=O,0,0,1,0,0
@@ -3998,7 +3953,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_90,1,trim_parentheses_and_optional_per
 Chem-R-Faithful,retrosynthesis|uspto_test_290,1,trim_parentheses_and_optional_period,,627,635,634,642,C[NH]C=O,CNC=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_284,1,trim_parentheses_and_optional_period,,564,574,571,581,CC(=O)[OH],CC(=O)O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_284,2,trim_period,,2217,2241,2224,2248,O=C(O)c1c(Br)ccc2ccccc12,O=C(O)c1c(Br)ccc2ccccc12,0,1,0,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_2727,1,trim_parentheses_and_optional_period,,623,630,630,637,COC(=O),COC=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_2634,1,trim_parentheses_and_optional_period,,436,442,443,449,CN(C)C,CN(C)C,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_1388,1,trim_parentheses_and_optional_period,,166,174,173,181,CC(C)(C),CC(C)C,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_1388,2,trim_parentheses_and_optional_period,,392,398,399,405,OC(F)F,OC(F)F,0,0,1,0,0
@@ -4043,7 +3997,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_20,2,trim_parentheses_and_optional_per
 Chem-R-Faithful,retrosynthesis|uspto_test_20,3,trim_parentheses_and_optional_period,,707,718,714,725,CS(C)(=O)=O,CS(C)(=O)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_1274,1,trim_parentheses_and_optional_period,,474,482,481,489,COC(C)=O,COC(C)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_1274,2,trim_parentheses_and_optional_period,,495,502,502,509,CC(N)=O,CC(N)=O,0,0,1,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_2284,1,trim_parentheses_and_optional_period,,500,507,507,514,COC(=O),COC=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_3700,1,trim_parentheses_and_optional_period,,702,708,709,715,CN(C)C,CN(C)C,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_3700,2,trim_parentheses_and_optional_period,,756,763,763,770,CC(N)=O,CC(N)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_4257,1,trim_parentheses_and_optional_period,,444,451,451,458,COC(=O),COC=O,0,0,1,0,0
@@ -4168,7 +4121,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_4398,1,trim_parentheses_and_optional_p
 Chem-R-Faithful,retrosynthesis|uspto_test_1490,1,trim_parentheses_and_optional_period,,212,222,219,229,c1cccc(c1),c1ccccc1,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_1490,2,trim_parentheses_and_optional_period,,550,558,557,565,COC(C)=O,COC(C)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_4650,1,trim_parentheses_and_optional_period,,522,530,529,537,COC(C)=O,COC(C)=O,0,0,1,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_2202,1,trim_parentheses_and_optional_period,,510,517,517,524,COC(=O),COC=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_4120,1,trim_parentheses_and_optional_period,,615,621,622,628,CN(C)C,CN(C)C,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_3208,1,trim_parentheses_and_optional_period,,521,529,528,536,COC(C)=O,COC(C)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_190,1,trim_period,,1875,1885,1882,1892,c1c[nH]nn1,c1c[nH]nn1,0,1,0,0,0
@@ -4220,7 +4172,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_1733,1,trim_parentheses_and_optional_p
 Chem-R-Faithful,retrosynthesis|uspto_test_3428,1,trim_parentheses_and_optional_period,,456,463,463,470,CC(N)=O,CC(N)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_4023,1,trim_parentheses_and_optional_period,,595,603,602,610,C[NH]C=O,CNC=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_4023,2,trim_parentheses_and_optional_period,,629,639,636,646,NS(=O)(=O),N[SH](=O)=O,0,0,1,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_38,1,trim_parentheses_and_optional_period,,180,189,187,196,Cc1ccccc1,Cc1ccccc1,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_954,1,trim_parentheses_and_optional_period,,504,515,511,522,CS(C)(=O)=O,CS(C)(=O)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_954,2,trim_parentheses_and_optional_period,,572,579,579,586,CC(N)=O,CC(N)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_2572,1,trim_parentheses_and_optional_period,,454,461,461,468,CC(C)=O,CC(C)=O,0,0,1,0,0
@@ -4332,7 +4283,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_1654,2,trim_parentheses_and_optional_p
 Chem-R-Faithful,retrosynthesis|uspto_test_2924,1,trim_parentheses_and_optional_period,,193,200,200,207,c1ccoc1,c1ccoc1,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_2109,1,trim_parentheses_and_optional_period,,652,660,659,667,COC(C)=O,COC(C)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_2109,2,trim_parentheses_and_optional_period,,683,690,690,697,CC(N)=O,CC(N)=O,0,0,1,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_2434,1,trim_parentheses_and_optional_period,,484,492,491,499,COC(C)=O,COC(C)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_2906,1,trim_parentheses_and_optional_period,,456,467,463,474,CS(=O)(=O)O,CS(=O)(=O)O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_2906,2,trim_period,,2204,2242,2211,2249,CS(=O)(=O)Cl.O=[N+]([O-])c1cccc(CCO)c1,CS(=O)(=O)Cl.O=[N+]([O-])c1cccc(CCO)c1,0,1,0,0,1
 Chem-R-Faithful,retrosynthesis|uspto_test_3026,1,trim_parentheses_and_optional_period,,505,512,512,519,CC(N)=O,CC(N)=O,0,0,1,0,0
@@ -4501,8 +4451,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_4836,1,trim_period,,2254,2267,2261,227
 Chem-R-Faithful,retrosynthesis|uspto_test_1664,1,trim_parentheses_and_optional_period,,501,509,508,516,C[NH]C=O,CNC=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_4008,1,trim_parentheses_and_optional_period,,475,484,482,491,CN2CCNCC2,CN1CCNCC1,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_2218,1,trim_parentheses_and_optional_period,,632,639,639,646,CC(N)=O,CC(N)=O,0,0,1,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_4646,1,trim_parentheses_and_optional_period,,235,242,242,249,COC(=O),COC=O,0,0,1,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_4646,2,trim_parentheses_and_optional_period,,422,430,429,437,COC(C)=O,COC(C)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_3623,1,trim_parentheses_and_optional_period,,780,788,787,795,CC(C)(C),CC(C)C,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_1904,1,trim_parentheses_and_optional_period,,523,530,530,537,NC(O)=O,NC(=O)O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_1904,2,trim_parentheses_and_optional_period,,542,549,549,556,CC(N)=O,CC(N)=O,0,0,1,0,0

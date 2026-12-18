@@ -2,8 +2,8 @@
 
     python -B early_5d.py /path/to/MolReHallu
 
-Uses only data/responses/{model}/{task}/output.json.gz and the repository's
-eval/attribution_spans.py. Writes early_5d.csv beside this file. No model,
+Uses revision/cohort.csv, data/responses/{model}/{task}/output.json.gz and the repository's
+revision/Analysis/eval/attribution_spans.py. Writes early_5d.csv beside this file. No model,
 intervention, attribution output or previously computed table is used.
 
 Each unit is one response with complete trace and answer delimiters. For
@@ -60,6 +60,9 @@ def molecular_input_and_reference(task, row, canonical):
 def summarize_model(root, model):
     from eval.attribution_spans import canonical, response_bounds, smiles_spans
 
+    with (root / "revision/cohort.csv").open() as f:
+        take = {r["id"] for r in csv.DictReader(f) if int(r["keep"])}
+    assert len(take) == 4956
     buckets = {"all": Counter(), "molecular_output": Counter()}
     files = sorted((root / "data" / "responses" / model).glob("*/output.json.gz"))
     if len(files) != 12:
@@ -72,6 +75,8 @@ def summarize_model(root, model):
         if len({str(row["id"]) for row in rows}) != len(rows):
             raise ValueError(f"Duplicate response ID in {path}")
         for row in rows:
+            if task == "retrosynthesis" and row["id"] not in take:
+                continue
             text = row["answer"]
             bounds = response_bounds(text)
             counts = Counter(n_archived=1)
@@ -135,7 +140,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("repo", type=Path, nargs="?", default=Path.cwd())
     root = parser.parse_args().repo.resolve()
-    sys.path.insert(0, str(root))
+    sys.path[:0] = [str(Path(__file__).resolve().parents[1]), str(root)]
     import rdkit
     print("RDKit", rdkit.__version__)
     rows = []

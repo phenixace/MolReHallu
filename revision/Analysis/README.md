@@ -1,6 +1,6 @@
 # Additional analyses for Chemical Chain-of-Thought Functions as a Hallucination-Prone Molecular Scratchpad
 
-The [revision index](../README.md) lists inputs and automated checks for v1.1.0. The archived benchmark and original detector are at [MolReHallu, 60b858a](https://github.com/phenixace/MolReHallu/tree/60b858a4818c1297bf613517515592c976df564e). The revised article and its Source Data workbooks give the figure values for this revision. The original plotting inputs use earlier conventions, including a repeated-sampling series from a different checkpoint for Faithful. Fig. 2b now reports all five checkpoints. We drew ten new responses per prompt from the evaluated Chem-RF checkpoint (step 936). Its hallucination scores are unchanged.
+The [revision index](../README.md) lists inputs and automated checks for v1.1.1. The archived benchmark and original detector are at [MolReHallu, 60b858a](https://github.com/phenixace/MolReHallu/tree/60b858a4818c1297bf613517515592c976df564e). The revised article and its Source Data workbooks give the figure values for this revision. The original plotting inputs use earlier conventions, including a repeated-sampling series from a different checkpoint for Faithful. Fig. 2b now reports all five checkpoints. We drew ten new responses per prompt from the evaluated Chem-RF checkpoint (step 936). Its hallucination scores are unchanged.
 
 ## Table checks without model weights
 
@@ -16,7 +16,7 @@ The protocol directory contains the frozen vocabulary, alias patterns, structura
 
 ## Checks against the release
 
-Set ANALYSIS to the absolute path of this folder and switch to the root of the release. Use the repository's analysis dependencies, including RDKit. Work on a copy as the following scripts regenerate their CSV outputs.
+The [cohort](../cohort.csv) selects 4,956 reactions for all reported comparisons. See the [figure instructions](FIGURES.md) and [training-stage checks](fig123/) for the updated panels. Set ANALYSIS to the absolute path of this folder and switch to the root of the release. Use the repository's analysis dependencies, including RDKit. Work on a copy as the following scripts regenerate their CSV outputs.
 
     python "$ANALYSIS/scoring/score_checks.py"
     python "$ANALYSIS/fig5e/rebuild.py"

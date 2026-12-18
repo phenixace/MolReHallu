@@ -159,7 +159,6 @@ Chem-R,retrosynthesis|uspto_test_2551,1,embedded_literal,2,52,61,59,68,Cn1ccnc1S
 Chem-R,retrosynthesis|uspto_test_3419,1,embedded_literal,2,530,536,537,543,CN(C)C,CN(C)C,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_4223,1,embedded_literal,2,1852,1890,1859,1897,Cc1nc2c(Cl)ccc(O)c2c(C)c1Cc1ccc(Cl)cc1,Cc1nc2c(Cl)ccc(O)c2c(C)c1Cc1ccc(Cl)cc1,0,1,0,0,0
 Chem-R,retrosynthesis|uspto_test_4223,2,embedded_literal,3,1891,1897,1898,1904,N#CCBr,N#CCBr,0,1,0,0,0
-Chem-R,retrosynthesis|uspto_test_14,1,embedded_literal,3,66,82,73,89,N1CCCC(C(=O)O)C1,O=C(O)C1CCCNC1,0,1,0,0,0
 Chem-R,retrosynthesis|uspto_test_1598,1,embedded_literal,3,65,83,72,90,Nc1nc2c(Cl)cccc2s1,Nc1nc2c(Cl)cccc2s1,0,1,0,0,0
 Chem-R,retrosynthesis|uspto_test_2849,1,embedded_literal,3,68,127,75,134,Nc1ccc2c(ccn2-c2ccc(NC(=O)N(O)c3ccc(Cl)c(C(F)(F)F)c3)cc2)c1,Nc1ccc2c(ccn2-c2ccc(NC(=O)N(O)c3ccc(Cl)c(C(F)(F)F)c3)cc2)c1,0,1,0,0,0
 Chem-R,retrosynthesis|uspto_test_1020,1,embedded_literal,2,675,682,682,689,CC(N)=O,CC(N)=O,0,0,1,0,0
@@ -270,8 +269,6 @@ Chem-R,retrosynthesis|uspto_test_642,1,embedded_literal,2,52,60,59,67,CC(C)CCN,C
 Chem-R,retrosynthesis|uspto_test_642,2,embedded_literal,3,1878,1893,1885,1900,Nc1cnc(Cl)nc1Cl,Nc1cnc(Cl)nc1Cl,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_3384,1,embedded_literal,2,52,58,59,65,CN(C)C,CN(C)C,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_3384,2,embedded_literal,2,1978,1984,1985,1991,CN(C)C,CN(C)C,0,0,1,0,0
-Chem-R,retrosynthesis|uspto_test_1580,1,embedded_literal,2,53,60,60,67,COC(=O),COC=O,0,0,1,0,0
-Chem-R,retrosynthesis|uspto_test_1580,2,embedded_literal,2,1886,1893,1893,1900,COC(=O),COC=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_1520,1,embedded_literal,2,2081,2091,2088,2098,NCc1ccccc1,NCc1ccccc1,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_2003,1,embedded_literal,2,52,64,59,71,CC[C@@H](C)O,CC[C@@H](C)O,0,1,0,0,0
 Chem-R,retrosynthesis|uspto_test_2521,1,embedded_literal,2,567,573,574,580,CN(C)C,CN(C)C,0,0,1,0,0
@@ -327,9 +324,6 @@ Chem-R,retrosynthesis|uspto_test_2527,1,embedded_literal,3,58,82,65,89,Nc1nc(-c2
 Chem-R,retrosynthesis|uspto_test_2527,2,embedded_literal,3,2026,2050,2033,2057,Nc1nc(-c2ccco2)c2sccc2n1,Nc1nc(-c2ccco2)c2sccc2n1,0,1,0,0,0
 Chem-R,retrosynthesis|uspto_test_2527,3,embedded_literal,4,1758,1766,1765,1773,CC(=O)Cl,CC(=O)Cl,0,1,0,0,0
 Chem-R,retrosynthesis|uspto_test_111,1,embedded_literal,3,68,107,75,114,Nc1cc(Oc2ccc3nc(NC(=O)C4CC4)nn3c2)ccc1F,Nc1cc(Oc2ccc3nc(NC(=O)C4CC4)nn3c2)ccc1F,0,1,0,0,0
-Chem-R,retrosynthesis|uspto_test_17,1,embedded_literal,3,72,79,79,86,CC(=O)O,CC(=O)O,0,0,1,0,0
-Chem-R,retrosynthesis|uspto_test_17,2,embedded_literal,3,539,546,546,553,CC(=O)O,CC(=O)O,0,0,1,0,0
-Chem-R,retrosynthesis|uspto_test_17,3,embedded_literal,3,1983,1990,1990,1997,CC(=O)O,CC(=O)O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_3327,1,embedded_literal,2,629,636,636,643,CC(N)=O,CC(N)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_3327,2,embedded_literal,2,1127,1134,1134,1141,CC(N)=O,CC(N)=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_4807,1,embedded_literal,2,537,544,544,551,NC(O)=O,NC(=O)O,0,0,1,0,0
@@ -379,7 +373,6 @@ Chem-R,retrosynthesis|uspto_test_4889,2,embedded_literal,2,2231,2238,2238,2245,C
 Chem-R,retrosynthesis|uspto_test_4889,3,embedded_literal,2,2506,2513,2513,2520,COC(=O),COC=O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_4889,4,embedded_literal,4,60,77,67,84,Nc1ccc2[nH]ccc2c1,Nc1ccc2[nH]ccc2c1,0,1,0,0,0
 Chem-R,retrosynthesis|uspto_test_4889,5,embedded_literal,4,2127,2144,2134,2151,Nc1ccc2[nH]ccc2c1,Nc1ccc2[nH]ccc2c1,0,1,0,0,0
-Chem-R,retrosynthesis|uspto_test_1142,1,embedded_literal,2,613,620,620,627,NC(O)=O,NC(=O)O,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_3227,1,embedded_literal,2,52,82,59,89,Cn1ncc(C(=O)c2ccc(Cl)cc2Cl)c1O,Cn1ncc(C(=O)c2ccc(Cl)cc2Cl)c1O,0,1,0,0,0
 Chem-R,retrosynthesis|uspto_test_1949,1,embedded_literal,2,80,89,87,96,OC(F)(F)F,OC(F)(F)F,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_1949,2,embedded_literal,2,284,293,291,300,OC(F)(F)F,OC(F)(F)F,0,0,1,0,0
@@ -448,7 +441,6 @@ Chem-R,retrosynthesis|uspto_test_2419,2,embedded_literal,2,597,603,604,610,OC(F)
 Chem-R,retrosynthesis|uspto_test_2419,3,embedded_literal,2,1847,1853,1854,1860,OC(F)F,OC(F)F,0,0,1,0,0
 Chem-R,retrosynthesis|uspto_test_4259,1,embedded_literal,3,65,77,72,84,Oc1ccc(I)cc1,Oc1ccc(I)cc1,0,1,0,0,0
 Chem-R,retrosynthesis|uspto_test_4259,2,embedded_literal,3,2074,2086,2081,2093,Oc1ccc(I)cc1,Oc1ccc(I)cc1,0,1,0,0,0
-Chem-R,retrosynthesis|uspto_test_1477,1,embedded_literal,2,56,71,63,78,NCCc1ccc(Br)cc1,NCCc1ccc(Br)cc1,0,1,0,0,0
 Chem-R,retrosynthesis|uspto_test_4801,1,embedded_literal,3,2438,2463,2445,2470,Nc1cc(Cl)ccc1[N+](=O)[O-],Nc1cc(Cl)ccc1[N+](=O)[O-],0,1,0,0,0
 Chem-R,retrosynthesis|uspto_test_4801,2,embedded_literal,4,2167,2175,2174,2182,C1COCCN1,C1COCCN1,0,1,0,0,0
 Chem-R,retrosynthesis|uspto_test_4047,1,embedded_literal,1,2334,2365,2341,2372,CNC(=O)[C@H](Cc1ccccc1)NC(=O)CN,CNC(=O)[C@H](Cc1ccccc1)NC(=O)CN,1,0,0,1,0
@@ -930,7 +922,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_1593,1,embedded_literal,3,56,71,63,78,
 Chem-R-Faithful,retrosynthesis|uspto_test_2003,1,embedded_literal,2,52,64,59,71,CC[C@@H](C)O,CC[C@@H](C)O,0,1,0,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_2866,1,embedded_literal,2,56,62,63,69,NC1CC1,NC1CC1,0,1,0,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_213,1,embedded_literal,3,62,82,69,89,OCCCc1c[nH]c2ccccc12,OCCCc1c[nH]c2ccccc12,0,1,0,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_1477,1,embedded_literal,2,56,71,63,78,NCCc1ccc(Br)cc1,NCCc1ccc(Br)cc1,0,1,0,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_4064,1,embedded_literal,3,61,77,68,84,Nc1ccc2c(c1)OCO2,Nc1ccc2c(c1)OCO2,0,1,0,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_2165,1,embedded_literal,1,1846,1861,1853,1868,BrCCOc1ccccc1Br,BrCCOc1ccccc1Br,1,0,0,1,0
 Chem-R-Faithful,retrosynthesis|uspto_test_2930,1,embedded_literal,3,592,599,599,606,CC(N)=O,CC(N)=O,0,0,1,0,0
@@ -997,7 +988,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_1023,3,embedded_literal,4,68,77,75,84,
 Chem-R-Faithful,retrosynthesis|uspto_test_683,1,embedded_literal,2,120,131,127,138,NCCc1ccccc1,NCCc1ccccc1,0,1,0,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_508,1,embedded_literal,3,66,95,73,102,NCCCC(c1ccc(F)cc1)c1ccc(F)cc1,NCCCC(c1ccc(F)cc1)c1ccc(F)cc1,0,1,0,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_1035,1,embedded_literal,2,52,59,59,66,CC(C)CN,CC(C)CN,0,1,0,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_3056,1,embedded_literal,2,2696,2710,2703,2717,CC(=O)CCC(C)=O,CC(=O)CCC(C)=O,0,1,0,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_2977,1,embedded_literal,2,75,86,82,93,C#Cc1ccccc1,C#Cc1ccccc1,0,1,0,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_4667,1,embedded_literal,3,69,83,76,90,OCc1ccc(Cl)cc1,OCc1ccc(Cl)cc1,0,1,0,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_1997,1,embedded_literal,2,2298,2307,2305,2314,C1=CNC=N1,c1c[nH]cn1,0,0,1,0,0
@@ -1129,7 +1119,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_1178,6,embedded_literal,4,68,90,75,97,
 Chem-R-Faithful,retrosynthesis|uspto_test_1178,7,embedded_literal,4,1917,1939,1924,1946,c2ccc([N+](=O)[O-])cc2,O=[N+]([O-])c1ccccc1,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_1178,8,embedded_literal,6,62,93,69,100,OC1CN(c2ccc([N+](=O)[O-])cc2)C1,O=[N+]([O-])c1ccc(N2CC(O)C2)cc1,0,1,0,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_488,1,embedded_literal,2,52,63,59,70,COc1ccccc1N,COc1ccccc1N,0,1,0,0,0
-Chem-R-Faithful,retrosynthesis|uspto_test_2202,1,embedded_literal,2,81,95,88,102,C#C[Si](C)(C)C,C#C[Si](C)(C)C,0,1,0,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_3838,1,embedded_literal,2,67,82,74,89,NC(=O)OC(C)(C)C,CC(C)(C)OC(N)=O,0,0,1,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_190,1,embedded_literal,2,1875,1885,1882,1892,c1c[nH]nn1,c1c[nH]nn1,0,1,0,0,0
 Chem-R-Faithful,retrosynthesis|uspto_test_3992,1,embedded_literal,3,75,91,82,98,Nc1ccc(F)c(Cl)c1,Nc1ccc(F)c(Cl)c1,0,1,0,0,0

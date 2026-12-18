@@ -1,7 +1,7 @@
 model,task,n,empty,mean_characters,published_task_mean
 Chem-R,cap2mol,3300,0,2077.3151515151517,2077.3152
 Chem-R,mol2cap,3300,0,2513.6518181818183,2513.6518
-Chem-R,retrosynthesis,5007,0,2325.047733173557,2325.0477
+Chem-R,retrosynthesis,4956,0,2325.9860774818403,2325.9861
 Chem-R,s2_MolCustom_AtomNum,500,0,2227.484,2227.484
 Chem-R,s2_MolCustom_BondNum,500,0,2371.234,2371.234
 Chem-R,s2_MolCustom_FunctionalGroup,500,0,2279.532,2279.532
@@ -13,7 +13,7 @@ Chem-R,s2_MolOpt_MR,500,0,2124.678,2124.678
 Chem-R,s2_MolOpt_QED,500,0,2224.282,2224.282
 Chem-R-Faithful,cap2mol,3300,0,2212.1151515151514,2212.1152
 Chem-R-Faithful,mol2cap,3300,0,2680.052121212121,2680.0521
-Chem-R-Faithful,retrosynthesis,5007,0,2300.626522867985,2300.6265
+Chem-R-Faithful,retrosynthesis,4956,0,2300.6491121872477,2300.6491
 Chem-R-Faithful,s2_MolCustom_AtomNum,500,0,2241.744,2241.744
 Chem-R-Faithful,s2_MolCustom_BondNum,500,0,2355.81,2355.81
 Chem-R-Faithful,s2_MolCustom_FunctionalGroup,500,0,2354.23,2354.23
@@ -25,7 +25,7 @@ Chem-R-Faithful,s2_MolOpt_MR,500,0,2360.328,2360.328
 Chem-R-Faithful,s2_MolOpt_QED,500,0,2411.368,2411.368
 ChemDFM-R,cap2mol,3300,0,989.8209090909091,989.8209
 ChemDFM-R,mol2cap,3300,0,925.8345454545455,925.8345
-ChemDFM-R,retrosynthesis,5007,0,1042.6275214699422,1042.6275
+ChemDFM-R,retrosynthesis,4956,0,1042.8557304277642,1042.8557
 ChemDFM-R,s2_MolCustom_AtomNum,500,0,851.282,851.282
 ChemDFM-R,s2_MolCustom_BondNum,500,0,851.566,851.566
 ChemDFM-R,s2_MolCustom_FunctionalGroup,500,0,841.486,841.486
@@ -37,7 +37,7 @@ ChemDFM-R,s2_MolOpt_MR,500,0,935.752,935.752
 ChemDFM-R,s2_MolOpt_QED,500,0,1010.19,1010.19
 ether-0,cap2mol,3300,0,2763.1936363636364,2763.1936
 ether-0,mol2cap,3300,0,2132.4184848484847,2132.4185
-ether-0,retrosynthesis,5007,0,2757.050329538646,2757.0503
+ether-0,retrosynthesis,4956,0,2755.535310734463,2755.5353
 ether-0,s2_MolCustom_AtomNum,500,0,5128.738,5128.738
 ether-0,s2_MolCustom_BondNum,500,0,5945.75,5945.75
 ether-0,s2_MolCustom_FunctionalGroup,500,0,5932.194,5932.194
@@ -49,7 +49,7 @@ ether-0,s2_MolOpt_MR,500,0,3143.216,3143.216
 ether-0,s2_MolOpt_QED,500,0,2955.694,2955.694
 DeepSeek-R1-Distill,cap2mol,3300,0,11878.84,11878.84
 DeepSeek-R1-Distill,mol2cap,3300,0,11878.244545454545,11878.2445
-DeepSeek-R1-Distill,retrosynthesis,5007,0,15171.052925903734,15171.0529
+DeepSeek-R1-Distill,retrosynthesis,4956,0,15169.807707828893,15169.8077
 DeepSeek-R1-Distill,s2_MolCustom_AtomNum,500,0,10123.864,10123.864
 DeepSeek-R1-Distill,s2_MolCustom_BondNum,500,0,12337.142,12337.142
 DeepSeek-R1-Distill,s2_MolCustom_FunctionalGroup,500,0,10000.014,10000.014

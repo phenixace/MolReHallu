@@ -1158,7 +1158,6 @@ Chem-R,retrosynthesis,retrosynthesis|uspto_test_2252,2,0,0,0,incomplete,incomple
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_1810,2,0,0,0,incomplete,distributed,1,1,2,1,0,0,0,1,0,0,0,1,2,1,0,0,,,981
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4613,4,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,1,1,0,1,2,1,1,0,,,3871
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_3167,3,0,0,0,,,0,0,2,0,0,0,0,1,1,0,0,0,0,1,1,0,,,1037
-Chem-R,retrosynthesis,retrosynthesis|uspto_test_613,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,,,598
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4181,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,3563
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_567,5,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,1,1,0,1,2,1,1,0,,,554
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_66,3,0,0,0,incomplete,incomplete,1,1,2,0,0,0,0,1,1,1,0,0,0,1,1,0,,,67
@@ -1190,7 +1189,6 @@ Chem-R,retrosynthesis,retrosynthesis|uspto_test_3602,6,0,0,0,distributed,distrib
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_1877,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,1731
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_2626,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,306
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_3713,2,0,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,0,0,0,0,1,1,1,0,,,3227
-Chem-R,retrosynthesis,retrosynthesis|uspto_test_4026,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,,,3450
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_2209,3,0,0,0,,,0,0,2,0,0,0,0,1,1,0,0,0,0,1,1,0,,,1969
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4247,2,0,0,0,incomplete,incomplete,1,1,2,0,0,0,0,1,1,1,0,0,0,1,1,0,,,3615
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_3268,1,0,1,0,incomplete,incomplete,1,1,2,0,0,0,0,1,0,0,0,0,0,1,1,0,,,2864
@@ -1215,7 +1213,6 @@ Chem-R,retrosynthesis,retrosynthesis|uspto_test_3320,6,0,0,0,distributed,distrib
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_2118,1,0,0,0,incomplete,incomplete,1,1,2,0,0,0,0,1,0,0,0,0,0,1,1,0,,,1931
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_57,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,58
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_3160,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,0,,,2781
-Chem-R,retrosynthesis,retrosynthesis|uspto_test_3954,5,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,1,1,0,1,2,1,1,0,,,57
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4515,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,3795
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4561,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,3829
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_1312,2,0,0,0,incomplete,incomplete,1,1,1,0,0,0,0,1,1,1,0,0,0,1,1,0,,,1242
@@ -1397,7 +1394,6 @@ Chem-R,retrosynthesis,retrosynthesis|uspto_test_2586,1,0,0,0,incomplete,incomple
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_117,3,0,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,1,1,0,0,1,1,1,0,,,118
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_494,5,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,1,1,0,1,2,1,1,0,,,485
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_2194,3,0,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,1,1,0,0,1,1,1,0,,,1997
-Chem-R,retrosynthesis,retrosynthesis|uspto_test_4816,3,0,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,1,1,0,0,1,1,1,0,,,388
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_3178,1,0,0,0,incomplete,incomplete,1,1,2,0,0,0,0,1,0,0,0,0,0,1,1,0,,,208
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_33,3,1,0,0,incomplete,incomplete,1,1,2,0,0,0,0,1,1,1,0,0,0,1,1,0,,,34
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4362,2,1,0,0,incomplete,incomplete,1,1,1,0,0,0,0,1,1,1,0,0,0,1,1,0,,,3698
@@ -1479,7 +1475,6 @@ Chem-R,retrosynthesis,retrosynthesis|uspto_test_1559,2,0,0,1,single_span,single_
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_3658,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,3182
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_2398,2,0,0,0,incomplete,incomplete,1,1,1,0,0,0,0,1,1,1,0,0,0,1,1,0,,,841
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_3593,2,1,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,0,,,625
-Chem-R,retrosynthesis,retrosynthesis|uspto_test_1071,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,1022
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_1129,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,0,,,1073
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_1422,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,1342
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_3597,2,1,1,0,incomplete,incomplete,1,1,1,0,0,0,0,1,1,1,0,0,0,1,1,0,,,3131
@@ -1684,7 +1679,6 @@ Chem-R,retrosynthesis,retrosynthesis|uspto_test_2678,3,0,0,0,distributed,distrib
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_3280,2,0,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,0,0,0,0,1,1,0,0,,,2875
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_811,3,0,1,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,787
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_2424,4,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,1,1,0,1,2,1,1,0,,,2195
-Chem-R,retrosynthesis,retrosynthesis|uspto_test_14,4,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,1,1,0,1,2,1,1,0,,,15
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_2529,1,0,0,0,incomplete,incomplete,1,1,2,0,0,0,0,1,0,0,0,0,1,1,1,0,,,2288
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4530,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,,,3806
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_2800,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,,,2506
@@ -1851,7 +1845,6 @@ Chem-R,retrosynthesis,retrosynthesis|uspto_test_2383,3,0,0,0,distributed,distrib
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_2515,1,0,0,0,incomplete,incomplete,1,1,2,0,0,0,0,1,0,0,0,0,0,1,0,0,,,2277
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_1853,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,414
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4267,2,0,0,0,incomplete,incomplete,1,1,1,0,0,0,0,1,1,1,0,0,0,1,1,0,,,3630
-Chem-R,retrosynthesis,retrosynthesis|uspto_test_4646,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,0,,,3899
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_1259,2,0,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,0,0,0,0,1,1,1,0,,,1192
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_147,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,148
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_1534,2,0,0,0,incomplete,single_span,1,1,2,1,0,0,0,1,0,0,1,1,2,1,1,0,,,1433
@@ -2049,7 +2042,6 @@ Chem-R,retrosynthesis,retrosynthesis|uspto_test_2178,3,0,0,0,distributed,distrib
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_1310,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,1240
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_1451,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,1367
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_3745,2,0,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,0,0,0,0,1,1,1,0,,,3250
-Chem-R,retrosynthesis,retrosynthesis|uspto_test_4017,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,,,3443
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4224,4,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,1,1,0,1,2,1,1,0,,,3598
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_1883,3,0,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,1,1,0,0,1,1,1,0,,,1737
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4124,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,2788
@@ -2151,7 +2143,6 @@ Chem-R,retrosynthesis,retrosynthesis|uspto_test_181,3,0,0,0,distributed,distribu
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_642,3,0,0,0,incomplete,incomplete,1,1,1,0,0,0,0,1,1,1,0,0,0,1,1,0,,,627
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4888,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,4098
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_3384,2,0,0,0,incomplete,incomplete,1,1,2,0,0,0,0,1,1,1,0,0,0,1,1,0,,,2960
-Chem-R,retrosynthesis,retrosynthesis|uspto_test_1580,4,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,1,1,0,1,2,1,1,0,,,1472
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4666,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,3918
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4873,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,4086
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_815,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,,,791
@@ -2225,7 +2216,6 @@ Chem-R,retrosynthesis,retrosynthesis|uspto_test_4806,3,0,0,0,distributed,distrib
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_2624,3,0,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,1,1,0,0,1,1,1,0,,,2369
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_18,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,19
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_1400,3,1,1,1,single_span,single_span,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,,,1321
-Chem-R,retrosynthesis,retrosynthesis|uspto_test_38,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,39
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4443,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,3750
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_862,2,0,0,0,distributed,distributed,1,1,2,2,0,1,1,0,0,0,0,1,2,0,1,0,,,837
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_2840,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,189
@@ -2297,7 +2287,6 @@ Chem-R,retrosynthesis,retrosynthesis|uspto_test_1929,2,0,0,0,,,0,0,2,0,0,0,0,1,1
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_267,2,0,0,0,distributed,distributed,1,1,2,2,0,1,1,0,0,0,0,1,2,0,0,0,,,268
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4372,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,3085
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_1933,1,0,0,0,,,0,0,1,0,0,0,0,1,0,0,0,0,0,1,0,0,,,1778
-Chem-R,retrosynthesis,retrosynthesis|uspto_test_17,5,0,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,1,1,0,0,1,1,1,0,,,18
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_1909,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,1757
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_3327,4,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,1,1,0,1,2,1,1,0,,,2916
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_3751,2,0,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,0,0,0,0,1,1,0,0,,,1001
@@ -2442,7 +2431,6 @@ Chem-R,retrosynthesis,retrosynthesis|uspto_test_4860,2,0,0,1,single_span,single_
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_3348,3,1,0,0,incomplete,incomplete,1,1,2,0,0,0,0,1,1,1,0,0,0,1,1,0,,,1173
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4889,4,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,1,1,0,1,2,1,1,0,,,2248
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4289,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,,,2624
-Chem-R,retrosynthesis,retrosynthesis|uspto_test_1142,4,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,1,1,0,1,2,1,1,0,,,896
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_2722,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,0,,,2448
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4951,1,0,0,0,incomplete,single_span,1,1,2,0,0,0,0,1,0,0,1,1,2,1,0,0,,,4144
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_3227,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,2831
@@ -2540,13 +2528,11 @@ Chem-R,retrosynthesis,retrosynthesis|uspto_test_3332,5,0,0,0,incomplete,incomple
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4125,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,3516
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_647,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,631
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4378,5,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,1,1,0,1,2,1,1,0,,,358
-Chem-R,retrosynthesis,retrosynthesis|uspto_test_1511,1,0,0,0,incomplete,single_span,1,1,1,0,0,0,0,1,0,0,1,1,1,1,1,0,,,1414
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_2540,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,2297
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_803,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,781
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_3900,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,,,3363
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_923,2,0,0,0,distributed,distributed,1,1,2,2,0,1,1,0,0,0,0,1,2,0,1,0,,,808
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_3872,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,3344
-Chem-R,retrosynthesis,retrosynthesis|uspto_test_2284,1,1,0,0,incomplete,incomplete,1,1,2,0,0,0,0,1,0,0,0,0,0,1,1,0,,,2072
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_1998,4,1,0,0,,,0,0,2,1,0,0,0,1,1,1,0,0,1,1,1,0,,,1832
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_836,2,0,0,0,incomplete,distributed,1,1,2,1,0,0,0,1,0,0,0,1,2,1,1,0,,,811
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4462,2,0,0,0,distributed,distributed,1,1,2,2,0,1,1,0,0,0,0,1,2,0,0,0,,,3764
@@ -2728,7 +2714,6 @@ Chem-R,retrosynthesis,retrosynthesis|uspto_test_4649,2,0,0,0,incomplete,distribu
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_2271,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,0,,,2061
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_3674,5,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,1,1,0,1,2,1,1,0,,,3197
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_3252,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,1184
-Chem-R,retrosynthesis,retrosynthesis|uspto_test_1477,2,0,0,0,incomplete,distributed,1,1,2,1,0,0,0,1,0,0,0,1,2,1,0,0,,,1385
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_3721,3,0,0,0,incomplete,incomplete,1,1,1,0,0,0,0,1,1,1,0,0,0,1,1,0,,,3232
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_2307,3,0,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,1,1,0,0,1,1,1,0,,,2094
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_1440,1,0,0,0,incomplete,incomplete,1,1,2,0,0,0,0,1,0,0,0,0,0,1,1,0,,,73
@@ -2857,7 +2842,6 @@ Chem-R,retrosynthesis,retrosynthesis|uspto_test_726,3,1,1,1,single_span,single_s
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_2936,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,1409
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_491,2,0,0,0,,,0,0,2,0,0,0,0,1,1,1,0,0,0,1,1,0,,,482
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_538,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,526
-Chem-R,retrosynthesis,retrosynthesis|uspto_test_2434,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,0,,,2205
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_1811,1,0,0,0,incomplete,incomplete,1,1,1,0,0,0,0,1,0,0,0,0,0,1,1,0,,,1673
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4431,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,1696
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_2065,2,0,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,0,0,0,0,1,1,0,0,,,1890
@@ -2903,10 +2887,8 @@ Chem-R,retrosynthesis,retrosynthesis|uspto_test_292,2,0,0,0,incomplete,incomplet
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4762,3,1,1,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,3998
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4410,3,0,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,1,1,0,0,1,1,1,0,,,3726
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_2340,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,2121
-Chem-R,retrosynthesis,retrosynthesis|uspto_test_2700,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,,,2430
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_3508,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,0,,,3062
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4652,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,3905
-Chem-R,retrosynthesis,retrosynthesis|uspto_test_21,2,0,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,0,0,0,0,1,1,1,0,,,22
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_3194,4,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,1,1,0,1,2,1,1,0,,,2807
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_807,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,784
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_936,1,0,0,0,incomplete,incomplete,1,1,1,0,0,0,0,1,0,0,0,0,0,1,0,0,,,904
@@ -2946,7 +2928,6 @@ Chem-R,retrosynthesis,retrosynthesis|uspto_test_2547,3,0,0,0,distributed,distrib
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_778,3,0,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,1,1,0,0,1,1,1,0,,,757
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_3063,3,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,,,2709
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4600,1,0,0,0,incomplete,single_span,1,1,2,0,0,0,0,1,0,0,1,1,2,1,1,0,,,3803
-Chem-R,retrosynthesis,retrosynthesis|uspto_test_3101,5,0,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,1,1,0,0,1,1,1,0,,,2736
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_556,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,543
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_3331,3,0,0,0,,,0,0,2,1,0,0,0,1,1,0,0,0,1,1,1,0,,,1184
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_215,6,0,0,0,incomplete,incomplete,1,1,1,0,0,0,0,1,1,1,0,0,0,1,1,0,,,216
@@ -3204,7 +3185,6 @@ Chem-R,retrosynthesis,retrosynthesis|uspto_test_4457,2,0,0,0,,,0,0,2,0,0,0,0,1,1
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4555,4,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,1,1,0,1,2,1,1,0,,,381
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_1089,1,0,0,0,incomplete,incomplete,1,1,1,0,0,0,0,1,0,0,0,0,0,1,1,0,,,11
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_1182,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,1120
-Chem-R,retrosynthesis,retrosynthesis|uspto_test_3392,3,0,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,1,1,0,0,1,1,1,0,,,2968
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_675,5,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,1,1,0,1,2,1,1,0,,,657
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4401,3,0,1,0,incomplete,incomplete,1,1,2,0,0,0,0,1,1,1,0,0,0,1,1,0,,,3721
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4039,3,1,0,0,incomplete,incomplete,1,1,1,0,0,0,0,1,1,1,0,0,0,1,1,0,,,686
@@ -3266,7 +3246,6 @@ Chem-R,retrosynthesis,retrosynthesis|uspto_test_3476,3,1,0,0,distributed,distrib
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4742,3,0,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,1,1,0,0,1,1,1,0,,,3983
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_166,2,0,0,0,incomplete,incomplete,1,1,2,0,0,0,0,1,1,1,0,0,0,1,1,0,,,167
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_1348,1,0,0,0,incomplete,incomplete,1,1,2,0,0,0,0,1,0,0,0,0,0,1,1,0,,,1273
-Chem-R,retrosynthesis,retrosynthesis|uspto_test_853,1,0,0,0,incomplete,incomplete,1,1,2,0,0,0,0,1,0,0,0,0,0,1,1,0,,,828
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4902,2,0,0,0,distributed,distributed,1,1,2,2,0,1,1,0,0,0,0,1,2,0,1,0,,,4106
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_4730,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,0,,,360
 Chem-R,retrosynthesis,retrosynthesis|uspto_test_1300,2,1,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,0,0,0,0,1,1,1,0,,,1231
@@ -5216,7 +5195,6 @@ Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2981,3,0,0,1,single_spa
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4600,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,3803
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1514,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,1417
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4496,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,585
-Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4312,2,1,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,0,,,3663
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1756,2,0,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,0,0,0,0,1,1,0,0,,,1626
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4100,4,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,1,1,0,1,2,1,1,0,,,3503
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4625,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,3882
@@ -5309,7 +5287,6 @@ Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3262,2,0,0,0,incomplete
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1174,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,1112
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3747,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,3252
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3997,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,3430
-Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4026,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,0,,,3450
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_533,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,522
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3778,4,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,1,1,0,1,2,1,1,0,,,3273
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3060,2,1,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,0,,,1280
@@ -5452,7 +5429,6 @@ Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1354,3,0,0,0,distribute
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3378,6,1,0,0,incomplete,incomplete,1,1,2,0,0,0,0,1,1,1,0,0,0,1,1,0,,,2954
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2279,2,1,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,0,,,2067
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_918,2,0,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,0,0,0,0,1,1,1,0,,,888
-Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_853,2,1,0,0,,,0,0,2,2,1,1,0,1,0,0,1,1,2,1,0,0,,,828
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4270,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,,,3632
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2545,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,,,2301
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2398,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,0,,,841
@@ -5471,7 +5447,6 @@ Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1877,3,0,0,0,distribute
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2995,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,2656
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2923,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,0,,,2600
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2575,4,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,1,1,0,1,2,1,1,0,,,2328
-Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3077,2,1,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,,,2717
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4229,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,3601
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3636,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,3165
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1259,3,1,0,0,incomplete,incomplete,1,1,2,0,0,0,0,1,1,1,0,0,0,1,1,0,,,1192
@@ -5499,7 +5474,6 @@ Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4481,3,0,0,0,distribute
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1312,1,0,0,0,incomplete,incomplete,1,1,1,0,0,0,0,1,0,0,0,0,0,1,0,0,,,1242
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_784,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,763
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1190,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,,,1128
-Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1071,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,1022
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1191,4,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,1,1,0,1,2,1,1,0,,,1129
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_832,4,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,1,1,0,1,2,1,1,0,,,807
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4210,2,1,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,0,0,0,0,1,1,1,0,,,3587
@@ -5542,7 +5516,6 @@ Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1720,4,0,0,0,distribute
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2175,4,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,1,1,0,1,2,1,1,0,,,1321
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3640,2,1,0,1,single_span,single_span,1,1,1,1,1,1,1,0,1,1,1,1,1,0,1,0,,,3168
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3288,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,1881
-Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_21,2,1,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,0,0,0,0,1,1,0,0,,,22
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2697,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,,,2428
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1628,2,0,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,0,0,0,0,1,1,0,0,,,1512
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_432,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,,,426
@@ -5836,7 +5809,6 @@ Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4146,2,0,0,1,single_spa
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1579,2,0,0,0,distributed,distributed,1,1,2,2,0,1,1,0,0,0,0,1,2,0,1,0,,,1471
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4183,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,3565
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3469,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,0,1,1,1,1,1,0,1,0,,,3032
-Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2700,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,,,2430
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_307,4,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,1,1,0,1,2,1,1,0,,,308
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1567,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,1461
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4376,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,0,,,3705
@@ -6064,7 +6036,6 @@ Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3230,2,1,0,1,single_spa
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2210,2,1,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,0,,,1137
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1202,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,0,,,1140
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1410,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,1331
-Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4017,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,,,3443
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1207,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,1145
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_326,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,326
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_584,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,571
@@ -6135,7 +6106,6 @@ Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2866,3,0,0,0,distribute
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_213,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,214
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2885,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,2568
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2412,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,2185
-Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1477,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,1385
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1018,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,975
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_920,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,890
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4064,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,3477
@@ -6254,7 +6224,6 @@ Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_583,3,1,0,0,distributed
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3819,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,3304
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1074,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,1025
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1038,3,0,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,1,1,0,0,1,1,1,0,,,992
-Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_14,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,15
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1261,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,1194
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3437,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,3005
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3391,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,0,,,2967
@@ -6467,7 +6436,6 @@ Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2612,2,1,0,1,single_spa
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_508,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,498
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1035,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,991
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1456,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,348
-Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3056,2,1,0,0,incomplete,single_span,1,1,2,1,0,0,0,1,0,0,1,1,2,1,0,0,,,2704
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4732,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,,,3975
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2977,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,2642
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4056,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,3471
@@ -6513,7 +6481,6 @@ Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2251,2,0,0,1,single_spa
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3253,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,360
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2657,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,2392
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1052,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,1005
-Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3954,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,57
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_329,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,,,329
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3812,4,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,1,1,0,1,2,1,1,0,,,3300
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_441,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,435
@@ -6714,7 +6681,6 @@ Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3107,3,0,0,0,distribute
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2481,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,,,2246
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3504,2,0,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,0,0,0,0,1,1,0,0,,,3060
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4990,2,1,0,0,incomplete,incomplete,1,1,1,0,0,0,0,1,0,0,0,0,0,1,1,0,,,3775
-Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3101,2,0,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,0,0,0,0,1,1,1,0,,,2736
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2791,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,2500
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1398,2,1,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,,,1319
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_963,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,931
@@ -6809,7 +6775,6 @@ Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1772,3,1,0,0,distribute
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2607,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,,,2354
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3292,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,2886
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2960,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,2626
-Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_613,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,0,,,598
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_390,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,387
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2703,2,1,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,0,,,611
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4430,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,,,3113
@@ -6831,10 +6796,8 @@ Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3338,3,0,0,0,distribute
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3611,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,3145
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4788,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,4022
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_194,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,195
-Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1142,4,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,1,1,0,1,2,1,1,0,,,896
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3613,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,3147
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_46,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,,,47
-Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4236,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,3607
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2597,3,1,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,1,1,0,0,1,1,1,0,,,2346
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4541,2,0,0,1,single_span,single_span,1,1,2,2,1,1,0,1,0,0,1,1,2,1,1,0,,,2390
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_344,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,,,343
@@ -6868,7 +6831,6 @@ Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4691,3,1,0,0,distribute
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_284,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,285
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2415,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,635
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1449,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,1248
-Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2727,2,0,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,0,0,0,0,1,1,1,0,,,2452
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2123,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,1936
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2619,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,2364
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2634,2,1,0,0,distributed,distributed,1,1,2,2,0,1,1,0,0,0,0,1,2,0,1,0,,,116
@@ -6908,7 +6870,6 @@ Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_71,3,1,0,0,distributed,
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3894,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,3359
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_20,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,21
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1274,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,1207
-Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2284,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,2072
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2781,2,1,1,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,,,1498
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1064,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,325
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3700,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,3215
@@ -7052,7 +7013,6 @@ Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4398,3,0,0,0,distribute
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1490,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,1397
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4650,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,3903
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1114,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,492
-Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2202,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,2005
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4208,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,1308
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4120,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,3513
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3208,2,1,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,0,,,2816
@@ -7119,7 +7079,6 @@ Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3428,2,0,0,1,single_spa
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1749,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,754
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4023,2,0,0,0,distributed,distributed,1,1,2,2,0,1,1,0,0,0,0,1,2,0,1,0,,,3448
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_809,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,786
-Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_38,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,39
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_954,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,922
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4861,2,0,0,1,,,0,0,1,0,0,0,0,1,1,0,0,0,0,1,1,0,,,4078
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2572,2,0,0,1,single_span,single_span,1,1,2,2,1,1,0,1,0,0,1,1,2,1,1,0,,,2325
@@ -7236,7 +7195,6 @@ Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1654,3,0,0,0,incomplete
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2536,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,2293
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2924,2,1,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,0,0,0,0,1,1,1,0,,,2482
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2109,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,1925
-Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2434,2,1,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,0,,,2205
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2906,3,0,0,0,distributed,single_span,1,1,2,2,0,1,1,1,0,0,1,1,2,1,1,0,,,2586
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3026,2,1,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,0,,,2681
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1359,2,1,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,0,,,1283
@@ -7439,7 +7397,6 @@ Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4008,2,0,0,1,single_spa
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2218,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,2014
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2431,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,2202
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1888,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,0,0,,,1739
-Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4646,2,0,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,1,0,,,3899
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_537,3,0,0,0,incomplete,incomplete,1,1,2,1,0,0,0,1,1,1,0,0,1,1,1,0,,,525
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3623,3,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,3156
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1904,2,1,0,0,incomplete,distributed,1,1,2,1,0,0,0,1,0,0,0,1,2,1,1,0,,,1753
@@ -7655,7 +7612,6 @@ Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_4902,3,0,0,0,distribute
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3289,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,2883
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_971,2,1,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,,,939
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1796,2,0,0,1,single_span,single_span,1,1,2,2,1,1,0,1,0,0,1,1,2,1,1,0,,,1662
-Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_1511,2,1,0,1,single_span,single_span,1,1,1,1,1,1,1,1,0,0,1,1,1,1,0,0,,,1414
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2010,4,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,1,1,0,1,2,1,1,0,,,1842
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_2521,3,0,0,0,distributed,distributed,1,1,2,2,0,1,1,1,0,0,0,1,2,1,1,0,,,2282
 Chem-R-Faithful,retrosynthesis,retrosynthesis|uspto_test_3586,4,1,0,0,distributed,distributed,1,1,2,2,0,1,1,1,1,1,0,1,2,1,1,0,,,3123

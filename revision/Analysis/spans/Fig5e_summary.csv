@@ -1,7 +1,7 @@
 model,plot_stratum,responses,draft_flip,fg_flip,n_draft,n_occurrences,n_recovered,n_embedded_literal,input_echo,reread_input_echo,additional_candidate_component,reread_additional_component
-Chem-R,single_span,427,56,15,882,896,427,88,417,417,58,268
-Chem-R,distributed,1074,172,41,3292,3364,1365,431,1019,1020,208,753
-Chem-R,incomplete,688,94,60,1410,1468,760,197,677,677,340,560
-Chem-R-Faithful,single_span,697,279,11,1467,1491,567,135,683,683,57,387
-Chem-R-Faithful,distributed,1495,775,7,4608,4676,1407,387,1458,1460,143,950
-Chem-R-Faithful,incomplete,272,99,5,599,628,209,48,269,269,75,178
+Chem-R,single_span,420,56,15,869,883,422,88,410,410,58,265
+Chem-R,distributed,1067,170,41,3267,3338,1355,426,1012,1013,204,747
+Chem-R,incomplete,681,93,60,1390,1447,750,194,670,670,336,553
+Chem-R-Faithful,single_span,687,274,11,1447,1468,560,134,673,673,57,382
+Chem-R-Faithful,distributed,1486,770,7,4580,4648,1391,385,1449,1451,142,941
+Chem-R-Faithful,incomplete,269,98,5,593,621,205,48,266,266,75,176

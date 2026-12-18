@@ -13,7 +13,7 @@ Chem-R,s2_MolOpt_MR,1.3338,1.3338,0.0
 Chem-R,s2_MolOpt_QED,1.2927,1.2927,0.0
 ChemDFM-R,cap2mol,0.6366,0.6366,0.0
 ChemDFM-R,mol2cap,2.3026,2.3026,0.0
-ChemDFM-R,retrosynthesis,0.4958,0.4958,0.0
+ChemDFM-R,retrosynthesis,0.496,0.496,0.0
 ChemDFM-R,s2_MolCustom_AtomNum,1.3039,1.3046,-0.0007
 ChemDFM-R,s2_MolCustom_BondNum,1.6381,1.6381,0.0
 ChemDFM-R,s2_MolCustom_FunctionalGroup,1.363,1.3631,-0.0001
@@ -25,7 +25,7 @@ ChemDFM-R,s2_MolOpt_MR,1.4421,1.4421,0.0
 ChemDFM-R,s2_MolOpt_QED,1.2793,1.2793,0.0
 DeepSeek-R1-Distill,cap2mol,0.6137,0.6137,0.0
 DeepSeek-R1-Distill,mol2cap,2.3026,2.3026,0.0
-DeepSeek-R1-Distill,retrosynthesis,0.5082,0.5082,0.0
+DeepSeek-R1-Distill,retrosynthesis,0.5076,0.5076,0.0
 DeepSeek-R1-Distill,s2_MolCustom_AtomNum,1.0928,1.0928,0.0
 DeepSeek-R1-Distill,s2_MolCustom_BondNum,0.7333,0.7333,0.0
 DeepSeek-R1-Distill,s2_MolCustom_FunctionalGroup,1.1629,1.1629,0.0
@@ -37,7 +37,7 @@ DeepSeek-R1-Distill,s2_MolOpt_MR,1.2808,1.2808,0.0
 DeepSeek-R1-Distill,s2_MolOpt_QED,1.4657,1.4657,0.0
 ether-0,cap2mol,1.1023,1.1023,0.0
 ether-0,mol2cap,2.2798,2.2798,0.0
-ether-0,retrosynthesis,0.9137,0.9137,0.0
+ether-0,retrosynthesis,0.9127,0.9127,0.0
 ether-0,s2_MolCustom_AtomNum,1.3112,1.3112,0.0
 ether-0,s2_MolCustom_BondNum,1.306,1.306,0.0
 ether-0,s2_MolCustom_FunctionalGroup,1.4762,1.4762,0.0

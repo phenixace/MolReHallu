@@ -116,46 +116,47 @@
     "1/07680.jsonl.gz": "000b4c33049587b62439d9c30e8041750c86124c6f9dc3c46c0e8996cf2cec93",
     "1/07936.jsonl.gz": "a3ae185c9e2b058a345e5246d5ab0e91223d1c8c44cd44e16121b52effe4adc8"
   },
-  "draws": 161070,
-  "extracted": 161020,
+  "draws": 160560,
+  "extracted": 160510,
   "fewer_than_two": 0,
   "token_limit": 31,
-  "completion_tokens": 94656896,
+  "completion_tokens": 94389893,
   "correlation": {
-    "mean_nats": -0.4236434530500259,
-    "approx_mean_k_ge_2": 0.491607326639549,
-    "strict_mean": -0.44183855387997284
+    "mean_nats": -0.42384543778998035,
+    "approx_mean_k_ge_2": 0.4913303140324988,
+    "strict_mean": -0.4420424567016801
   },
   "means": {
     "Chem-R": {
       "mean_nats": 1.365,
       "approx_mean_k_ge_2": 1.365,
-      "strict_mean": 1.370726010790272,
-      "overall": 12.604750000000001
+      "strict_mean": 1.3707530123628313,
+      "overall": 12.603108333333333
     },
     "Chem-R-Faithful": {
-      "mean_nats": 1.1179249999999998,
-      "approx_mean_k_ge_2": 1.1179249999999998,
-      "strict_mean": 1.1229125176729362,
-      "overall": 8.964716666666666
+      "mean_nats": 1.1179666666666666,
+      "approx_mean_k_ge_2": 1.1179666666666666,
+      "strict_mean": 1.1229697804770875,
+      "overall": 8.962541666666667
     },
     "ChemDFM-R": {
-      "mean_nats": 1.1530833333333332,
-      "approx_mean_k_ge_2": 1.153663730584355,
-      "strict_mean": 1.158072899651131,
-      "overall": 12.609408333333334
+      "mean_nats": 1.1531,
+      "approx_mean_k_ge_2": 1.1536803972510214,
+      "strict_mean": 1.1580802885000017,
+      "overall": 12.607983333333335
     },
     "DeepSeek-R1-Distill": {
-      "mean_nats": 1.0881,
-      "approx_mean_k_ge_2": 1.3676251066828702,
-      "strict_mean": 1.0881004226180515,
-      "overall": 50.99799166666667
+      "mean_nats": 1.08805,
+      "approx_mean_k_ge_2": 1.3675492894272292,
+      "strict_mean": 1.08804719503893,
+      "overall": 50.994975000000004
     },
     "ether-0": {
-      "mean_nats": 1.074525,
-      "approx_mean_k_ge_2": 1.0745528442962513,
-      "strict_mean": 1.0866202940056702,
-      "overall": 22.768108333333334
+      "mean_nats": 1.0744416666666667,
+      "approx_mean_k_ge_2": 1.074469510962918,
+      "strict_mean": 1.0865118044779778,
+      "overall": 22.766050000000003
     }
-  }
+  },
+  "cohort": "Worker counts and batch digests describe the original full runs. Summary values and released draw rows use the retained prompts in cohort.csv. Order is the original decoding order, so omitted records leave gaps."
 }

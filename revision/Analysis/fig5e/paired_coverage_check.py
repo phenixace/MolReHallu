@@ -11,7 +11,7 @@ models=['Chem-R','Chem-R-Faithful']
 def mid(m):return m.replace('-Faithful','F')
 pair={(r['model'],r['uid']):r for r in read(F/'paired.csv') if r['task']=='retrosynthesis' and r['archive_correct']=='1'}
 frows=read(S/'Fig5e_responses.csv')
-assert len(frows)==len(pair)==4653
+assert len(frows)==len(pair)==4610
 xy={(r['model'],r['uid']):r for r in frows}
 assert xy.keys()==pair.keys()
 plot={(r['model'],r['stratum']):r for r in read(F/'plot.csv')}

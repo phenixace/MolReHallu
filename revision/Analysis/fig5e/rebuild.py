@@ -1,7 +1,7 @@
 """Reconstruct Fig. 5e from recorded outcomes. No model or network calls.
 
-Run from the repository root. Pass --audit to check both December 15 audit
-tables as well. Writes only CSVs alongside this script.
+Run from the repository root. Read revision/cohort.csv to select eligible reactions.
+Writes only CSVs alongside this script.
 """
 import argparse
 import csv
@@ -158,6 +158,8 @@ def analyze(model, outcome, trace, uspto):
 def build():
     uspto = {"uspto_test_" + r["record"]: r for r in read("eval/extended/forward/uspto.csv")}
     assert len(uspto) == 5007
+    take = {r["id"] for r in read("revision/cohort.csv") if int(r["keep"])}
+    assert len(take) == 4956 and take <= uspto.keys()
     rows, flow = [], []
     for model in MODELS:
         with Path(f"data/raw/drift_{model}.json").open() as f:
@@ -165,7 +167,7 @@ def build():
         assert len(raw) == len({r["uid"] for r in raw})
         tasks = sorted({r["task"] for r in raw})
         for task in tasks:
-            outcomes = [r for r in raw if r["task"] == task]
+            outcomes = [r for r in raw if r["task"] == task and (task != RETRO or r["uid"].split("|")[1] in take)]
             replay = [r for r in outcomes if r["base_correct"] == 1]
             drafted = [r for r in replay if r["n_draft"] > 0]
             paired = [r for r in drafted if r.get("corrupt_draft_dperf") is not None
@@ -183,37 +185,6 @@ def build():
                              both_edits=len(paired), both_edits_archive_correct=(
                                  sum(r["archive_correct"] for r in sample) if task in (RETRO, CAP) else "")))
     return rows, flow
-
-
-def audit(rows):
-    root = Path("paper/rebuttal_2026-11/audit")
-    uid = {(r["model"], r["uid"]): r for r in
-           read(root / "round2_2026-12-15/checks/fig5_uid_reconstructed.csv")}
-    extra = {(r["model"], r["task"] + "|" + r["id"]): r for r in
-             read(root / "fig5e_2026-12-15/all_traces.csv")}
-    assert len(rows) == len(uid) == len(extra) == 8853
-    for row in rows:
-        key = row["model"], row["uid"]
-        a, b = uid[key], extra[key]
-        assert (row["n_draft"], row["draft_flip"], row["fg_flip"], row["legacy_single_span"]) == (
-            int(a["n_draft"]), int(a["draft_flip"]), int(a["group_flip"]), int(a["aligned_region_draft_copy"]))
-        assert row["legacy_single_span"] == int(b["early"]) and row["draft_flip"] == int(b["flip"])
-        if row["task"] in (RETRO, CAP):
-            assert row["all_ref_detected"] == int(b["reference_complete"])
-            assert row["reread_all_ref"] == int(b["expanded_ref_full"])
-            assert row["additional_candidate_component"] == int(b["additional_vs_reference"])
-            assert row["reread_additional_component"] == int(b["expanded_extra"])
-            assert row["no_echo"] == int(row["archive_correct"] and not int(b["early"])
-                                        and int(b["expanded_strict_only"]))
-        if row["task"] == RETRO:
-            assert row["archive_correct"] == int(a["archive_correct_table"])
-            assert row["input_echo"] == int(a["product_echo"])
-            assert row["n_ref_found"] == int(a["n_components_found"])
-            assert row["reread_single_span"] == int(b["expanded_contains_whole"])
-        if row["task"] == CAP:
-            assert row["typed_cap"] == int(b["typed_cap"])
-            assert row["archive_correct"] == int(b["archive_equals_ref"])
-    print("Both earlier audits agree on all 8,853 paired records.")
 
 
 def wilson(k, n):
@@ -344,14 +315,11 @@ def summarize(records):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--audit", action="store_true")
-    args = parser.parse_args()
+    parser.parse_args()
     print("RDKit", rdkit.__version__, "NumPy", np.__version__)
     records, flow = build()
-    if args.audit:
-        audit(records)
     plot, original, rates, cluster = summarize(records)
-    expected = [(4577, 520, 262), (4276, 1366, 78)]
+    expected = [(4556, 517, 262), (4253, 1354, 78)]
     assert [(r["n"], r["draft_flips"], r["fg_flips"]) for r in rates
             if r["task"] == "all_tasks" and r["stratum"] == "paired"] == expected
     assert len(plot) == 6

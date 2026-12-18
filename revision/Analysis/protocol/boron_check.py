@@ -36,6 +36,11 @@ def hits(s):
     return {k for k,p in qs.items() if m.HasSubstructMatch(p)}
 def aggregate(s):
     return set().union(*(hits(x) for x in dm._split_reactants(s)))
+C=Path(__file__).resolve().parents[2]/'cohort.csv'
+if not C.exists(): C=root/'revision'/'cohort.csv'
+with C.open(newline='') as f:
+    keep={row['id'] for row in csv.DictReader(f) if row['keep']=='1'}
+assert len(keep)==4956
 rows=[]
 for model in ['Chem-R','Chem-R-Faithful']:
     dia=next((root/'data/results'/model/'retrosynthesis').glob('*.jsonl.gz'))
@@ -43,6 +48,7 @@ for model in ['Chem-R','Chem-R-Faithful']:
     ans={str(x['id']):x for x in json.load(gzip.open(resp,'rt'))}
     for s in gzip.open(dia,'rt'):
         r=json.loads(s)
+        if str(r["id"]) not in keep:continue
         q=ans[str(r['id'])]
         er=r['details']['ER']
         trace=dh.extract_think(q['answer']) or q['answer']
@@ -60,7 +66,7 @@ for model in ['Chem-R','Chem-R-Faithful']:
             for k in qs:row[name+'_'+k]=int(k in scope)
             row[name+'_other']=int('B' in scope and not (scope & {'acid_like','ester_like','N_neighbor','four_coordinate'}))
         rows.append(row)
-assert len(rows)==10014
+assert len(rows)==9912
 write_csv('Boron_by_prompt.csv',rows)
 g=[]
 for m in ['Chem-R','Chem-R-Faithful']:

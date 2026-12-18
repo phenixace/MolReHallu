@@ -6612,15 +6612,11 @@ Chem-R,retrosynthesis,uspto_test_9,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_10,10,10,0.639031859650177
 Chem-R,retrosynthesis,uspto_test_11,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_12,10,10,0.3250829733914482
-Chem-R,retrosynthesis,uspto_test_13,10,10,0.8979457248567798
-Chem-R,retrosynthesis,uspto_test_14,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_15,10,10,0.8018185525433373
 Chem-R,retrosynthesis,uspto_test_16,10,10,-0.0
-Chem-R,retrosynthesis,uspto_test_17,10,10,0.9433483923290392
 Chem-R,retrosynthesis,uspto_test_18,10,10,0.6931471805599453
 Chem-R,retrosynthesis,uspto_test_19,10,10,1.2798542258336676
 Chem-R,retrosynthesis,uspto_test_20,10,10,-0.0
-Chem-R,retrosynthesis,uspto_test_21,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_22,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_23,10,10,0.8018185525433373
 Chem-R,retrosynthesis,uspto_test_24,10,10,1.1935496040981333
@@ -6637,7 +6633,6 @@ Chem-R,retrosynthesis,uspto_test_34,10,10,1.1682824501765625
 Chem-R,retrosynthesis,uspto_test_35,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_36,10,10,1.6094379124341003
 Chem-R,retrosynthesis,uspto_test_37,10,10,0.9502705392332347
-Chem-R,retrosynthesis,uspto_test_38,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_39,10,10,1.1935496040981333
 Chem-R,retrosynthesis,uspto_test_40,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_41,10,10,1.3592367006650063
@@ -6758,7 +6753,6 @@ Chem-R,retrosynthesis,uspto_test_155,10,10,1.0549201679861442
 Chem-R,retrosynthesis,uspto_test_156,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_157,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_158,10,10,1.1935496040981333
-Chem-R,retrosynthesis,uspto_test_159,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_160,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_161,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_162,10,10,1.4184836619456564
@@ -6822,7 +6816,6 @@ Chem-R,retrosynthesis,uspto_test_219,10,10,0.5004024235381879
 Chem-R,retrosynthesis,uspto_test_220,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_221,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_222,10,10,2.3025850929940455
-Chem-R,retrosynthesis,uspto_test_223,10,10,0.6108643020548935
 Chem-R,retrosynthesis,uspto_test_224,10,10,1.3592367006650063
 Chem-R,retrosynthesis,uspto_test_225,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_226,10,10,0.3250829733914482
@@ -7117,7 +7110,6 @@ Chem-R,retrosynthesis,uspto_test_514,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_515,10,10,1.1682824501765625
 Chem-R,retrosynthesis,uspto_test_516,10,10,1.3592367006650063
 Chem-R,retrosynthesis,uspto_test_517,10,10,-0.0
-Chem-R,retrosynthesis,uspto_test_518,10,10,1.6957425341696346
 Chem-R,retrosynthesis,uspto_test_519,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_520,10,10,0.8018185525433373
 Chem-R,retrosynthesis,uspto_test_521,10,10,0.8979457248567798
@@ -7212,7 +7204,6 @@ Chem-R,retrosynthesis,uspto_test_609,10,10,0.8979457248567798
 Chem-R,retrosynthesis,uspto_test_610,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_611,10,10,0.9404479886553263
 Chem-R,retrosynthesis,uspto_test_612,10,10,1.1682824501765625
-Chem-R,retrosynthesis,uspto_test_613,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_614,10,10,0.6108643020548935
 Chem-R,retrosynthesis,uspto_test_615,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_616,10,10,-0.0
@@ -7452,7 +7443,6 @@ Chem-R,retrosynthesis,uspto_test_849,10,10,0.5004024235381879
 Chem-R,retrosynthesis,uspto_test_850,10,10,1.3592367006650063
 Chem-R,retrosynthesis,uspto_test_851,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_852,10,10,1.6094379124341003
-Chem-R,retrosynthesis,uspto_test_853,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_854,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_855,10,10,1.1682824501765625
 Chem-R,retrosynthesis,uspto_test_856,10,10,1.3592367006650063
@@ -7670,14 +7660,12 @@ Chem-R,retrosynthesis,uspto_test_1067,10,10,0.5004024235381879
 Chem-R,retrosynthesis,uspto_test_1068,10,10,0.8979457248567798
 Chem-R,retrosynthesis,uspto_test_1069,10,10,0.8018185525433373
 Chem-R,retrosynthesis,uspto_test_1070,10,10,-0.0
-Chem-R,retrosynthesis,uspto_test_1071,10,10,0.9433483923290392
 Chem-R,retrosynthesis,uspto_test_1072,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_1073,10,10,1.3321790402101223
 Chem-R,retrosynthesis,uspto_test_1074,10,10,0.6931471805599453
 Chem-R,retrosynthesis,uspto_test_1075,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_1076,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_1077,10,10,-0.0
-Chem-R,retrosynthesis,uspto_test_1078,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_1079,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_1080,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_1081,10,10,1.0888999753452238
@@ -7741,7 +7729,6 @@ Chem-R,retrosynthesis,uspto_test_1138,10,10,0.9404479886553263
 Chem-R,retrosynthesis,uspto_test_1139,10,10,0.6108643020548935
 Chem-R,retrosynthesis,uspto_test_1140,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_1141,10,10,0.6108643020548935
-Chem-R,retrosynthesis,uspto_test_1142,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_1143,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_1144,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_1145,10,10,1.6434177197931799
@@ -7981,7 +7968,6 @@ Chem-R,retrosynthesis,uspto_test_1378,10,10,0.5004024235381879
 Chem-R,retrosynthesis,uspto_test_1379,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_1380,10,10,2.0253262207700677
 Chem-R,retrosynthesis,uspto_test_1381,10,10,1.8343719702816237
-Chem-R,retrosynthesis,uspto_test_1382,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_1383,10,10,0.5004024235381879
 Chem-R,retrosynthesis,uspto_test_1384,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_1385,10,10,0.3250829733914482
@@ -8076,7 +8062,6 @@ Chem-R,retrosynthesis,uspto_test_1473,10,10,1.2798542258336676
 Chem-R,retrosynthesis,uspto_test_1474,10,10,0.5004024235381879
 Chem-R,retrosynthesis,uspto_test_1475,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_1476,10,10,0.6730116670092565
-Chem-R,retrosynthesis,uspto_test_1477,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_1478,10,10,0.9433483923290392
 Chem-R,retrosynthesis,uspto_test_1479,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_1480,10,10,1.6957425341696346
@@ -8110,7 +8095,6 @@ Chem-R,retrosynthesis,uspto_test_1507,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_1508,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_1509,10,10,1.2206072645530175
 Chem-R,retrosynthesis,uspto_test_1510,10,10,-0.0
-Chem-R,retrosynthesis,uspto_test_1511,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_1512,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_1513,10,10,0.8018185525433373
 Chem-R,retrosynthesis,uspto_test_1514,10,10,0.3250829733914482
@@ -8177,9 +8161,7 @@ Chem-R,retrosynthesis,uspto_test_1574,10,10,1.1682824501765625
 Chem-R,retrosynthesis,uspto_test_1575,10,10,1.6094379124341003
 Chem-R,retrosynthesis,uspto_test_1576,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_1577,10,10,1.3592367006650063
-Chem-R,retrosynthesis,uspto_test_1578,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_1579,10,10,1.0888999753452238
-Chem-R,retrosynthesis,uspto_test_1580,10,10,1.0549201679861442
 Chem-R,retrosynthesis,uspto_test_1581,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_1582,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_1583,10,10,-0.0
@@ -8314,7 +8296,6 @@ Chem-R,retrosynthesis,uspto_test_1711,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_1712,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_1713,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_1714,10,10,0.6730116670092565
-Chem-R,retrosynthesis,uspto_test_1715,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_1716,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_1717,10,10,1.4978661367769954
 Chem-R,retrosynthesis,uspto_test_1718,10,10,-0.0
@@ -8345,7 +8326,6 @@ Chem-R,retrosynthesis,uspto_test_1742,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_1743,10,10,0.8979457248567798
 Chem-R,retrosynthesis,uspto_test_1744,10,10,1.6434177197931799
 Chem-R,retrosynthesis,uspto_test_1745,10,10,-0.0
-Chem-R,retrosynthesis,uspto_test_1746,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_1747,10,10,0.8979457248567798
 Chem-R,retrosynthesis,uspto_test_1748,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_1749,10,10,-0.0
@@ -8801,7 +8781,6 @@ Chem-R,retrosynthesis,uspto_test_2198,10,10,1.3592367006650063
 Chem-R,retrosynthesis,uspto_test_2199,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_2200,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_2201,10,10,0.3250829733914482
-Chem-R,retrosynthesis,uspto_test_2202,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_2203,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_2204,10,10,2.3025850929940455
 Chem-R,retrosynthesis,uspto_test_2205,10,10,-0.0
@@ -8875,7 +8854,6 @@ Chem-R,retrosynthesis,uspto_test_2272,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_2273,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_2274,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_2275,10,10,1.6957425341696346
-Chem-R,retrosynthesis,uspto_test_2276,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_2277,10,10,0.6730116670092565
 Chem-R,retrosynthesis,uspto_test_2278,10,10,1.4184836619456564
 Chem-R,retrosynthesis,uspto_test_2279,10,10,-0.0
@@ -8883,7 +8861,6 @@ Chem-R,retrosynthesis,uspto_test_2280,10,10,1.2275294114572126
 Chem-R,retrosynthesis,uspto_test_2281,10,10,0.6108643020548935
 Chem-R,retrosynthesis,uspto_test_2282,10,10,0.639031859650177
 Chem-R,retrosynthesis,uspto_test_2283,10,10,1.0549201679861442
-Chem-R,retrosynthesis,uspto_test_2284,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_2285,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_2286,10,10,0.639031859650177
 Chem-R,retrosynthesis,uspto_test_2287,10,10,1.8343719702816237
@@ -9033,8 +9010,6 @@ Chem-R,retrosynthesis,uspto_test_2430,10,10,1.2275294114572126
 Chem-R,retrosynthesis,uspto_test_2431,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_2432,10,10,0.9502705392332347
 Chem-R,retrosynthesis,uspto_test_2433,10,10,1.0549201679861442
-Chem-R,retrosynthesis,uspto_test_2434,10,10,-0.0
-Chem-R,retrosynthesis,uspto_test_2435,10,10,1.9730014063936128
 Chem-R,retrosynthesis,uspto_test_2436,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_2437,10,10,0.5004024235381879
 Chem-R,retrosynthesis,uspto_test_2438,10,10,-0.0
@@ -9182,7 +9157,6 @@ Chem-R,retrosynthesis,uspto_test_2579,10,10,1.6094379124341003
 Chem-R,retrosynthesis,uspto_test_2580,10,10,0.9404479886553263
 Chem-R,retrosynthesis,uspto_test_2581,10,10,0.6108643020548935
 Chem-R,retrosynthesis,uspto_test_2582,10,10,0.6108643020548935
-Chem-R,retrosynthesis,uspto_test_2583,10,10,0.5004024235381879
 Chem-R,retrosynthesis,uspto_test_2584,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_2585,10,10,1.1682824501765625
 Chem-R,retrosynthesis,uspto_test_2586,10,10,0.5004024235381879
@@ -9260,7 +9234,6 @@ Chem-R,retrosynthesis,uspto_test_2657,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_2658,10,10,0.5004024235381879
 Chem-R,retrosynthesis,uspto_test_2659,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_2660,10,10,1.0888999753452238
-Chem-R,retrosynthesis,uspto_test_2661,10,10,0.8979457248567798
 Chem-R,retrosynthesis,uspto_test_2662,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_2663,10,10,1.313834033192747
 Chem-R,retrosynthesis,uspto_test_2664,10,10,1.0549201679861442
@@ -9289,7 +9262,6 @@ Chem-R,retrosynthesis,uspto_test_2686,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_2687,10,10,0.9502705392332347
 Chem-R,retrosynthesis,uspto_test_2688,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_2689,10,10,-0.0
-Chem-R,retrosynthesis,uspto_test_2690,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_2691,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_2692,10,10,0.6931471805599453
 Chem-R,retrosynthesis,uspto_test_2693,10,10,0.3250829733914482
@@ -9299,7 +9271,6 @@ Chem-R,retrosynthesis,uspto_test_2696,10,10,1.2275294114572126
 Chem-R,retrosynthesis,uspto_test_2697,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_2698,10,10,0.5004024235381879
 Chem-R,retrosynthesis,uspto_test_2699,10,10,0.3250829733914482
-Chem-R,retrosynthesis,uspto_test_2700,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_2701,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_2702,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_2703,10,10,-0.0
@@ -9326,7 +9297,6 @@ Chem-R,retrosynthesis,uspto_test_2723,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_2724,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_2725,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_2726,10,10,-0.0
-Chem-R,retrosynthesis,uspto_test_2727,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_2728,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_2729,10,10,0.6730116670092565
 Chem-R,retrosynthesis,uspto_test_2730,10,10,0.3250829733914482
@@ -9573,7 +9543,6 @@ Chem-R,retrosynthesis,uspto_test_2970,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_2971,10,10,0.8979457248567798
 Chem-R,retrosynthesis,uspto_test_2972,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_2973,10,10,-0.0
-Chem-R,retrosynthesis,uspto_test_2974,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_2975,10,10,1.8343719702816237
 Chem-R,retrosynthesis,uspto_test_2976,10,10,0.5004024235381879
 Chem-R,retrosynthesis,uspto_test_2977,10,10,-0.0
@@ -9589,7 +9558,6 @@ Chem-R,retrosynthesis,uspto_test_2986,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_2987,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_2988,10,10,1.0888999753452238
 Chem-R,retrosynthesis,uspto_test_2989,10,10,-0.0
-Chem-R,retrosynthesis,uspto_test_2990,10,10,0.6730116670092565
 Chem-R,retrosynthesis,uspto_test_2991,10,10,0.9433483923290392
 Chem-R,retrosynthesis,uspto_test_2992,10,10,1.0296530140645737
 Chem-R,retrosynthesis,uspto_test_2993,10,10,-0.0
@@ -9655,7 +9623,6 @@ Chem-R,retrosynthesis,uspto_test_3052,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_3053,10,10,0.6108643020548935
 Chem-R,retrosynthesis,uspto_test_3054,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_3055,10,10,-0.0
-Chem-R,retrosynthesis,uspto_test_3056,10,10,1.8866967846580784
 Chem-R,retrosynthesis,uspto_test_3057,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_3058,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_3059,10,10,1.2206072645530175
@@ -9676,7 +9643,6 @@ Chem-R,retrosynthesis,uspto_test_3073,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_3074,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_3075,10,10,0.8018185525433373
 Chem-R,retrosynthesis,uspto_test_3076,10,10,0.5004024235381879
-Chem-R,retrosynthesis,uspto_test_3077,10,10,1.4978661367769954
 Chem-R,retrosynthesis,uspto_test_3078,10,10,1.4184836619456564
 Chem-R,retrosynthesis,uspto_test_3079,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_3080,10,10,-0.0
@@ -9700,7 +9666,6 @@ Chem-R,retrosynthesis,uspto_test_3097,10,10,0.5004024235381879
 Chem-R,retrosynthesis,uspto_test_3098,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_3099,10,10,0.5004024235381879
 Chem-R,retrosynthesis,uspto_test_3100,10,10,0.639031859650177
-Chem-R,retrosynthesis,uspto_test_3101,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_3102,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_3103,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_3104,10,10,0.8018185525433373
@@ -9904,7 +9869,6 @@ Chem-R,retrosynthesis,uspto_test_3301,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_3302,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_3303,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_3304,10,10,0.6730116670092565
-Chem-R,retrosynthesis,uspto_test_3305,10,10,1.8343719702816237
 Chem-R,retrosynthesis,uspto_test_3306,10,10,0.8979457248567798
 Chem-R,retrosynthesis,uspto_test_3307,10,10,1.1682824501765625
 Chem-R,retrosynthesis,uspto_test_3308,10,10,1.3592367006650063
@@ -9991,7 +9955,6 @@ Chem-R,retrosynthesis,uspto_test_3388,10,10,1.1935496040981333
 Chem-R,retrosynthesis,uspto_test_3389,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_3390,10,10,1.0888999753452238
 Chem-R,retrosynthesis,uspto_test_3391,10,10,-0.0
-Chem-R,retrosynthesis,uspto_test_3392,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_3393,10,10,0.8018185525433373
 Chem-R,retrosynthesis,uspto_test_3394,10,10,1.6094379124341003
 Chem-R,retrosynthesis,uspto_test_3395,10,10,-0.0
@@ -10044,7 +10007,6 @@ Chem-R,retrosynthesis,uspto_test_3441,10,10,0.8979457248567798
 Chem-R,retrosynthesis,uspto_test_3442,10,10,1.4184836619456564
 Chem-R,retrosynthesis,uspto_test_3443,10,10,0.9502705392332347
 Chem-R,retrosynthesis,uspto_test_3444,10,10,-0.0
-Chem-R,retrosynthesis,uspto_test_3445,10,10,0.8018185525433373
 Chem-R,retrosynthesis,uspto_test_3446,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_3447,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_3448,10,10,1.0296530140645737
@@ -10065,7 +10027,6 @@ Chem-R,retrosynthesis,uspto_test_3462,10,10,0.6730116670092565
 Chem-R,retrosynthesis,uspto_test_3463,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_3464,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_3465,10,10,-0.0
-Chem-R,retrosynthesis,uspto_test_3466,10,10,0.9433483923290392
 Chem-R,retrosynthesis,uspto_test_3467,10,10,2.3025850929940455
 Chem-R,retrosynthesis,uspto_test_3468,10,10,1.5571130980576458
 Chem-R,retrosynthesis,uspto_test_3469,10,10,-0.0
@@ -10305,7 +10266,6 @@ Chem-R,retrosynthesis,uspto_test_3702,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_3703,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_3704,10,10,0.8979457248567798
 Chem-R,retrosynthesis,uspto_test_3705,10,10,0.9433483923290392
-Chem-R,retrosynthesis,uspto_test_3706,10,10,0.5004024235381879
 Chem-R,retrosynthesis,uspto_test_3707,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_3708,10,10,0.6108643020548935
 Chem-R,retrosynthesis,uspto_test_3709,10,10,-0.0
@@ -10477,11 +10437,9 @@ Chem-R,retrosynthesis,uspto_test_3874,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_3875,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_3876,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_3877,10,10,0.639031859650177
-Chem-R,retrosynthesis,uspto_test_3878,10,10,1.0888999753452238
 Chem-R,retrosynthesis,uspto_test_3879,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_3880,10,10,0.5004024235381879
 Chem-R,retrosynthesis,uspto_test_3881,10,10,-0.0
-Chem-R,retrosynthesis,uspto_test_3882,10,10,1.6094379124341003
 Chem-R,retrosynthesis,uspto_test_3883,10,10,1.0888999753452238
 Chem-R,retrosynthesis,uspto_test_3884,10,10,0.8018185525433373
 Chem-R,retrosynthesis,uspto_test_3885,10,10,0.6108643020548935
@@ -10553,7 +10511,6 @@ Chem-R,retrosynthesis,uspto_test_3950,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_3951,10,10,1.7480673485460894
 Chem-R,retrosynthesis,uspto_test_3952,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_3953,10,10,0.639031859650177
-Chem-R,retrosynthesis,uspto_test_3954,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_3955,10,10,0.8018185525433373
 Chem-R,retrosynthesis,uspto_test_3956,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_3957,10,10,1.4708084763221114
@@ -10616,7 +10573,6 @@ Chem-R,retrosynthesis,uspto_test_4013,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_4014,10,10,0.639031859650177
 Chem-R,retrosynthesis,uspto_test_4015,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_4016,10,10,-0.0
-Chem-R,retrosynthesis,uspto_test_4017,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_4018,10,10,1.1935496040981333
 Chem-R,retrosynthesis,uspto_test_4019,10,10,1.2206072645530175
 Chem-R,retrosynthesis,uspto_test_4020,10,10,-0.0
@@ -10625,7 +10581,6 @@ Chem-R,retrosynthesis,uspto_test_4022,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_4023,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_4024,10,10,1.7480673485460894
 Chem-R,retrosynthesis,uspto_test_4025,10,10,0.3250829733914482
-Chem-R,retrosynthesis,uspto_test_4026,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_4027,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_4028,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_4029,10,10,0.3250829733914482
@@ -10835,7 +10790,6 @@ Chem-R,retrosynthesis,uspto_test_4232,10,10,0.8979457248567798
 Chem-R,retrosynthesis,uspto_test_4233,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_4234,10,10,0.9404479886553263
 Chem-R,retrosynthesis,uspto_test_4235,10,10,1.8343719702816237
-Chem-R,retrosynthesis,uspto_test_4236,10,10,1.0296530140645737
 Chem-R,retrosynthesis,uspto_test_4237,10,10,1.6434177197931799
 Chem-R,retrosynthesis,uspto_test_4238,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_4239,10,10,-0.0
@@ -10911,7 +10865,6 @@ Chem-R,retrosynthesis,uspto_test_4308,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_4309,10,10,0.5004024235381879
 Chem-R,retrosynthesis,uspto_test_4310,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_4311,10,10,1.7480673485460894
-Chem-R,retrosynthesis,uspto_test_4312,10,10,1.2798542258336676
 Chem-R,retrosynthesis,uspto_test_4313,10,10,1.2275294114572126
 Chem-R,retrosynthesis,uspto_test_4314,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_4315,10,10,-0.0
@@ -11158,7 +11111,6 @@ Chem-R,retrosynthesis,uspto_test_4555,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_4556,10,10,1.2798542258336676
 Chem-R,retrosynthesis,uspto_test_4557,10,10,0.8018185525433373
 Chem-R,retrosynthesis,uspto_test_4558,10,10,1.3592367006650063
-Chem-R,retrosynthesis,uspto_test_4559,10,10,1.6434177197931799
 Chem-R,retrosynthesis,uspto_test_4560,10,10,0.3250829733914482
 Chem-R,retrosynthesis,uspto_test_4561,10,10,0.8018185525433373
 Chem-R,retrosynthesis,uspto_test_4562,10,10,0.3250829733914482
@@ -11245,7 +11197,6 @@ Chem-R,retrosynthesis,uspto_test_4642,10,10,0.8018185525433373
 Chem-R,retrosynthesis,uspto_test_4643,10,10,0.5004024235381879
 Chem-R,retrosynthesis,uspto_test_4644,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_4645,10,10,-0.0
-Chem-R,retrosynthesis,uspto_test_4646,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_4647,10,10,0.6931471805599453
 Chem-R,retrosynthesis,uspto_test_4648,10,10,1.3592367006650063
 Chem-R,retrosynthesis,uspto_test_4649,10,10,0.3250829733914482
@@ -11415,7 +11366,6 @@ Chem-R,retrosynthesis,uspto_test_4812,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_4813,10,10,1.2206072645530175
 Chem-R,retrosynthesis,uspto_test_4814,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_4815,10,10,-0.0
-Chem-R,retrosynthesis,uspto_test_4816,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_4817,10,10,1.4708084763221114
 Chem-R,retrosynthesis,uspto_test_4818,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_4819,10,10,-0.0
@@ -11441,7 +11391,6 @@ Chem-R,retrosynthesis,uspto_test_4838,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_4839,10,10,0.5004024235381879
 Chem-R,retrosynthesis,uspto_test_4840,10,10,-0.0
 Chem-R,retrosynthesis,uspto_test_4841,10,10,-0.0
-Chem-R,retrosynthesis,uspto_test_4842,10,10,0.5004024235381879
 Chem-R,retrosynthesis,uspto_test_4843,10,10,0.5004024235381879
 Chem-R,retrosynthesis,uspto_test_4844,10,10,1.2275294114572126
 Chem-R,retrosynthesis,uspto_test_4845,10,10,2.1639556568820564
@@ -22719,15 +22668,11 @@ ChemDFM-R,retrosynthesis,uspto_test_9,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_10,10,10,0.639031859650177
 ChemDFM-R,retrosynthesis,uspto_test_11,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_12,10,10,1.366158847569202
-ChemDFM-R,retrosynthesis,uspto_test_13,10,10,2.1639556568820564
-ChemDFM-R,retrosynthesis,uspto_test_14,10,10,0.6108643020548935
 ChemDFM-R,retrosynthesis,uspto_test_15,10,10,0.8018185525433373
 ChemDFM-R,retrosynthesis,uspto_test_16,10,10,0.8018185525433373
-ChemDFM-R,retrosynthesis,uspto_test_17,10,10,0.8018185525433373
 ChemDFM-R,retrosynthesis,uspto_test_18,10,10,0.5004024235381879
 ChemDFM-R,retrosynthesis,uspto_test_19,10,10,0.8979457248567798
 ChemDFM-R,retrosynthesis,uspto_test_20,10,10,1.2798542258336676
-ChemDFM-R,retrosynthesis,uspto_test_21,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_22,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_23,10,10,0.639031859650177
 ChemDFM-R,retrosynthesis,uspto_test_24,10,10,0.6730116670092565
@@ -22744,7 +22689,6 @@ ChemDFM-R,retrosynthesis,uspto_test_34,10,10,1.0888999753452238
 ChemDFM-R,retrosynthesis,uspto_test_35,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_36,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_37,10,10,0.3250829733914482
-ChemDFM-R,retrosynthesis,uspto_test_38,10,10,0.8979457248567798
 ChemDFM-R,retrosynthesis,uspto_test_39,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_40,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_41,10,10,0.6108643020548935
@@ -22865,7 +22809,6 @@ ChemDFM-R,retrosynthesis,uspto_test_155,10,10,1.7480673485460894
 ChemDFM-R,retrosynthesis,uspto_test_156,10,10,0.5004024235381879
 ChemDFM-R,retrosynthesis,uspto_test_157,10,10,0.8979457248567798
 ChemDFM-R,retrosynthesis,uspto_test_158,10,10,0.639031859650177
-ChemDFM-R,retrosynthesis,uspto_test_159,10,10,1.0888999753452238
 ChemDFM-R,retrosynthesis,uspto_test_160,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_161,10,10,0.5004024235381879
 ChemDFM-R,retrosynthesis,uspto_test_162,10,10,0.6108643020548935
@@ -22929,7 +22872,6 @@ ChemDFM-R,retrosynthesis,uspto_test_219,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_220,10,10,0.6730116670092565
 ChemDFM-R,retrosynthesis,uspto_test_221,10,10,1.0888999753452238
 ChemDFM-R,retrosynthesis,uspto_test_222,10,10,2.0253262207700677
-ChemDFM-R,retrosynthesis,uspto_test_223,10,10,0.5004024235381879
 ChemDFM-R,retrosynthesis,uspto_test_224,10,10,1.3592367006650063
 ChemDFM-R,retrosynthesis,uspto_test_225,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_226,10,10,0.6730116670092565
@@ -23224,7 +23166,6 @@ ChemDFM-R,retrosynthesis,uspto_test_514,10,10,1.2275294114572126
 ChemDFM-R,retrosynthesis,uspto_test_515,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_516,10,10,0.8018185525433373
 ChemDFM-R,retrosynthesis,uspto_test_517,10,10,0.6108643020548935
-ChemDFM-R,retrosynthesis,uspto_test_518,10,10,1.4708084763221114
 ChemDFM-R,retrosynthesis,uspto_test_519,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_520,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_521,10,10,0.639031859650177
@@ -23319,7 +23260,6 @@ ChemDFM-R,retrosynthesis,uspto_test_609,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_610,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_611,10,10,1.1935496040981333
 ChemDFM-R,retrosynthesis,uspto_test_612,10,10,0.639031859650177
-ChemDFM-R,retrosynthesis,uspto_test_613,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_614,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_615,10,10,0.639031859650177
 ChemDFM-R,retrosynthesis,uspto_test_616,10,10,0.8018185525433373
@@ -23559,7 +23499,6 @@ ChemDFM-R,retrosynthesis,uspto_test_849,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_850,10,10,0.8018185525433373
 ChemDFM-R,retrosynthesis,uspto_test_851,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_852,10,10,-0.0
-ChemDFM-R,retrosynthesis,uspto_test_853,10,10,0.9502705392332347
 ChemDFM-R,retrosynthesis,uspto_test_854,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_855,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_856,10,10,0.6730116670092565
@@ -23777,14 +23716,12 @@ ChemDFM-R,retrosynthesis,uspto_test_1067,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_1068,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_1069,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_1070,10,10,0.6108643020548935
-ChemDFM-R,retrosynthesis,uspto_test_1071,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_1072,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_1073,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_1074,10,10,0.8018185525433373
 ChemDFM-R,retrosynthesis,uspto_test_1075,10,10,0.8018185525433373
 ChemDFM-R,retrosynthesis,uspto_test_1076,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_1077,10,10,-0.0
-ChemDFM-R,retrosynthesis,uspto_test_1078,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_1079,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_1080,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_1081,10,10,0.9433483923290392
@@ -23848,7 +23785,6 @@ ChemDFM-R,retrosynthesis,uspto_test_1138,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_1139,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_1140,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_1141,10,10,1.2206072645530175
-ChemDFM-R,retrosynthesis,uspto_test_1142,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_1143,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_1144,10,10,0.5004024235381879
 ChemDFM-R,retrosynthesis,uspto_test_1145,10,10,0.9433483923290392
@@ -24088,7 +24024,6 @@ ChemDFM-R,retrosynthesis,uspto_test_1378,10,10,0.6931471805599453
 ChemDFM-R,retrosynthesis,uspto_test_1379,10,10,0.8979457248567798
 ChemDFM-R,retrosynthesis,uspto_test_1380,10,10,0.639031859650177
 ChemDFM-R,retrosynthesis,uspto_test_1381,10,10,-0.0
-ChemDFM-R,retrosynthesis,uspto_test_1382,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_1383,10,10,0.5004024235381879
 ChemDFM-R,retrosynthesis,uspto_test_1384,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_1385,10,10,0.6931471805599453
@@ -24183,7 +24118,6 @@ ChemDFM-R,retrosynthesis,uspto_test_1473,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_1474,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_1475,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_1476,10,10,0.639031859650177
-ChemDFM-R,retrosynthesis,uspto_test_1477,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_1478,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_1479,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_1480,10,10,1.0888999753452238
@@ -24217,7 +24151,6 @@ ChemDFM-R,retrosynthesis,uspto_test_1507,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_1508,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_1509,10,10,0.8018185525433373
 ChemDFM-R,retrosynthesis,uspto_test_1510,10,10,-0.0
-ChemDFM-R,retrosynthesis,uspto_test_1511,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_1512,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_1513,10,10,0.6108643020548935
 ChemDFM-R,retrosynthesis,uspto_test_1514,10,10,0.5004024235381879
@@ -24284,9 +24217,7 @@ ChemDFM-R,retrosynthesis,uspto_test_1574,10,10,1.366158847569202
 ChemDFM-R,retrosynthesis,uspto_test_1575,10,10,0.5004024235381879
 ChemDFM-R,retrosynthesis,uspto_test_1576,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_1577,10,10,1.2275294114572126
-ChemDFM-R,retrosynthesis,uspto_test_1578,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_1579,10,10,-0.0
-ChemDFM-R,retrosynthesis,uspto_test_1580,10,10,0.8018185525433373
 ChemDFM-R,retrosynthesis,uspto_test_1581,10,10,1.6094379124341003
 ChemDFM-R,retrosynthesis,uspto_test_1582,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_1583,10,10,-0.0
@@ -24421,7 +24352,6 @@ ChemDFM-R,retrosynthesis,uspto_test_1711,10,10,1.0296530140645737
 ChemDFM-R,retrosynthesis,uspto_test_1712,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_1713,10,10,0.5004024235381879
 ChemDFM-R,retrosynthesis,uspto_test_1714,10,10,-0.0
-ChemDFM-R,retrosynthesis,uspto_test_1715,10,10,0.6730116670092565
 ChemDFM-R,retrosynthesis,uspto_test_1716,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_1717,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_1718,10,10,0.8979457248567798
@@ -24452,7 +24382,6 @@ ChemDFM-R,retrosynthesis,uspto_test_1742,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_1743,10,10,1.1682824501765625
 ChemDFM-R,retrosynthesis,uspto_test_1744,10,10,0.8979457248567798
 ChemDFM-R,retrosynthesis,uspto_test_1745,10,10,-0.0
-ChemDFM-R,retrosynthesis,uspto_test_1746,10,10,0.5004024235381879
 ChemDFM-R,retrosynthesis,uspto_test_1747,10,10,0.5004024235381879
 ChemDFM-R,retrosynthesis,uspto_test_1748,10,10,1.2798542258336676
 ChemDFM-R,retrosynthesis,uspto_test_1749,10,10,-0.0
@@ -24908,7 +24837,6 @@ ChemDFM-R,retrosynthesis,uspto_test_2198,10,10,1.8866967846580784
 ChemDFM-R,retrosynthesis,uspto_test_2199,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_2200,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_2201,10,10,0.6931471805599453
-ChemDFM-R,retrosynthesis,uspto_test_2202,10,10,0.639031859650177
 ChemDFM-R,retrosynthesis,uspto_test_2203,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_2204,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_2205,10,10,-0.0
@@ -24982,7 +24910,6 @@ ChemDFM-R,retrosynthesis,uspto_test_2272,10,10,0.6108643020548935
 ChemDFM-R,retrosynthesis,uspto_test_2273,10,10,0.5004024235381879
 ChemDFM-R,retrosynthesis,uspto_test_2274,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_2275,10,10,0.5004024235381879
-ChemDFM-R,retrosynthesis,uspto_test_2276,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_2277,10,10,0.6730116670092565
 ChemDFM-R,retrosynthesis,uspto_test_2278,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_2279,10,10,0.6108643020548935
@@ -24990,7 +24917,6 @@ ChemDFM-R,retrosynthesis,uspto_test_2280,10,10,0.6108643020548935
 ChemDFM-R,retrosynthesis,uspto_test_2281,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_2282,10,10,1.2798542258336676
 ChemDFM-R,retrosynthesis,uspto_test_2283,10,10,-0.0
-ChemDFM-R,retrosynthesis,uspto_test_2284,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_2285,10,10,2.0253262207700677
 ChemDFM-R,retrosynthesis,uspto_test_2286,10,10,0.5004024235381879
 ChemDFM-R,retrosynthesis,uspto_test_2287,10,10,0.3250829733914482
@@ -25140,8 +25066,6 @@ ChemDFM-R,retrosynthesis,uspto_test_2430,10,10,1.6094379124341003
 ChemDFM-R,retrosynthesis,uspto_test_2431,10,10,0.5004024235381879
 ChemDFM-R,retrosynthesis,uspto_test_2432,10,10,0.6931471805599453
 ChemDFM-R,retrosynthesis,uspto_test_2433,10,10,-0.0
-ChemDFM-R,retrosynthesis,uspto_test_2434,10,10,-0.0
-ChemDFM-R,retrosynthesis,uspto_test_2435,10,10,1.7480673485460894
 ChemDFM-R,retrosynthesis,uspto_test_2436,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_2437,10,10,0.6730116670092565
 ChemDFM-R,retrosynthesis,uspto_test_2438,10,10,0.8979457248567798
@@ -25289,7 +25213,6 @@ ChemDFM-R,retrosynthesis,uspto_test_2579,10,10,0.9404479886553263
 ChemDFM-R,retrosynthesis,uspto_test_2580,10,10,0.6108643020548935
 ChemDFM-R,retrosynthesis,uspto_test_2581,10,10,0.639031859650177
 ChemDFM-R,retrosynthesis,uspto_test_2582,10,10,-0.0
-ChemDFM-R,retrosynthesis,uspto_test_2583,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_2584,10,10,0.6730116670092565
 ChemDFM-R,retrosynthesis,uspto_test_2585,10,10,1.4184836619456564
 ChemDFM-R,retrosynthesis,uspto_test_2586,10,10,-0.0
@@ -25367,7 +25290,6 @@ ChemDFM-R,retrosynthesis,uspto_test_2657,10,10,0.8018185525433373
 ChemDFM-R,retrosynthesis,uspto_test_2658,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_2659,10,10,0.6931471805599453
 ChemDFM-R,retrosynthesis,uspto_test_2660,10,10,1.2206072645530175
-ChemDFM-R,retrosynthesis,uspto_test_2661,10,10,0.6931471805599453
 ChemDFM-R,retrosynthesis,uspto_test_2662,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_2663,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_2664,10,10,1.4184836619456564
@@ -25396,7 +25318,6 @@ ChemDFM-R,retrosynthesis,uspto_test_2686,10,10,0.639031859650177
 ChemDFM-R,retrosynthesis,uspto_test_2687,10,10,0.6730116670092565
 ChemDFM-R,retrosynthesis,uspto_test_2688,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_2689,10,10,-0.0
-ChemDFM-R,retrosynthesis,uspto_test_2690,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_2691,10,10,0.8018185525433373
 ChemDFM-R,retrosynthesis,uspto_test_2692,10,10,0.639031859650177
 ChemDFM-R,retrosynthesis,uspto_test_2693,10,10,0.3250829733914482
@@ -25406,7 +25327,6 @@ ChemDFM-R,retrosynthesis,uspto_test_2696,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_2697,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_2698,10,10,0.8979457248567798
 ChemDFM-R,retrosynthesis,uspto_test_2699,10,10,-0.0
-ChemDFM-R,retrosynthesis,uspto_test_2700,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_2701,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_2702,10,10,0.5004024235381879
 ChemDFM-R,retrosynthesis,uspto_test_2703,10,10,1.3592367006650063
@@ -25433,7 +25353,6 @@ ChemDFM-R,retrosynthesis,uspto_test_2723,10,10,0.5004024235381879
 ChemDFM-R,retrosynthesis,uspto_test_2724,10,10,0.5004024235381879
 ChemDFM-R,retrosynthesis,uspto_test_2725,10,10,0.8979457248567798
 ChemDFM-R,retrosynthesis,uspto_test_2726,10,10,-0.0
-ChemDFM-R,retrosynthesis,uspto_test_2727,10,10,1.2798542258336676
 ChemDFM-R,retrosynthesis,uspto_test_2728,10,10,0.5004024235381879
 ChemDFM-R,retrosynthesis,uspto_test_2729,10,10,0.8018185525433373
 ChemDFM-R,retrosynthesis,uspto_test_2730,10,10,0.6730116670092565
@@ -25680,7 +25599,6 @@ ChemDFM-R,retrosynthesis,uspto_test_2970,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_2971,10,10,0.6730116670092565
 ChemDFM-R,retrosynthesis,uspto_test_2972,10,10,2.0253262207700677
 ChemDFM-R,retrosynthesis,uspto_test_2973,10,10,0.9433483923290392
-ChemDFM-R,retrosynthesis,uspto_test_2974,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_2975,10,10,1.3592367006650063
 ChemDFM-R,retrosynthesis,uspto_test_2976,10,10,0.5004024235381879
 ChemDFM-R,retrosynthesis,uspto_test_2977,10,10,-0.0
@@ -25696,7 +25614,6 @@ ChemDFM-R,retrosynthesis,uspto_test_2986,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_2987,10,10,0.9433483923290392
 ChemDFM-R,retrosynthesis,uspto_test_2988,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_2989,10,10,-0.0
-ChemDFM-R,retrosynthesis,uspto_test_2990,10,10,1.0296530140645737
 ChemDFM-R,retrosynthesis,uspto_test_2991,10,10,1.8343719702816237
 ChemDFM-R,retrosynthesis,uspto_test_2992,10,10,0.6931471805599453
 ChemDFM-R,retrosynthesis,uspto_test_2993,10,10,-0.0
@@ -25762,7 +25679,6 @@ ChemDFM-R,retrosynthesis,uspto_test_3052,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_3053,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_3054,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_3055,10,10,0.3250829733914482
-ChemDFM-R,retrosynthesis,uspto_test_3056,10,10,0.6730116670092565
 ChemDFM-R,retrosynthesis,uspto_test_3057,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_3058,10,10,0.6730116670092565
 ChemDFM-R,retrosynthesis,uspto_test_3059,10,10,-0.0
@@ -25783,7 +25699,6 @@ ChemDFM-R,retrosynthesis,uspto_test_3073,10,10,0.6931471805599453
 ChemDFM-R,retrosynthesis,uspto_test_3074,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_3075,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_3076,10,10,1.2275294114572126
-ChemDFM-R,retrosynthesis,uspto_test_3077,10,10,1.5047882836811908
 ChemDFM-R,retrosynthesis,uspto_test_3078,10,10,0.8018185525433373
 ChemDFM-R,retrosynthesis,uspto_test_3079,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_3080,10,10,0.9502705392332347
@@ -25807,7 +25722,6 @@ ChemDFM-R,retrosynthesis,uspto_test_3097,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_3098,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_3099,10,10,0.9433483923290392
 ChemDFM-R,retrosynthesis,uspto_test_3100,10,10,-0.0
-ChemDFM-R,retrosynthesis,uspto_test_3101,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_3102,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_3103,10,10,0.639031859650177
 ChemDFM-R,retrosynthesis,uspto_test_3104,10,10,1.2206072645530175
@@ -26011,7 +25925,6 @@ ChemDFM-R,retrosynthesis,uspto_test_3301,10,10,1.2206072645530175
 ChemDFM-R,retrosynthesis,uspto_test_3302,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_3303,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_3304,10,10,-0.0
-ChemDFM-R,retrosynthesis,uspto_test_3305,10,10,1.8343719702816237
 ChemDFM-R,retrosynthesis,uspto_test_3306,10,10,0.8018185525433373
 ChemDFM-R,retrosynthesis,uspto_test_3307,10,10,1.0296530140645737
 ChemDFM-R,retrosynthesis,uspto_test_3308,10,10,0.5004024235381879
@@ -26098,7 +26011,6 @@ ChemDFM-R,retrosynthesis,uspto_test_3388,10,10,1.2206072645530175
 ChemDFM-R,retrosynthesis,uspto_test_3389,10,10,1.2275294114572126
 ChemDFM-R,retrosynthesis,uspto_test_3390,10,10,1.4708084763221114
 ChemDFM-R,retrosynthesis,uspto_test_3391,10,10,-0.0
-ChemDFM-R,retrosynthesis,uspto_test_3392,10,10,1.2798542258336676
 ChemDFM-R,retrosynthesis,uspto_test_3393,10,10,0.5004024235381879
 ChemDFM-R,retrosynthesis,uspto_test_3394,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_3395,10,10,-0.0
@@ -26151,7 +26063,6 @@ ChemDFM-R,retrosynthesis,uspto_test_3441,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_3442,10,10,0.9404479886553263
 ChemDFM-R,retrosynthesis,uspto_test_3443,10,10,1.1935496040981333
 ChemDFM-R,retrosynthesis,uspto_test_3444,10,10,0.3250829733914482
-ChemDFM-R,retrosynthesis,uspto_test_3445,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_3446,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_3447,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_3448,10,10,-0.0
@@ -26172,7 +26083,6 @@ ChemDFM-R,retrosynthesis,uspto_test_3462,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_3463,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_3464,10,10,0.8979457248567798
 ChemDFM-R,retrosynthesis,uspto_test_3465,10,10,0.6931471805599453
-ChemDFM-R,retrosynthesis,uspto_test_3466,10,10,0.8018185525433373
 ChemDFM-R,retrosynthesis,uspto_test_3467,10,10,1.6094379124341003
 ChemDFM-R,retrosynthesis,uspto_test_3468,10,10,1.4708084763221114
 ChemDFM-R,retrosynthesis,uspto_test_3469,10,10,1.0296530140645737
@@ -26412,7 +26322,6 @@ ChemDFM-R,retrosynthesis,uspto_test_3702,10,10,0.5004024235381879
 ChemDFM-R,retrosynthesis,uspto_test_3703,10,10,0.6108643020548935
 ChemDFM-R,retrosynthesis,uspto_test_3704,10,10,0.639031859650177
 ChemDFM-R,retrosynthesis,uspto_test_3705,10,10,0.3250829733914482
-ChemDFM-R,retrosynthesis,uspto_test_3706,10,10,0.9433483923290392
 ChemDFM-R,retrosynthesis,uspto_test_3707,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_3708,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_3709,10,10,-0.0
@@ -26584,11 +26493,9 @@ ChemDFM-R,retrosynthesis,uspto_test_3874,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_3875,10,10,0.5004024235381879
 ChemDFM-R,retrosynthesis,uspto_test_3876,10,10,0.6730116670092565
 ChemDFM-R,retrosynthesis,uspto_test_3877,10,10,-0.0
-ChemDFM-R,retrosynthesis,uspto_test_3878,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_3879,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_3880,10,10,0.6730116670092565
 ChemDFM-R,retrosynthesis,uspto_test_3881,10,10,0.5004024235381879
-ChemDFM-R,retrosynthesis,uspto_test_3882,10,10,0.639031859650177
 ChemDFM-R,retrosynthesis,uspto_test_3883,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_3884,10,10,1.0888999753452238
 ChemDFM-R,retrosynthesis,uspto_test_3885,10,10,-0.0
@@ -26660,7 +26567,6 @@ ChemDFM-R,retrosynthesis,uspto_test_3950,10,10,0.6931471805599453
 ChemDFM-R,retrosynthesis,uspto_test_3951,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_3952,10,10,0.9433483923290392
 ChemDFM-R,retrosynthesis,uspto_test_3953,10,10,0.6108643020548935
-ChemDFM-R,retrosynthesis,uspto_test_3954,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_3955,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_3956,10,10,0.6730116670092565
 ChemDFM-R,retrosynthesis,uspto_test_3957,10,10,1.1682824501765625
@@ -26723,7 +26629,6 @@ ChemDFM-R,retrosynthesis,uspto_test_4013,10,10,0.9404479886553263
 ChemDFM-R,retrosynthesis,uspto_test_4014,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_4015,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_4016,10,10,0.3250829733914482
-ChemDFM-R,retrosynthesis,uspto_test_4017,10,10,0.6108643020548935
 ChemDFM-R,retrosynthesis,uspto_test_4018,10,10,1.0296530140645737
 ChemDFM-R,retrosynthesis,uspto_test_4019,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_4020,10,10,0.3250829733914482
@@ -26732,7 +26637,6 @@ ChemDFM-R,retrosynthesis,uspto_test_4022,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_4023,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_4024,10,10,0.639031859650177
 ChemDFM-R,retrosynthesis,uspto_test_4025,10,10,-0.0
-ChemDFM-R,retrosynthesis,uspto_test_4026,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_4027,10,10,1.1682824501765625
 ChemDFM-R,retrosynthesis,uspto_test_4028,10,10,0.9502705392332347
 ChemDFM-R,retrosynthesis,uspto_test_4029,10,10,0.6730116670092565
@@ -26942,7 +26846,6 @@ ChemDFM-R,retrosynthesis,uspto_test_4232,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_4233,10,10,1.2206072645530175
 ChemDFM-R,retrosynthesis,uspto_test_4234,10,10,1.3592367006650063
 ChemDFM-R,retrosynthesis,uspto_test_4235,10,10,-0.0
-ChemDFM-R,retrosynthesis,uspto_test_4236,10,10,0.5004024235381879
 ChemDFM-R,retrosynthesis,uspto_test_4237,10,10,1.0296530140645737
 ChemDFM-R,retrosynthesis,uspto_test_4238,10,10,0.6931471805599453
 ChemDFM-R,retrosynthesis,uspto_test_4239,10,10,0.5004024235381879
@@ -27018,7 +26921,6 @@ ChemDFM-R,retrosynthesis,uspto_test_4308,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_4309,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_4310,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_4311,10,10,0.3250829733914482
-ChemDFM-R,retrosynthesis,uspto_test_4312,10,10,0.639031859650177
 ChemDFM-R,retrosynthesis,uspto_test_4313,10,10,0.9404479886553263
 ChemDFM-R,retrosynthesis,uspto_test_4314,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_4315,10,10,-0.0
@@ -27265,7 +27167,6 @@ ChemDFM-R,retrosynthesis,uspto_test_4555,10,10,0.5004024235381879
 ChemDFM-R,retrosynthesis,uspto_test_4556,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_4557,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_4558,10,10,1.5047882836811908
-ChemDFM-R,retrosynthesis,uspto_test_4559,10,10,0.6730116670092565
 ChemDFM-R,retrosynthesis,uspto_test_4560,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_4561,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_4562,10,10,1.6434177197931799
@@ -27352,7 +27253,6 @@ ChemDFM-R,retrosynthesis,uspto_test_4642,10,10,1.2798542258336676
 ChemDFM-R,retrosynthesis,uspto_test_4643,10,10,0.639031859650177
 ChemDFM-R,retrosynthesis,uspto_test_4644,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_4645,10,10,0.3250829733914482
-ChemDFM-R,retrosynthesis,uspto_test_4646,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_4647,10,10,0.6108643020548935
 ChemDFM-R,retrosynthesis,uspto_test_4648,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_4649,10,10,0.5004024235381879
@@ -27522,7 +27422,6 @@ ChemDFM-R,retrosynthesis,uspto_test_4812,10,10,1.3592367006650063
 ChemDFM-R,retrosynthesis,uspto_test_4813,10,10,0.6108643020548935
 ChemDFM-R,retrosynthesis,uspto_test_4814,10,10,1.1682824501765625
 ChemDFM-R,retrosynthesis,uspto_test_4815,10,10,-0.0
-ChemDFM-R,retrosynthesis,uspto_test_4816,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_4817,10,10,1.5571130980576458
 ChemDFM-R,retrosynthesis,uspto_test_4818,10,10,0.9433483923290392
 ChemDFM-R,retrosynthesis,uspto_test_4819,10,10,-0.0
@@ -27548,7 +27447,6 @@ ChemDFM-R,retrosynthesis,uspto_test_4838,10,10,-0.0
 ChemDFM-R,retrosynthesis,uspto_test_4839,10,10,0.6730116670092565
 ChemDFM-R,retrosynthesis,uspto_test_4840,10,10,0.639031859650177
 ChemDFM-R,retrosynthesis,uspto_test_4841,10,10,0.5004024235381879
-ChemDFM-R,retrosynthesis,uspto_test_4842,10,10,0.3250829733914482
 ChemDFM-R,retrosynthesis,uspto_test_4843,10,10,1.3592367006650063
 ChemDFM-R,retrosynthesis,uspto_test_4844,10,10,1.2206072645530175
 ChemDFM-R,retrosynthesis,uspto_test_4845,10,10,1.1682824501765625
@@ -38826,15 +38724,11 @@ ether-0,retrosynthesis,uspto_test_9,10,10,1.4708084763221114
 ether-0,retrosynthesis,uspto_test_10,10,10,-0.0
 ether-0,retrosynthesis,uspto_test_11,10,10,0.9404479886553263
 ether-0,retrosynthesis,uspto_test_12,10,10,0.639031859650177
-ether-0,retrosynthesis,uspto_test_13,10,10,-0.0
-ether-0,retrosynthesis,uspto_test_14,10,10,1.6957425341696346
 ether-0,retrosynthesis,uspto_test_15,10,10,1.2275294114572126
 ether-0,retrosynthesis,uspto_test_16,10,10,1.6094379124341003
-ether-0,retrosynthesis,uspto_test_17,10,10,1.8343719702816237
 ether-0,retrosynthesis,uspto_test_18,10,10,0.9404479886553263
 ether-0,retrosynthesis,uspto_test_19,10,10,1.4184836619456564
 ether-0,retrosynthesis,uspto_test_20,10,10,-0.0
-ether-0,retrosynthesis,uspto_test_21,10,10,0.5004024235381879
 ether-0,retrosynthesis,uspto_test_22,10,10,1.0888999753452238
 ether-0,retrosynthesis,uspto_test_23,10,10,0.3250829733914482
 ether-0,retrosynthesis,uspto_test_24,10,10,0.3250829733914482
@@ -38851,7 +38745,6 @@ ether-0,retrosynthesis,uspto_test_34,10,10,0.639031859650177
 ether-0,retrosynthesis,uspto_test_35,10,10,0.3250829733914482
 ether-0,retrosynthesis,uspto_test_36,10,10,0.9404479886553263
 ether-0,retrosynthesis,uspto_test_37,10,10,0.6730116670092565
-ether-0,retrosynthesis,uspto_test_38,10,10,1.1682824501765625
 ether-0,retrosynthesis,uspto_test_39,10,10,1.4978661367769954
 ether-0,retrosynthesis,uspto_test_40,10,10,1.2798542258336676
 ether-0,retrosynthesis,uspto_test_41,10,10,1.313834033192747
@@ -38972,7 +38865,6 @@ ether-0,retrosynthesis,uspto_test_155,10,10,0.6108643020548935
 ether-0,retrosynthesis,uspto_test_156,10,10,0.9404479886553263
 ether-0,retrosynthesis,uspto_test_157,10,10,-0.0
 ether-0,retrosynthesis,uspto_test_158,10,10,0.639031859650177
-ether-0,retrosynthesis,uspto_test_159,10,10,1.4184836619456564
 ether-0,retrosynthesis,uspto_test_160,10,10,1.0296530140645737
 ether-0,retrosynthesis,uspto_test_161,10,10,1.366158847569202
 ether-0,retrosynthesis,uspto_test_162,10,10,1.6094379124341003
@@ -39036,7 +38928,6 @@ ether-0,retrosynthesis,uspto_test_219,10,10,1.4708084763221114
 ether-0,retrosynthesis,uspto_test_220,10,10,1.5047882836811908
 ether-0,retrosynthesis,uspto_test_221,10,10,0.9404479886553263
 ether-0,retrosynthesis,uspto_test_222,10,10,1.1935496040981333
-ether-0,retrosynthesis,uspto_test_223,10,10,1.3592367006650063
 ether-0,retrosynthesis,uspto_test_224,10,10,1.0296530140645737
 ether-0,retrosynthesis,uspto_test_225,10,10,1.6434177197931799
 ether-0,retrosynthesis,uspto_test_226,10,10,0.3250829733914482
@@ -39331,7 +39222,6 @@ ether-0,retrosynthesis,uspto_test_514,10,10,0.9404479886553263
 ether-0,retrosynthesis,uspto_test_515,10,10,1.6957425341696346
 ether-0,retrosynthesis,uspto_test_516,10,10,0.6108643020548935
 ether-0,retrosynthesis,uspto_test_517,10,10,1.9730014063936128
-ether-0,retrosynthesis,uspto_test_518,10,10,1.0888999753452238
 ether-0,retrosynthesis,uspto_test_519,10,10,0.5004024235381879
 ether-0,retrosynthesis,uspto_test_520,10,10,1.3592367006650063
 ether-0,retrosynthesis,uspto_test_521,10,10,0.3250829733914482
@@ -39426,7 +39316,6 @@ ether-0,retrosynthesis,uspto_test_609,10,10,1.7480673485460894
 ether-0,retrosynthesis,uspto_test_610,10,10,1.7480673485460894
 ether-0,retrosynthesis,uspto_test_611,10,10,1.0888999753452238
 ether-0,retrosynthesis,uspto_test_612,10,10,0.8018185525433373
-ether-0,retrosynthesis,uspto_test_613,10,10,0.639031859650177
 ether-0,retrosynthesis,uspto_test_614,10,10,0.639031859650177
 ether-0,retrosynthesis,uspto_test_615,10,10,0.5004024235381879
 ether-0,retrosynthesis,uspto_test_616,10,10,0.639031859650177
@@ -39666,7 +39555,6 @@ ether-0,retrosynthesis,uspto_test_849,10,10,1.6094379124341003
 ether-0,retrosynthesis,uspto_test_850,10,10,1.5047882836811908
 ether-0,retrosynthesis,uspto_test_851,10,10,0.639031859650177
 ether-0,retrosynthesis,uspto_test_852,10,10,1.3592367006650063
-ether-0,retrosynthesis,uspto_test_853,10,10,1.3592367006650063
 ether-0,retrosynthesis,uspto_test_854,10,10,0.8979457248567798
 ether-0,retrosynthesis,uspto_test_855,10,10,0.6931471805599453
 ether-0,retrosynthesis,uspto_test_856,10,10,-0.0
@@ -39884,14 +39772,12 @@ ether-0,retrosynthesis,uspto_test_1067,10,10,1.3321790402101223
 ether-0,retrosynthesis,uspto_test_1068,10,9,1.5229550675313184
 ether-0,retrosynthesis,uspto_test_1069,10,10,0.3250829733914482
 ether-0,retrosynthesis,uspto_test_1070,10,10,1.2798542258336676
-ether-0,retrosynthesis,uspto_test_1071,10,10,1.8343719702816237
 ether-0,retrosynthesis,uspto_test_1072,10,10,0.639031859650177
 ether-0,retrosynthesis,uspto_test_1073,10,10,1.6094379124341003
 ether-0,retrosynthesis,uspto_test_1074,10,10,-0.0
 ether-0,retrosynthesis,uspto_test_1075,10,10,2.0253262207700677
 ether-0,retrosynthesis,uspto_test_1076,10,10,1.1682824501765625
 ether-0,retrosynthesis,uspto_test_1077,10,10,0.9404479886553263
-ether-0,retrosynthesis,uspto_test_1078,10,10,0.8018185525433373
 ether-0,retrosynthesis,uspto_test_1079,10,10,0.3250829733914482
 ether-0,retrosynthesis,uspto_test_1080,10,10,2.0253262207700677
 ether-0,retrosynthesis,uspto_test_1081,10,10,0.5004024235381879
@@ -39955,7 +39841,6 @@ ether-0,retrosynthesis,uspto_test_1138,10,10,-0.0
 ether-0,retrosynthesis,uspto_test_1139,10,10,-0.0
 ether-0,retrosynthesis,uspto_test_1140,10,10,0.639031859650177
 ether-0,retrosynthesis,uspto_test_1141,10,10,1.6957425341696346
-ether-0,retrosynthesis,uspto_test_1142,10,10,-0.0
 ether-0,retrosynthesis,uspto_test_1143,10,10,1.4978661367769954
 ether-0,retrosynthesis,uspto_test_1144,10,10,1.9730014063936128
 ether-0,retrosynthesis,uspto_test_1145,10,10,0.8018185525433373
@@ -40195,7 +40080,6 @@ ether-0,retrosynthesis,uspto_test_1378,10,10,0.3250829733914482
 ether-0,retrosynthesis,uspto_test_1379,10,10,1.6434177197931799
 ether-0,retrosynthesis,uspto_test_1380,10,10,1.8343719702816237
 ether-0,retrosynthesis,uspto_test_1381,10,10,2.3025850929940455
-ether-0,retrosynthesis,uspto_test_1382,10,10,1.6094379124341003
 ether-0,retrosynthesis,uspto_test_1383,10,10,1.4708084763221114
 ether-0,retrosynthesis,uspto_test_1384,10,10,0.8018185525433373
 ether-0,retrosynthesis,uspto_test_1385,10,10,1.6957425341696346
@@ -40290,7 +40174,6 @@ ether-0,retrosynthesis,uspto_test_1473,10,10,1.4978661367769954
 ether-0,retrosynthesis,uspto_test_1474,10,10,1.3592367006650063
 ether-0,retrosynthesis,uspto_test_1475,10,10,1.8343719702816237
 ether-0,retrosynthesis,uspto_test_1476,10,10,2.1639556568820564
-ether-0,retrosynthesis,uspto_test_1477,10,10,1.5571130980576458
 ether-0,retrosynthesis,uspto_test_1478,10,10,0.639031859650177
 ether-0,retrosynthesis,uspto_test_1479,10,10,1.2275294114572126
 ether-0,retrosynthesis,uspto_test_1480,10,10,0.9433483923290392
@@ -40324,7 +40207,6 @@ ether-0,retrosynthesis,uspto_test_1507,10,10,1.3592367006650063
 ether-0,retrosynthesis,uspto_test_1508,10,9,1.4270610433807247
 ether-0,retrosynthesis,uspto_test_1509,10,10,1.4184836619456564
 ether-0,retrosynthesis,uspto_test_1510,10,10,-0.0
-ether-0,retrosynthesis,uspto_test_1511,10,10,0.8018185525433373
 ether-0,retrosynthesis,uspto_test_1512,10,10,0.9404479886553263
 ether-0,retrosynthesis,uspto_test_1513,10,10,1.8866967846580784
 ether-0,retrosynthesis,uspto_test_1514,10,10,1.6434177197931799
@@ -40391,9 +40273,7 @@ ether-0,retrosynthesis,uspto_test_1574,10,10,1.2798542258336676
 ether-0,retrosynthesis,uspto_test_1575,10,10,1.8343719702816237
 ether-0,retrosynthesis,uspto_test_1576,10,10,1.9730014063936128
 ether-0,retrosynthesis,uspto_test_1577,10,10,0.9404479886553263
-ether-0,retrosynthesis,uspto_test_1578,10,10,1.7480673485460894
 ether-0,retrosynthesis,uspto_test_1579,10,10,0.9404479886553263
-ether-0,retrosynthesis,uspto_test_1580,10,10,0.9433483923290392
 ether-0,retrosynthesis,uspto_test_1581,10,10,-0.0
 ether-0,retrosynthesis,uspto_test_1582,10,10,0.5004024235381879
 ether-0,retrosynthesis,uspto_test_1583,10,10,1.1935496040981333
@@ -40528,7 +40408,6 @@ ether-0,retrosynthesis,uspto_test_1711,10,10,1.8343719702816237
 ether-0,retrosynthesis,uspto_test_1712,10,10,1.4184836619456564
 ether-0,retrosynthesis,uspto_test_1713,10,10,0.3250829733914482
 ether-0,retrosynthesis,uspto_test_1714,10,10,-0.0
-ether-0,retrosynthesis,uspto_test_1715,10,10,1.5047882836811908
 ether-0,retrosynthesis,uspto_test_1716,10,10,2.0253262207700677
 ether-0,retrosynthesis,uspto_test_1717,10,10,1.3592367006650063
 ether-0,retrosynthesis,uspto_test_1718,10,10,0.3250829733914482
@@ -40559,7 +40438,6 @@ ether-0,retrosynthesis,uspto_test_1742,10,10,0.3250829733914482
 ether-0,retrosynthesis,uspto_test_1743,10,10,1.6957425341696346
 ether-0,retrosynthesis,uspto_test_1744,10,10,0.8979457248567798
 ether-0,retrosynthesis,uspto_test_1745,10,10,1.3592367006650063
-ether-0,retrosynthesis,uspto_test_1746,10,10,2.1639556568820564
 ether-0,retrosynthesis,uspto_test_1747,10,10,1.6434177197931799
 ether-0,retrosynthesis,uspto_test_1748,10,10,1.2275294114572126
 ether-0,retrosynthesis,uspto_test_1749,10,10,0.8018185525433373
@@ -41015,7 +40893,6 @@ ether-0,retrosynthesis,uspto_test_2198,10,10,1.6094379124341003
 ether-0,retrosynthesis,uspto_test_2199,10,10,0.5004024235381879
 ether-0,retrosynthesis,uspto_test_2200,10,10,1.8343719702816237
 ether-0,retrosynthesis,uspto_test_2201,10,10,0.3250829733914482
-ether-0,retrosynthesis,uspto_test_2202,10,10,0.639031859650177
 ether-0,retrosynthesis,uspto_test_2203,10,10,1.6094379124341003
 ether-0,retrosynthesis,uspto_test_2204,10,10,1.0888999753452238
 ether-0,retrosynthesis,uspto_test_2205,10,10,0.3250829733914482
@@ -41089,7 +40966,6 @@ ether-0,retrosynthesis,uspto_test_2272,10,10,2.0253262207700677
 ether-0,retrosynthesis,uspto_test_2273,10,10,0.5004024235381879
 ether-0,retrosynthesis,uspto_test_2274,10,10,1.3592367006650063
 ether-0,retrosynthesis,uspto_test_2275,10,10,1.9730014063936128
-ether-0,retrosynthesis,uspto_test_2276,10,10,0.8979457248567798
 ether-0,retrosynthesis,uspto_test_2277,10,10,1.0888999753452238
 ether-0,retrosynthesis,uspto_test_2278,10,10,2.1639556568820564
 ether-0,retrosynthesis,uspto_test_2279,10,10,0.9404479886553263
@@ -41097,7 +40973,6 @@ ether-0,retrosynthesis,uspto_test_2280,10,10,1.7480673485460896
 ether-0,retrosynthesis,uspto_test_2281,10,10,1.2275294114572126
 ether-0,retrosynthesis,uspto_test_2282,10,10,1.8866967846580784
 ether-0,retrosynthesis,uspto_test_2283,10,10,1.9730014063936128
-ether-0,retrosynthesis,uspto_test_2284,10,10,1.6094379124341003
 ether-0,retrosynthesis,uspto_test_2285,10,10,-0.0
 ether-0,retrosynthesis,uspto_test_2286,10,10,-0.0
 ether-0,retrosynthesis,uspto_test_2287,10,10,-0.0
@@ -41247,8 +41122,6 @@ ether-0,retrosynthesis,uspto_test_2430,10,10,1.8343719702816237
 ether-0,retrosynthesis,uspto_test_2431,10,10,1.4978661367769954
 ether-0,retrosynthesis,uspto_test_2432,10,10,2.3025850929940455
 ether-0,retrosynthesis,uspto_test_2433,10,10,2.0253262207700677
-ether-0,retrosynthesis,uspto_test_2434,10,10,0.9404479886553263
-ether-0,retrosynthesis,uspto_test_2435,10,10,1.5047882836811908
 ether-0,retrosynthesis,uspto_test_2436,10,10,1.8866967846580784
 ether-0,retrosynthesis,uspto_test_2437,10,10,1.2275294114572126
 ether-0,retrosynthesis,uspto_test_2438,10,9,1.4270610433807247
@@ -41396,7 +41269,6 @@ ether-0,retrosynthesis,uspto_test_2579,10,10,-0.0
 ether-0,retrosynthesis,uspto_test_2580,10,10,1.2275294114572126
 ether-0,retrosynthesis,uspto_test_2581,10,10,0.9433483923290392
 ether-0,retrosynthesis,uspto_test_2582,10,10,1.1682824501765625
-ether-0,retrosynthesis,uspto_test_2583,10,10,0.5004024235381879
 ether-0,retrosynthesis,uspto_test_2584,10,10,0.8018185525433373
 ether-0,retrosynthesis,uspto_test_2585,10,10,0.639031859650177
 ether-0,retrosynthesis,uspto_test_2586,10,10,1.2275294114572126
@@ -41474,7 +41346,6 @@ ether-0,retrosynthesis,uspto_test_2657,10,10,1.1682824501765625
 ether-0,retrosynthesis,uspto_test_2658,10,10,0.3250829733914482
 ether-0,retrosynthesis,uspto_test_2659,10,10,1.3321790402101223
 ether-0,retrosynthesis,uspto_test_2660,10,10,0.6730116670092565
-ether-0,retrosynthesis,uspto_test_2661,10,10,-0.0
 ether-0,retrosynthesis,uspto_test_2662,10,10,1.6094379124341003
 ether-0,retrosynthesis,uspto_test_2663,10,10,0.639031859650177
 ether-0,retrosynthesis,uspto_test_2664,10,10,2.0253262207700677
@@ -41503,7 +41374,6 @@ ether-0,retrosynthesis,uspto_test_2686,10,10,0.3250829733914482
 ether-0,retrosynthesis,uspto_test_2687,10,10,-0.0
 ether-0,retrosynthesis,uspto_test_2688,10,10,1.0888999753452238
 ether-0,retrosynthesis,uspto_test_2689,10,10,0.639031859650177
-ether-0,retrosynthesis,uspto_test_2690,10,10,2.1639556568820564
 ether-0,retrosynthesis,uspto_test_2691,10,10,1.0888999753452238
 ether-0,retrosynthesis,uspto_test_2692,10,10,1.8343719702816237
 ether-0,retrosynthesis,uspto_test_2693,10,10,1.2275294114572126
@@ -41513,7 +41383,6 @@ ether-0,retrosynthesis,uspto_test_2696,10,10,1.6094379124341003
 ether-0,retrosynthesis,uspto_test_2697,10,10,1.6957425341696346
 ether-0,retrosynthesis,uspto_test_2698,10,10,1.8343719702816237
 ether-0,retrosynthesis,uspto_test_2699,10,10,0.3250829733914482
-ether-0,retrosynthesis,uspto_test_2700,10,10,0.8018185525433373
 ether-0,retrosynthesis,uspto_test_2701,10,10,0.639031859650177
 ether-0,retrosynthesis,uspto_test_2702,10,10,1.6094379124341003
 ether-0,retrosynthesis,uspto_test_2703,10,10,1.9730014063936128
@@ -41540,7 +41409,6 @@ ether-0,retrosynthesis,uspto_test_2723,10,10,2.1639556568820564
 ether-0,retrosynthesis,uspto_test_2724,10,10,0.8979457248567798
 ether-0,retrosynthesis,uspto_test_2725,10,10,0.9404479886553263
 ether-0,retrosynthesis,uspto_test_2726,10,10,0.9404479886553263
-ether-0,retrosynthesis,uspto_test_2727,10,10,1.3592367006650063
 ether-0,retrosynthesis,uspto_test_2728,10,10,0.3250829733914482
 ether-0,retrosynthesis,uspto_test_2729,10,10,-0.0
 ether-0,retrosynthesis,uspto_test_2730,10,10,-0.0
@@ -41787,7 +41655,6 @@ ether-0,retrosynthesis,uspto_test_2970,10,10,-0.0
 ether-0,retrosynthesis,uspto_test_2971,10,10,0.9404479886553263
 ether-0,retrosynthesis,uspto_test_2972,10,10,-0.0
 ether-0,retrosynthesis,uspto_test_2973,10,10,1.313834033192747
-ether-0,retrosynthesis,uspto_test_2974,10,10,1.8343719702816237
 ether-0,retrosynthesis,uspto_test_2975,10,10,2.0253262207700677
 ether-0,retrosynthesis,uspto_test_2976,10,10,1.0296530140645737
 ether-0,retrosynthesis,uspto_test_2977,10,10,1.1935496040981333
@@ -41803,7 +41670,6 @@ ether-0,retrosynthesis,uspto_test_2986,10,10,1.6434177197931799
 ether-0,retrosynthesis,uspto_test_2987,10,10,0.3250829733914482
 ether-0,retrosynthesis,uspto_test_2988,10,10,0.9404479886553263
 ether-0,retrosynthesis,uspto_test_2989,10,10,1.6094379124341003
-ether-0,retrosynthesis,uspto_test_2990,10,10,1.9730014063936128
 ether-0,retrosynthesis,uspto_test_2991,10,10,0.6730116670092565
 ether-0,retrosynthesis,uspto_test_2992,10,10,0.8018185525433373
 ether-0,retrosynthesis,uspto_test_2993,10,10,-0.0
@@ -41869,7 +41735,6 @@ ether-0,retrosynthesis,uspto_test_3052,10,10,1.0888999753452238
 ether-0,retrosynthesis,uspto_test_3053,10,10,0.9404479886553263
 ether-0,retrosynthesis,uspto_test_3054,10,10,2.3025850929940455
 ether-0,retrosynthesis,uspto_test_3055,10,10,0.8018185525433373
-ether-0,retrosynthesis,uspto_test_3056,10,10,1.3592367006650063
 ether-0,retrosynthesis,uspto_test_3057,10,10,0.5004024235381879
 ether-0,retrosynthesis,uspto_test_3058,10,9,1.303092403761719
 ether-0,retrosynthesis,uspto_test_3059,10,10,1.8866967846580784
@@ -41890,7 +41755,6 @@ ether-0,retrosynthesis,uspto_test_3073,10,10,0.639031859650177
 ether-0,retrosynthesis,uspto_test_3074,10,10,1.7480673485460894
 ether-0,retrosynthesis,uspto_test_3075,10,10,0.3250829733914482
 ether-0,retrosynthesis,uspto_test_3076,10,10,1.1935496040981333
-ether-0,retrosynthesis,uspto_test_3077,10,10,1.9730014063936128
 ether-0,retrosynthesis,uspto_test_3078,10,10,1.3592367006650063
 ether-0,retrosynthesis,uspto_test_3079,10,10,-0.0
 ether-0,retrosynthesis,uspto_test_3080,10,10,-0.0
@@ -41914,7 +41778,6 @@ ether-0,retrosynthesis,uspto_test_3097,10,10,0.9433483923290392
 ether-0,retrosynthesis,uspto_test_3098,10,10,1.4184836619456564
 ether-0,retrosynthesis,uspto_test_3099,10,10,0.639031859650177
 ether-0,retrosynthesis,uspto_test_3100,10,10,1.2275294114572126
-ether-0,retrosynthesis,uspto_test_3101,10,10,1.0888999753452238
 ether-0,retrosynthesis,uspto_test_3102,10,10,1.8343719702816237
 ether-0,retrosynthesis,uspto_test_3103,10,10,1.3592367006650063
 ether-0,retrosynthesis,uspto_test_3104,10,10,1.3592367006650063
@@ -42118,7 +41981,6 @@ ether-0,retrosynthesis,uspto_test_3301,10,10,0.639031859650177
 ether-0,retrosynthesis,uspto_test_3302,10,10,1.0888999753452238
 ether-0,retrosynthesis,uspto_test_3303,10,10,1.6094379124341003
 ether-0,retrosynthesis,uspto_test_3304,10,10,-0.0
-ether-0,retrosynthesis,uspto_test_3305,10,10,-0.0
 ether-0,retrosynthesis,uspto_test_3306,10,10,0.3250829733914482
 ether-0,retrosynthesis,uspto_test_3307,10,10,0.9404479886553263
 ether-0,retrosynthesis,uspto_test_3308,10,10,0.3250829733914482
@@ -42205,7 +42067,6 @@ ether-0,retrosynthesis,uspto_test_3388,10,10,1.2275294114572126
 ether-0,retrosynthesis,uspto_test_3389,10,10,1.4708084763221114
 ether-0,retrosynthesis,uspto_test_3390,10,10,1.6957425341696346
 ether-0,retrosynthesis,uspto_test_3391,10,10,1.0888999753452238
-ether-0,retrosynthesis,uspto_test_3392,10,10,0.9404479886553263
 ether-0,retrosynthesis,uspto_test_3393,10,10,0.9404479886553263
 ether-0,retrosynthesis,uspto_test_3394,10,10,1.6957425341696346
 ether-0,retrosynthesis,uspto_test_3395,10,10,1.1682824501765625
@@ -42258,7 +42119,6 @@ ether-0,retrosynthesis,uspto_test_3441,10,10,-0.0
 ether-0,retrosynthesis,uspto_test_3442,10,10,1.6957425341696346
 ether-0,retrosynthesis,uspto_test_3443,10,10,0.8979457248567798
 ether-0,retrosynthesis,uspto_test_3444,10,10,1.8866967846580784
-ether-0,retrosynthesis,uspto_test_3445,10,10,2.3025850929940455
 ether-0,retrosynthesis,uspto_test_3446,10,10,0.8018185525433373
 ether-0,retrosynthesis,uspto_test_3447,10,10,1.5047882836811908
 ether-0,retrosynthesis,uspto_test_3448,10,10,1.7480673485460896
@@ -42279,7 +42139,6 @@ ether-0,retrosynthesis,uspto_test_3462,10,10,0.639031859650177
 ether-0,retrosynthesis,uspto_test_3463,10,10,1.3592367006650063
 ether-0,retrosynthesis,uspto_test_3464,10,10,0.8979457248567798
 ether-0,retrosynthesis,uspto_test_3465,10,10,0.5004024235381879
-ether-0,retrosynthesis,uspto_test_3466,10,10,1.8343719702816237
 ether-0,retrosynthesis,uspto_test_3467,10,10,1.4184836619456564
 ether-0,retrosynthesis,uspto_test_3468,10,10,1.0888999753452238
 ether-0,retrosynthesis,uspto_test_3469,10,10,0.639031859650177
@@ -42519,7 +42378,6 @@ ether-0,retrosynthesis,uspto_test_3702,10,10,1.3592367006650063
 ether-0,retrosynthesis,uspto_test_3703,10,10,-0.0
 ether-0,retrosynthesis,uspto_test_3704,10,10,1.6094379124341003
 ether-0,retrosynthesis,uspto_test_3705,10,10,-0.0
-ether-0,retrosynthesis,uspto_test_3706,10,10,1.8343719702816237
 ether-0,retrosynthesis,uspto_test_3707,10,10,1.4978661367769954
 ether-0,retrosynthesis,uspto_test_3708,10,10,-0.0
 ether-0,retrosynthesis,uspto_test_3709,10,10,2.0253262207700677
@@ -42691,11 +42549,9 @@ ether-0,retrosynthesis,uspto_test_3874,10,10,2.1639556568820564
 ether-0,retrosynthesis,uspto_test_3875,10,10,1.4708084763221114
 ether-0,retrosynthesis,uspto_test_3876,10,10,-0.0
 ether-0,retrosynthesis,uspto_test_3877,10,10,1.6957425341696346
-ether-0,retrosynthesis,uspto_test_3878,10,10,1.2206072645530175
 ether-0,retrosynthesis,uspto_test_3879,10,10,0.6931471805599453
 ether-0,retrosynthesis,uspto_test_3880,10,10,0.8979457248567798
 ether-0,retrosynthesis,uspto_test_3881,10,10,0.3250829733914482
-ether-0,retrosynthesis,uspto_test_3882,10,10,0.9404479886553263
 ether-0,retrosynthesis,uspto_test_3883,10,10,1.9730014063936128
 ether-0,retrosynthesis,uspto_test_3884,10,10,1.0888999753452238
 ether-0,retrosynthesis,uspto_test_3885,10,10,1.5571130980576458
@@ -42767,7 +42623,6 @@ ether-0,retrosynthesis,uspto_test_3950,10,10,1.8866967846580784
 ether-0,retrosynthesis,uspto_test_3951,10,10,1.5571130980576458
 ether-0,retrosynthesis,uspto_test_3952,10,9,1.4270610433807247
 ether-0,retrosynthesis,uspto_test_3953,10,10,1.9730014063936128
-ether-0,retrosynthesis,uspto_test_3954,10,10,1.6094379124341003
 ether-0,retrosynthesis,uspto_test_3955,10,10,0.9502705392332347
 ether-0,retrosynthesis,uspto_test_3956,10,10,-0.0
 ether-0,retrosynthesis,uspto_test_3957,10,10,0.3250829733914482
@@ -42830,7 +42685,6 @@ ether-0,retrosynthesis,uspto_test_4013,10,10,0.639031859650177
 ether-0,retrosynthesis,uspto_test_4014,10,10,2.1639556568820564
 ether-0,retrosynthesis,uspto_test_4015,10,10,0.8018185525433373
 ether-0,retrosynthesis,uspto_test_4016,10,10,0.639031859650177
-ether-0,retrosynthesis,uspto_test_4017,10,10,1.6957425341696346
 ether-0,retrosynthesis,uspto_test_4018,10,10,1.6094379124341003
 ether-0,retrosynthesis,uspto_test_4019,10,10,1.2275294114572126
 ether-0,retrosynthesis,uspto_test_4020,10,10,1.4184836619456564
@@ -42839,7 +42693,6 @@ ether-0,retrosynthesis,uspto_test_4022,10,10,1.9730014063936128
 ether-0,retrosynthesis,uspto_test_4023,10,10,1.5571130980576458
 ether-0,retrosynthesis,uspto_test_4024,10,10,0.639031859650177
 ether-0,retrosynthesis,uspto_test_4025,10,10,-0.0
-ether-0,retrosynthesis,uspto_test_4026,10,10,0.8979457248567798
 ether-0,retrosynthesis,uspto_test_4027,10,10,1.6434177197931799
 ether-0,retrosynthesis,uspto_test_4028,10,10,0.639031859650177
 ether-0,retrosynthesis,uspto_test_4029,10,10,0.8018185525433373
@@ -43049,7 +42902,6 @@ ether-0,retrosynthesis,uspto_test_4232,10,10,1.8343719702816237
 ether-0,retrosynthesis,uspto_test_4233,10,10,-0.0
 ether-0,retrosynthesis,uspto_test_4234,10,10,1.2275294114572126
 ether-0,retrosynthesis,uspto_test_4235,10,10,0.639031859650177
-ether-0,retrosynthesis,uspto_test_4236,10,10,0.8979457248567798
 ether-0,retrosynthesis,uspto_test_4237,10,10,0.3250829733914482
 ether-0,retrosynthesis,uspto_test_4238,10,10,2.0253262207700677
 ether-0,retrosynthesis,uspto_test_4239,10,10,1.3592367006650063
@@ -43125,7 +42977,6 @@ ether-0,retrosynthesis,uspto_test_4308,10,10,1.3592367006650063
 ether-0,retrosynthesis,uspto_test_4309,10,10,2.0253262207700677
 ether-0,retrosynthesis,uspto_test_4310,10,10,0.3250829733914482
 ether-0,retrosynthesis,uspto_test_4311,10,10,0.8018185525433373
-ether-0,retrosynthesis,uspto_test_4312,10,10,-0.0
 ether-0,retrosynthesis,uspto_test_4313,10,10,1.6094379124341003
 ether-0,retrosynthesis,uspto_test_4314,10,10,-0.0
 ether-0,retrosynthesis,uspto_test_4315,10,10,0.3250829733914482
@@ -43372,7 +43223,6 @@ ether-0,retrosynthesis,uspto_test_4555,10,10,0.3250829733914482
 ether-0,retrosynthesis,uspto_test_4556,10,10,1.6094379124341003
 ether-0,retrosynthesis,uspto_test_4557,10,10,0.639031859650177
 ether-0,retrosynthesis,uspto_test_4558,10,10,0.5004024235381879
-ether-0,retrosynthesis,uspto_test_4559,10,10,0.639031859650177
 ether-0,retrosynthesis,uspto_test_4560,10,10,1.0888999753452238
 ether-0,retrosynthesis,uspto_test_4561,10,10,0.6730116670092565
 ether-0,retrosynthesis,uspto_test_4562,10,10,0.3250829733914482
@@ -43459,7 +43309,6 @@ ether-0,retrosynthesis,uspto_test_4642,10,10,1.4184836619456564
 ether-0,retrosynthesis,uspto_test_4643,10,10,1.9730014063936128
 ether-0,retrosynthesis,uspto_test_4644,10,10,1.6957425341696346
 ether-0,retrosynthesis,uspto_test_4645,10,10,0.3250829733914482
-ether-0,retrosynthesis,uspto_test_4646,10,9,0.6837389058487535
 ether-0,retrosynthesis,uspto_test_4647,10,10,0.639031859650177
 ether-0,retrosynthesis,uspto_test_4648,10,10,1.6094379124341003
 ether-0,retrosynthesis,uspto_test_4649,10,10,1.0888999753452238
@@ -43629,7 +43478,6 @@ ether-0,retrosynthesis,uspto_test_4812,10,10,0.9433483923290392
 ether-0,retrosynthesis,uspto_test_4813,10,10,0.6931471805599453
 ether-0,retrosynthesis,uspto_test_4814,10,10,0.5004024235381879
 ether-0,retrosynthesis,uspto_test_4815,10,10,1.4978661367769954
-ether-0,retrosynthesis,uspto_test_4816,10,10,1.6434177197931799
 ether-0,retrosynthesis,uspto_test_4817,10,10,1.6094379124341003
 ether-0,retrosynthesis,uspto_test_4818,10,10,0.639031859650177
 ether-0,retrosynthesis,uspto_test_4819,10,10,1.7480673485460894
@@ -43655,7 +43503,6 @@ ether-0,retrosynthesis,uspto_test_4838,10,10,0.639031859650177
 ether-0,retrosynthesis,uspto_test_4839,10,10,-0.0
 ether-0,retrosynthesis,uspto_test_4840,10,10,0.6108643020548935
 ether-0,retrosynthesis,uspto_test_4841,10,10,0.3250829733914482
-ether-0,retrosynthesis,uspto_test_4842,10,10,0.639031859650177
 ether-0,retrosynthesis,uspto_test_4843,10,10,1.1682824501765625
 ether-0,retrosynthesis,uspto_test_4844,10,10,1.3592367006650063
 ether-0,retrosynthesis,uspto_test_4845,10,9,-0.0
@@ -54933,15 +54780,11 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_9,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_10,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_11,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_12,10,1,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_13,10,3,1.0986122886681096
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_14,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_15,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_16,10,0,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_17,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_18,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_19,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_20,10,2,0.6931471805599453
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_21,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_22,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_23,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_24,10,4,1.3862943611198906
@@ -54958,7 +54801,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_34,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_35,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_36,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_37,10,1,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_38,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_39,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_40,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_41,10,4,1.3862943611198906
@@ -55079,7 +54921,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_155,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_156,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_157,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_158,10,3,1.0986122886681096
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_159,10,5,1.6094379124341005
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_160,10,5,1.6094379124341005
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_161,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_162,10,4,1.3862943611198906
@@ -55143,7 +54984,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_219,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_220,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_221,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_222,10,0,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_223,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_224,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_225,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_226,10,0,0.0
@@ -55438,7 +55278,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_514,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_515,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_516,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_517,10,2,0.6931471805599453
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_518,10,7,1.9459101490553132
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_519,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_520,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_521,10,0,0.0
@@ -55533,7 +55372,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_609,10,4,1.3862943611198906
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_610,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_611,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_612,10,1,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_613,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_614,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_615,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_616,10,2,0.6931471805599453
@@ -55773,7 +55611,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_849,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_850,10,7,1.9459101490553132
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_851,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_852,10,0,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_853,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_854,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_855,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_856,10,1,0.0
@@ -55991,14 +55828,12 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_1067,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1068,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1069,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1070,10,3,1.0986122886681096
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_1071,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1072,10,4,1.3862943611198906
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1073,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1074,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1075,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1076,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1077,10,1,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_1078,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1079,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1080,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1081,10,5,1.6094379124341005
@@ -56062,7 +55897,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_1138,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1139,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1140,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1141,10,1,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_1142,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1143,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1144,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1145,10,1,0.0
@@ -56302,7 +56136,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_1378,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1379,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1380,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1381,10,3,1.0986122886681096
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_1382,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1383,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1384,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1385,10,5,1.6094379124341005
@@ -56397,7 +56230,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_1473,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1474,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1475,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1476,10,3,1.0986122886681096
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_1477,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1478,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1479,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1480,10,4,1.3862943611198906
@@ -56431,7 +56263,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_1507,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1508,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1509,10,4,1.3862943611198906
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1510,10,1,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_1511,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1512,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1513,10,7,1.9459101490553132
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1514,10,2,0.6931471805599453
@@ -56498,9 +56329,7 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_1574,10,5,1.6094379124341005
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1575,10,5,1.6094379124341005
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1576,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1577,10,1,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_1578,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1579,10,4,1.3862943611198906
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_1580,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1581,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1582,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1583,10,3,1.0986122886681096
@@ -56635,7 +56464,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_1711,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1712,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1713,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1714,10,3,1.0986122886681096
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_1715,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1716,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1717,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1718,10,3,1.0986122886681096
@@ -56666,7 +56494,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_1742,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1743,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1744,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1745,10,2,0.6931471805599453
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_1746,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1747,10,4,1.3862943611198906
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1748,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_1749,10,2,0.6931471805599453
@@ -57122,7 +56949,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_2198,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2199,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2200,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2201,10,1,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_2202,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2203,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2204,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2205,10,0,0.0
@@ -57196,7 +57022,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_2272,10,7,1.9459101490553132
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2273,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2274,10,5,1.6094379124341005
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2275,10,3,1.0986122886681096
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_2276,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2277,10,6,1.791759469228055
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2278,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2279,10,1,0.0
@@ -57204,7 +57029,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_2280,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2281,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2282,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2283,10,0,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_2284,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2285,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2286,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2287,10,1,0.0
@@ -57354,8 +57178,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_2430,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2431,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2432,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2433,10,4,1.3862943611198906
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_2434,10,1,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_2435,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2436,10,5,1.6094379124341005
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2437,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2438,10,2,0.6931471805599453
@@ -57503,7 +57325,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_2579,10,6,1.791759469228055
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2580,10,5,1.6094379124341005
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2581,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2582,10,5,1.6094379124341005
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_2583,10,5,1.6094379124341005
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2584,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2585,10,5,1.6094379124341005
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2586,10,0,0.0
@@ -57581,7 +57402,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_2657,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2658,10,4,1.3862943611198906
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2659,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2660,10,1,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_2661,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2662,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2663,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2664,10,1,0.0
@@ -57610,7 +57430,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_2686,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2687,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2688,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2689,10,3,1.0986122886681096
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_2690,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2691,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2692,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2693,10,0,0.0
@@ -57620,7 +57439,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_2696,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2697,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2698,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2699,10,1,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_2700,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2701,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2702,10,6,1.791759469228055
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2703,10,1,0.0
@@ -57647,7 +57465,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_2723,10,4,1.3862943611198906
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2724,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2725,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2726,10,0,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_2727,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2728,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2729,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2730,10,3,1.0986122886681096
@@ -57894,7 +57711,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_2970,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2971,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2972,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2973,10,3,1.0986122886681096
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_2974,10,6,1.5607104090414063
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2975,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2976,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2977,10,2,0.6931471805599453
@@ -57910,7 +57726,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_2986,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2987,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2988,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2989,10,0,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_2990,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2991,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2992,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_2993,10,4,1.3862943611198906
@@ -57976,7 +57791,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_3052,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3053,10,4,1.3862943611198906
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3054,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3055,10,0,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_3056,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3057,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3058,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3059,10,2,0.6931471805599453
@@ -57997,7 +57811,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_3073,10,6,1.791759469228055
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3074,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3075,10,4,1.3862943611198906
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3076,10,0,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_3077,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3078,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3079,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3080,10,2,0.6931471805599453
@@ -58021,7 +57834,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_3097,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3098,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3099,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3100,10,1,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_3101,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3102,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3103,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3104,10,0,0.0
@@ -58225,7 +58037,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_3301,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3302,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3303,10,4,1.3862943611198906
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3304,10,1,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_3305,10,8,1.732867951399863
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3306,10,4,1.3862943611198906
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3307,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3308,10,0,0.0
@@ -58312,7 +58123,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_3388,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3389,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3390,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3391,10,0,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_3392,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3393,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3394,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3395,10,3,1.0986122886681096
@@ -58365,7 +58175,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_3441,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3442,10,4,1.3862943611198906
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3443,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3444,10,1,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_3445,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3446,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3447,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3448,10,1,0.0
@@ -58386,7 +58195,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_3462,10,7,1.9459101490553132
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3463,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3464,10,5,1.6094379124341005
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3465,10,1,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_3466,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3467,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3468,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3469,10,1,0.0
@@ -58626,7 +58434,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_3702,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3703,10,5,1.6094379124341005
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3704,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3705,10,3,1.0986122886681096
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_3706,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3707,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3708,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3709,10,3,1.0986122886681096
@@ -58798,11 +58605,9 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_3874,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3875,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3876,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3877,10,2,0.6931471805599453
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_3878,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3879,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3880,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3881,10,0,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_3882,10,5,1.6094379124341005
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3883,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3884,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3885,10,1,0.0
@@ -58874,7 +58679,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_3950,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3951,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3952,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3953,10,1,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_3954,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3955,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3956,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_3957,10,2,0.6931471805599453
@@ -58937,7 +58741,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_4013,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4014,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4015,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4016,10,0,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_4017,10,4,1.3862943611198906
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4018,10,4,1.3862943611198906
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4019,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4020,10,1,0.0
@@ -58946,7 +58749,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_4022,10,6,1.791759469228055
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4023,10,6,1.791759469228055
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4024,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4025,10,4,1.3862943611198906
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_4026,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4027,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4028,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4029,10,4,1.3862943611198906
@@ -59156,7 +58958,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_4232,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4233,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4234,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4235,10,2,0.6931471805599453
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_4236,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4237,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4238,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4239,10,1,0.0
@@ -59232,7 +59033,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_4308,10,5,1.6094379124341005
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4309,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4310,10,5,1.6094379124341005
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4311,10,0,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_4312,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4313,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4314,10,4,1.3862943611198906
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4315,10,1,0.0
@@ -59479,7 +59279,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_4555,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4556,10,4,1.3862943611198906
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4557,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4558,10,0,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_4559,10,9,2.1972245773362196
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4560,10,7,1.9459101490553132
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4561,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4562,10,5,1.6094379124341005
@@ -59566,7 +59365,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_4642,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4643,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4644,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4645,10,1,0.0
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_4646,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4647,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4648,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4649,10,5,1.3321790402101223
@@ -59736,7 +59534,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_4812,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4813,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4814,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4815,10,2,0.6931471805599453
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_4816,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4817,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4818,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4819,10,2,0.6931471805599453
@@ -59762,7 +59559,6 @@ DeepSeek-R1-Distill,retrosynthesis,uspto_test_4838,10,2,0.6931471805599453
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4839,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4840,10,3,1.0986122886681096
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4841,10,4,1.3862943611198906
-DeepSeek-R1-Distill,retrosynthesis,uspto_test_4842,10,1,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4843,10,0,0.0
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4844,10,4,1.3862943611198906
 DeepSeek-R1-Distill,retrosynthesis,uspto_test_4845,10,2,0.6931471805599453
@@ -71040,15 +70836,11 @@ Chem-R-Faithful,retrosynthesis,uspto_test_9,10,10,0.639031859650177
 Chem-R-Faithful,retrosynthesis,uspto_test_10,10,10,1.2798542258336676
 Chem-R-Faithful,retrosynthesis,uspto_test_11,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_12,10,10,0.8018185525433373
-Chem-R-Faithful,retrosynthesis,uspto_test_13,10,10,0.639031859650177
-Chem-R-Faithful,retrosynthesis,uspto_test_14,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_15,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_16,10,10,0.3250829733914482
-Chem-R-Faithful,retrosynthesis,uspto_test_17,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_18,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_19,10,10,0.8979457248567798
 Chem-R-Faithful,retrosynthesis,uspto_test_20,10,10,-0.0
-Chem-R-Faithful,retrosynthesis,uspto_test_21,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_22,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_23,10,10,1.4184836619456564
 Chem-R-Faithful,retrosynthesis,uspto_test_24,10,10,0.5004024235381879
@@ -71065,7 +70857,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_34,10,10,1.6957425341696346
 Chem-R-Faithful,retrosynthesis,uspto_test_35,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_36,10,10,0.9433483923290392
 Chem-R-Faithful,retrosynthesis,uspto_test_37,10,10,0.6931471805599453
-Chem-R-Faithful,retrosynthesis,uspto_test_38,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_39,10,10,0.639031859650177
 Chem-R-Faithful,retrosynthesis,uspto_test_40,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_41,10,10,1.0296530140645737
@@ -71186,7 +70977,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_155,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_156,10,10,0.6108643020548935
 Chem-R-Faithful,retrosynthesis,uspto_test_157,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_158,10,10,0.3250829733914482
-Chem-R-Faithful,retrosynthesis,uspto_test_159,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_160,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_161,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_162,10,10,2.0253262207700677
@@ -71250,7 +71040,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_219,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_220,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_221,10,10,0.8018185525433373
 Chem-R-Faithful,retrosynthesis,uspto_test_222,10,10,1.6434177197931799
-Chem-R-Faithful,retrosynthesis,uspto_test_223,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_224,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_225,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_226,10,10,-0.0
@@ -71545,7 +71334,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_514,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_515,10,10,0.639031859650177
 Chem-R-Faithful,retrosynthesis,uspto_test_516,10,10,1.5047882836811908
 Chem-R-Faithful,retrosynthesis,uspto_test_517,10,10,-0.0
-Chem-R-Faithful,retrosynthesis,uspto_test_518,10,10,1.3592367006650063
 Chem-R-Faithful,retrosynthesis,uspto_test_519,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_520,10,10,1.1935496040981333
 Chem-R-Faithful,retrosynthesis,uspto_test_521,10,10,0.5004024235381879
@@ -71640,7 +71428,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_609,10,10,1.8343719702816237
 Chem-R-Faithful,retrosynthesis,uspto_test_610,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_611,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_612,10,10,1.4184836619456564
-Chem-R-Faithful,retrosynthesis,uspto_test_613,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_614,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_615,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_616,10,10,0.8018185525433373
@@ -71880,7 +71667,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_849,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_850,10,10,1.5047882836811908
 Chem-R-Faithful,retrosynthesis,uspto_test_851,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_852,10,10,1.2206072645530175
-Chem-R-Faithful,retrosynthesis,uspto_test_853,10,10,1.1935496040981333
 Chem-R-Faithful,retrosynthesis,uspto_test_854,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_855,10,10,1.8343719702816237
 Chem-R-Faithful,retrosynthesis,uspto_test_856,10,10,1.1682824501765625
@@ -72098,14 +71884,12 @@ Chem-R-Faithful,retrosynthesis,uspto_test_1067,10,10,0.9404479886553263
 Chem-R-Faithful,retrosynthesis,uspto_test_1068,10,10,0.9404479886553263
 Chem-R-Faithful,retrosynthesis,uspto_test_1069,10,10,1.1682824501765625
 Chem-R-Faithful,retrosynthesis,uspto_test_1070,10,10,0.6108643020548935
-Chem-R-Faithful,retrosynthesis,uspto_test_1071,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_1072,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1073,10,10,1.5571130980576458
 Chem-R-Faithful,retrosynthesis,uspto_test_1074,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1075,10,10,1.1682824501765625
 Chem-R-Faithful,retrosynthesis,uspto_test_1076,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1077,10,10,-0.0
-Chem-R-Faithful,retrosynthesis,uspto_test_1078,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1079,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1080,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1081,10,10,0.3250829733914482
@@ -72169,7 +71953,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_1138,10,10,1.0888999753452238
 Chem-R-Faithful,retrosynthesis,uspto_test_1139,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1140,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_1141,10,10,-0.0
-Chem-R-Faithful,retrosynthesis,uspto_test_1142,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1143,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1144,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1145,10,10,1.6094379124341003
@@ -72409,7 +72192,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_1378,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1379,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_1380,10,10,1.0888999753452238
 Chem-R-Faithful,retrosynthesis,uspto_test_1381,10,10,0.3250829733914482
-Chem-R-Faithful,retrosynthesis,uspto_test_1382,10,10,0.6108643020548935
 Chem-R-Faithful,retrosynthesis,uspto_test_1383,10,10,0.6931471805599453
 Chem-R-Faithful,retrosynthesis,uspto_test_1384,10,10,1.0549201679861442
 Chem-R-Faithful,retrosynthesis,uspto_test_1385,10,10,0.9433483923290392
@@ -72504,7 +72286,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_1473,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1474,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1475,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1476,10,10,0.3250829733914482
-Chem-R-Faithful,retrosynthesis,uspto_test_1477,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1478,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1479,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1480,10,10,0.3250829733914482
@@ -72538,7 +72319,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_1507,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1508,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1509,10,10,1.0549201679861442
 Chem-R-Faithful,retrosynthesis,uspto_test_1510,10,10,-0.0
-Chem-R-Faithful,retrosynthesis,uspto_test_1511,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_1512,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1513,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1514,10,10,-0.0
@@ -72605,9 +72385,7 @@ Chem-R-Faithful,retrosynthesis,uspto_test_1574,10,10,0.8979457248567798
 Chem-R-Faithful,retrosynthesis,uspto_test_1575,10,10,0.5004024235381879
 Chem-R-Faithful,retrosynthesis,uspto_test_1576,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1577,10,10,1.2275294114572126
-Chem-R-Faithful,retrosynthesis,uspto_test_1578,10,10,0.6108643020548935
 Chem-R-Faithful,retrosynthesis,uspto_test_1579,10,10,1.0888999753452238
-Chem-R-Faithful,retrosynthesis,uspto_test_1580,10,10,1.1682824501765625
 Chem-R-Faithful,retrosynthesis,uspto_test_1581,10,10,0.9404479886553263
 Chem-R-Faithful,retrosynthesis,uspto_test_1582,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1583,10,10,-0.0
@@ -72742,7 +72520,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_1711,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1712,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1713,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1714,10,10,1.4708084763221114
-Chem-R-Faithful,retrosynthesis,uspto_test_1715,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1716,10,10,0.5004024235381879
 Chem-R-Faithful,retrosynthesis,uspto_test_1717,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_1718,10,10,0.5004024235381879
@@ -72773,7 +72550,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_1742,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1743,10,10,0.639031859650177
 Chem-R-Faithful,retrosynthesis,uspto_test_1744,10,10,0.8979457248567798
 Chem-R-Faithful,retrosynthesis,uspto_test_1745,10,10,-0.0
-Chem-R-Faithful,retrosynthesis,uspto_test_1746,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_1747,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_1748,10,10,0.639031859650177
 Chem-R-Faithful,retrosynthesis,uspto_test_1749,10,10,-0.0
@@ -73229,7 +73005,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_2198,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2199,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2200,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2201,10,10,-0.0
-Chem-R-Faithful,retrosynthesis,uspto_test_2202,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2203,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2204,10,10,1.7480673485460894
 Chem-R-Faithful,retrosynthesis,uspto_test_2205,10,10,0.3250829733914482
@@ -73303,7 +73078,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_2272,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2273,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2274,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2275,10,10,1.4978661367769954
-Chem-R-Faithful,retrosynthesis,uspto_test_2276,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2277,10,10,0.9433483923290392
 Chem-R-Faithful,retrosynthesis,uspto_test_2278,10,10,0.9433483923290392
 Chem-R-Faithful,retrosynthesis,uspto_test_2279,10,10,0.3250829733914482
@@ -73311,7 +73085,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_2280,10,10,1.9730014063936128
 Chem-R-Faithful,retrosynthesis,uspto_test_2281,10,10,0.6931471805599453
 Chem-R-Faithful,retrosynthesis,uspto_test_2282,10,10,1.0888999753452238
 Chem-R-Faithful,retrosynthesis,uspto_test_2283,10,10,-0.0
-Chem-R-Faithful,retrosynthesis,uspto_test_2284,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2285,10,10,1.0888999753452238
 Chem-R-Faithful,retrosynthesis,uspto_test_2286,10,10,1.1935496040981333
 Chem-R-Faithful,retrosynthesis,uspto_test_2287,10,10,1.3592367006650063
@@ -73461,8 +73234,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_2430,10,10,1.2275294114572126
 Chem-R-Faithful,retrosynthesis,uspto_test_2431,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2432,10,10,1.0888999753452238
 Chem-R-Faithful,retrosynthesis,uspto_test_2433,10,10,-0.0
-Chem-R-Faithful,retrosynthesis,uspto_test_2434,10,10,-0.0
-Chem-R-Faithful,retrosynthesis,uspto_test_2435,10,10,2.0253262207700677
 Chem-R-Faithful,retrosynthesis,uspto_test_2436,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2437,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_2438,10,10,-0.0
@@ -73610,7 +73381,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_2579,10,10,1.4184836619456564
 Chem-R-Faithful,retrosynthesis,uspto_test_2580,10,10,0.9433483923290392
 Chem-R-Faithful,retrosynthesis,uspto_test_2581,10,10,0.6730116670092565
 Chem-R-Faithful,retrosynthesis,uspto_test_2582,10,10,0.8018185525433373
-Chem-R-Faithful,retrosynthesis,uspto_test_2583,10,10,0.5004024235381879
 Chem-R-Faithful,retrosynthesis,uspto_test_2584,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_2585,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2586,10,10,1.4978661367769954
@@ -73688,7 +73458,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_2657,10,10,0.6108643020548935
 Chem-R-Faithful,retrosynthesis,uspto_test_2658,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2659,10,10,0.639031859650177
 Chem-R-Faithful,retrosynthesis,uspto_test_2660,10,10,0.8018185525433373
-Chem-R-Faithful,retrosynthesis,uspto_test_2661,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_2662,10,10,0.5004024235381879
 Chem-R-Faithful,retrosynthesis,uspto_test_2663,10,10,0.5004024235381879
 Chem-R-Faithful,retrosynthesis,uspto_test_2664,10,10,0.8979457248567798
@@ -73717,7 +73486,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_2686,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2687,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2688,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2689,10,10,-0.0
-Chem-R-Faithful,retrosynthesis,uspto_test_2690,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2691,10,10,0.639031859650177
 Chem-R-Faithful,retrosynthesis,uspto_test_2692,10,10,0.5004024235381879
 Chem-R-Faithful,retrosynthesis,uspto_test_2693,10,10,1.3592367006650063
@@ -73727,7 +73495,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_2696,10,10,1.4978661367769954
 Chem-R-Faithful,retrosynthesis,uspto_test_2697,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2698,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_2699,10,10,0.6730116670092565
-Chem-R-Faithful,retrosynthesis,uspto_test_2700,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2701,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2702,10,10,1.1682824501765625
 Chem-R-Faithful,retrosynthesis,uspto_test_2703,10,10,0.3250829733914482
@@ -73754,7 +73521,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_2723,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2724,10,10,0.5004024235381879
 Chem-R-Faithful,retrosynthesis,uspto_test_2725,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2726,10,10,-0.0
-Chem-R-Faithful,retrosynthesis,uspto_test_2727,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2728,10,10,0.8979457248567798
 Chem-R-Faithful,retrosynthesis,uspto_test_2729,10,10,0.8018185525433373
 Chem-R-Faithful,retrosynthesis,uspto_test_2730,10,10,-0.0
@@ -74001,7 +73767,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_2970,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2971,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2972,10,10,0.6730116670092565
 Chem-R-Faithful,retrosynthesis,uspto_test_2973,10,10,-0.0
-Chem-R-Faithful,retrosynthesis,uspto_test_2974,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2975,10,10,1.6094379124341003
 Chem-R-Faithful,retrosynthesis,uspto_test_2976,10,10,0.6730116670092565
 Chem-R-Faithful,retrosynthesis,uspto_test_2977,10,10,-0.0
@@ -74017,7 +73782,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_2986,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2987,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_2988,10,10,1.3592367006650063
 Chem-R-Faithful,retrosynthesis,uspto_test_2989,10,10,-0.0
-Chem-R-Faithful,retrosynthesis,uspto_test_2990,10,10,0.6730116670092565
 Chem-R-Faithful,retrosynthesis,uspto_test_2991,10,10,1.0888999753452238
 Chem-R-Faithful,retrosynthesis,uspto_test_2992,10,10,1.1682824501765625
 Chem-R-Faithful,retrosynthesis,uspto_test_2993,10,10,-0.0
@@ -74083,7 +73847,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_3052,10,10,0.5004024235381879
 Chem-R-Faithful,retrosynthesis,uspto_test_3053,10,10,0.639031859650177
 Chem-R-Faithful,retrosynthesis,uspto_test_3054,10,10,0.6931471805599453
 Chem-R-Faithful,retrosynthesis,uspto_test_3055,10,10,-0.0
-Chem-R-Faithful,retrosynthesis,uspto_test_3056,10,10,0.639031859650177
 Chem-R-Faithful,retrosynthesis,uspto_test_3057,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_3058,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_3059,10,10,0.8018185525433373
@@ -74104,7 +73867,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_3073,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_3074,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_3075,10,10,1.4184836619456564
 Chem-R-Faithful,retrosynthesis,uspto_test_3076,10,10,1.1682824501765625
-Chem-R-Faithful,retrosynthesis,uspto_test_3077,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_3078,10,10,0.639031859650177
 Chem-R-Faithful,retrosynthesis,uspto_test_3079,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_3080,10,10,-0.0
@@ -74128,7 +73890,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_3097,10,10,0.9433483923290392
 Chem-R-Faithful,retrosynthesis,uspto_test_3098,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_3099,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_3100,10,10,0.8018185525433373
-Chem-R-Faithful,retrosynthesis,uspto_test_3101,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_3102,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_3103,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_3104,10,10,0.9433483923290392
@@ -74332,7 +74093,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_3301,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_3302,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_3303,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_3304,10,10,-0.0
-Chem-R-Faithful,retrosynthesis,uspto_test_3305,10,10,1.0888999753452238
 Chem-R-Faithful,retrosynthesis,uspto_test_3306,10,10,1.2275294114572126
 Chem-R-Faithful,retrosynthesis,uspto_test_3307,10,10,1.2206072645530175
 Chem-R-Faithful,retrosynthesis,uspto_test_3308,10,10,1.4708084763221114
@@ -74419,7 +74179,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_3388,10,10,2.0253262207700677
 Chem-R-Faithful,retrosynthesis,uspto_test_3389,10,10,1.2206072645530175
 Chem-R-Faithful,retrosynthesis,uspto_test_3390,10,10,0.9433483923290392
 Chem-R-Faithful,retrosynthesis,uspto_test_3391,10,10,-0.0
-Chem-R-Faithful,retrosynthesis,uspto_test_3392,10,10,0.6730116670092565
 Chem-R-Faithful,retrosynthesis,uspto_test_3393,10,10,0.6931471805599453
 Chem-R-Faithful,retrosynthesis,uspto_test_3394,10,10,1.8866967846580784
 Chem-R-Faithful,retrosynthesis,uspto_test_3395,10,10,-0.0
@@ -74472,7 +74231,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_3441,10,10,1.2798542258336676
 Chem-R-Faithful,retrosynthesis,uspto_test_3442,10,10,1.2275294114572126
 Chem-R-Faithful,retrosynthesis,uspto_test_3443,10,10,0.5004024235381879
 Chem-R-Faithful,retrosynthesis,uspto_test_3444,10,10,-0.0
-Chem-R-Faithful,retrosynthesis,uspto_test_3445,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_3446,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_3447,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_3448,10,10,1.0888999753452238
@@ -74493,7 +74251,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_3462,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_3463,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_3464,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_3465,10,10,-0.0
-Chem-R-Faithful,retrosynthesis,uspto_test_3466,10,10,1.4184836619456564
 Chem-R-Faithful,retrosynthesis,uspto_test_3467,10,10,2.1639556568820564
 Chem-R-Faithful,retrosynthesis,uspto_test_3468,10,10,2.0253262207700677
 Chem-R-Faithful,retrosynthesis,uspto_test_3469,10,10,1.1682824501765625
@@ -74733,7 +74490,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_3702,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_3703,10,10,0.5004024235381879
 Chem-R-Faithful,retrosynthesis,uspto_test_3704,10,10,1.8866967846580784
 Chem-R-Faithful,retrosynthesis,uspto_test_3705,10,10,0.3250829733914482
-Chem-R-Faithful,retrosynthesis,uspto_test_3706,10,10,1.5047882836811908
 Chem-R-Faithful,retrosynthesis,uspto_test_3707,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_3708,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_3709,10,10,-0.0
@@ -74905,11 +74661,9 @@ Chem-R-Faithful,retrosynthesis,uspto_test_3874,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_3875,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_3876,10,10,0.9433483923290392
 Chem-R-Faithful,retrosynthesis,uspto_test_3877,10,10,1.0296530140645737
-Chem-R-Faithful,retrosynthesis,uspto_test_3878,10,10,1.2206072645530175
 Chem-R-Faithful,retrosynthesis,uspto_test_3879,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_3880,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_3881,10,10,-0.0
-Chem-R-Faithful,retrosynthesis,uspto_test_3882,10,10,1.6094379124341003
 Chem-R-Faithful,retrosynthesis,uspto_test_3883,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_3884,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_3885,10,10,0.3250829733914482
@@ -74981,7 +74735,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_3950,10,10,0.6730116670092565
 Chem-R-Faithful,retrosynthesis,uspto_test_3951,10,10,0.6730116670092565
 Chem-R-Faithful,retrosynthesis,uspto_test_3952,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_3953,10,10,0.9433483923290392
-Chem-R-Faithful,retrosynthesis,uspto_test_3954,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_3955,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_3956,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_3957,10,10,-0.0
@@ -75044,7 +74797,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_4013,10,10,0.639031859650177
 Chem-R-Faithful,retrosynthesis,uspto_test_4014,10,10,1.2206072645530175
 Chem-R-Faithful,retrosynthesis,uspto_test_4015,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_4016,10,10,-0.0
-Chem-R-Faithful,retrosynthesis,uspto_test_4017,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_4018,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_4019,10,10,0.639031859650177
 Chem-R-Faithful,retrosynthesis,uspto_test_4020,10,10,1.3592367006650063
@@ -75053,7 +74805,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_4022,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_4023,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_4024,10,10,2.1639556568820564
 Chem-R-Faithful,retrosynthesis,uspto_test_4025,10,10,0.3250829733914482
-Chem-R-Faithful,retrosynthesis,uspto_test_4026,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_4027,10,10,1.3592367006650063
 Chem-R-Faithful,retrosynthesis,uspto_test_4028,10,10,0.3250829733914482
 Chem-R-Faithful,retrosynthesis,uspto_test_4029,10,10,-0.0
@@ -75263,7 +75014,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_4232,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_4233,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_4234,10,10,2.3025850929940455
 Chem-R-Faithful,retrosynthesis,uspto_test_4235,10,10,-0.0
-Chem-R-Faithful,retrosynthesis,uspto_test_4236,10,10,0.8018185525433373
 Chem-R-Faithful,retrosynthesis,uspto_test_4237,10,10,1.2206072645530175
 Chem-R-Faithful,retrosynthesis,uspto_test_4238,10,10,0.639031859650177
 Chem-R-Faithful,retrosynthesis,uspto_test_4239,10,10,-0.0
@@ -75339,7 +75089,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_4308,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_4309,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_4310,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_4311,10,10,1.5047882836811908
-Chem-R-Faithful,retrosynthesis,uspto_test_4312,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_4313,10,10,1.2275294114572126
 Chem-R-Faithful,retrosynthesis,uspto_test_4314,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_4315,10,10,0.3250829733914482
@@ -75586,7 +75335,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_4555,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_4556,10,10,1.0888999753452238
 Chem-R-Faithful,retrosynthesis,uspto_test_4557,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_4558,10,10,1.1682824501765625
-Chem-R-Faithful,retrosynthesis,uspto_test_4559,10,10,0.639031859650177
 Chem-R-Faithful,retrosynthesis,uspto_test_4560,10,10,1.0888999753452238
 Chem-R-Faithful,retrosynthesis,uspto_test_4561,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_4562,10,10,0.3250829733914482
@@ -75673,7 +75421,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_4642,10,10,0.6108643020548935
 Chem-R-Faithful,retrosynthesis,uspto_test_4643,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_4644,10,10,0.6931471805599453
 Chem-R-Faithful,retrosynthesis,uspto_test_4645,10,10,-0.0
-Chem-R-Faithful,retrosynthesis,uspto_test_4646,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_4647,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_4648,10,10,0.5004024235381879
 Chem-R-Faithful,retrosynthesis,uspto_test_4649,10,10,-0.0
@@ -75843,7 +75590,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_4812,10,10,0.639031859650177
 Chem-R-Faithful,retrosynthesis,uspto_test_4813,10,10,0.8979457248567798
 Chem-R-Faithful,retrosynthesis,uspto_test_4814,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_4815,10,10,0.6730116670092565
-Chem-R-Faithful,retrosynthesis,uspto_test_4816,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_4817,10,10,0.6730116670092565
 Chem-R-Faithful,retrosynthesis,uspto_test_4818,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_4819,10,10,-0.0
@@ -75869,7 +75615,6 @@ Chem-R-Faithful,retrosynthesis,uspto_test_4838,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_4839,10,10,1.1682824501765625
 Chem-R-Faithful,retrosynthesis,uspto_test_4840,10,10,0.6108643020548935
 Chem-R-Faithful,retrosynthesis,uspto_test_4841,10,10,-0.0
-Chem-R-Faithful,retrosynthesis,uspto_test_4842,10,10,-0.0
 Chem-R-Faithful,retrosynthesis,uspto_test_4843,10,10,1.2798542258336676
 Chem-R-Faithful,retrosynthesis,uspto_test_4844,10,10,1.9730014063936128
 Chem-R-Faithful,retrosynthesis,uspto_test_4845,10,10,0.6730116670092565

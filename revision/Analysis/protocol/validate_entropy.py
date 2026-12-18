@@ -11,8 +11,19 @@ j=json.loads((d/'Faithful_sampling.json').read_text())
 key=['model','task']
 m='Chem-R-Faithful'
 assert len(a)==60 and a.model.nunique()==5 and a.task.nunique()==12 and not a.duplicated(key).any()
-assert len(den)==80535 and den.samples.eq(10).all() and len(v)==16107 and len(hist)==64428
-assert v.order.tolist()==list(range(16107)) and v.model.eq(m).all() and not hist.model.eq(m).any()
+assert len(den)==80280 and den.samples.eq(10).all() and len(v)==16056 and len(hist)==64224
+assert v.order.is_monotonic_increasing and v.order.is_unique and v.order.between(0,16106).all()
+assert v.model.eq(m).all() and not hist.model.eq(m).any()
+assert v.samples.sum()==j['draws']==160560
+keep=set(v.loc[v.task=='retrosynthesis', 'id'])
+assert len(keep)==4956
+for _,df in den.loc[den.task=='retrosynthesis'].groupby('model'):
+    assert set(df.id)==keep
+cohort=d.parents[1]/'cohort.csv'
+if not cohort.exists():
+    cohort=Path.cwd()/'revision/cohort.csv'
+if cohort.exists():
+    assert keep==set(pd.read_csv(cohort).query('keep==1').id)
 assert v.extracted.sum()==j['extracted'] and (v.extracted<2).sum()==j['fewer_than_two']
 assert v.length_limit.sum()==j['token_limit'] and v.completion_tokens.sum()==j['completion_tokens']
 def stats(c):

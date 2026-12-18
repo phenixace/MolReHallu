@@ -18,8 +18,13 @@ req={e:{a['category'] for a in cats if any(x.GetAtomicNum()==z for x in Chem.Mol
 req["O"].update({"nitro","boronic_acid","sulfoxide"})
 req["N"].update({"amino","azide","nitro","triazole"})
 print(req,flush=True)
+C=Path(__file__).resolve().parents[2]/'cohort.csv'
+if not C.exists(): C=root/'revision'/'cohort.csv'
+with C.open(newline='') as f:
+    keep={row['id'] for row in csv.DictReader(f) if row['keep']=='1'}
+assert len(keep)==4956
 def load(m,t):
-    with gzip.open(next((root/'data/results'/m/t).glob('*details*.gz'))) as f:return {str(a['id']):a for a in map(json.loads,f)}
+    with gzip.open(next((root/'data/results'/m/t).glob('*details*.gz'))) as f:return {str(a['id']):a for a in map(json.loads,f) if t!='retrosynthesis' or str(a['id']) in keep}
 def resp(m,t):
     with gzip.open(root/'data/responses'/m/t/'output.json.gz') as f:return {str(a['id']):a for a in json.load(f)}
 R,F='Chem-R','Chem-R-Faithful'
@@ -62,6 +67,7 @@ table('Response_counts',out)
 details=[]
 for m in [R,F]:
     d=load(m,'retrosynthesis')
+    assert set(d)==keep
     rows=resp(m,'retrosynthesis')
     a=[]
     for i,x in d.items():

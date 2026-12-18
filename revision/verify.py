@@ -52,7 +52,9 @@ def verify(tmp, full):
         print("\nChecking", script, flush=True)
         subprocess.run([sys.executable, "-B", analysis / script, *args], cwd=ROOT, env=env, check=True)
 
+    run(HERE / "reactions.py")
     run(HERE / "validation.py")
+    run("scoring/verify_scoring.py", "--book", DATA / "Supplementary_Table_2.xlsx")
     run("verify_comparisons.py", DATA)
     run("protocol/verify_tables.py")
     run("protocol/validate_entropy.py")
@@ -61,6 +63,11 @@ def verify(tmp, full):
     run("fig6/check_fig6.py", "--book", DATA / "Source_Data_Figure_6.xlsx")
     if full:
         run(HERE / "overlap.py")
+        run(HERE / "structures.py")
+        run("fig123/rebuild.py")
+        run("check_figure_tables.py", "--books", DATA)
+        run("protocol/filter_entropy.py")
+        run("scoring/context_check.py", "--out", analysis / "scoring")
         run("scoring/verify_elements.py")
         run("scoring/score_checks.py")
         run("MolEdit_check/check.py")

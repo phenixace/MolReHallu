@@ -10,27 +10,27 @@ Run from the repository root with Python 3, RDKit 2026.03.1 and NumPy 2.4.4.
 python3 -B revision/Analysis/fig5e/rebuild.py
 ```
 
-The script reads the two checkpoints’ `data/raw/drift_*.json`, `data/responses/<model>/<task>/output.json.gz` and `eval/extended/forward/uspto.csv`. It regenerates six CSVs beside the script. All 8,853 paired records passed the additional internal alignment audit. The optional audit inputs are not required for the default analysis. The historical per-UID Figure 5e worksheet was unavailable.
+The script reads the two checkpoints’ `data/raw/drift_*.json`, `data/responses/<model>/<task>/output.json.gz` and `eval/extended/forward/uspto.csv`. It regenerates six CSVs beside the script. The analysis retains only reactions marked keep=1 in revision/cohort.csv. It includes 8,809 paired records across the seven tasks.
 
 ## Eligibility and outcome
 
 Each model and task has its own denominator. Start from archived drift records where the unedited prefix replay was correct, the original detector found at least one draft and both edits had scored outcomes. A flip means that the edited replay was incorrect. The two edits are paired by model and UID. The draft operation attempted a molecular substitution for each distinct detected string and applied successful substitutions with global string replacement. The functional-group operation attempted to replace the first matched synonym of each detected specific group. The stored outcomes are `corrupt_draft_dperf` and `all_wrong_cot_dperf`, respectively. A value of −1 denotes a flip.
 
-The revised panel additionally requires a correct archived retrosynthesis answer. After stripping spaces around component delimiters, the canonical complete answer must match the reference with stereochemistry retained. This agrees with the released reaction labels. The denominators fall from 2,383 to 2,189 for Chem-R and from 2,499 to 2,464 for Faithful. These are within-checkpoint comparisons. The two checkpoints have different eligible records.
+The revised panel additionally requires a correct archived retrosynthesis answer. After stripping spaces around component delimiters, the canonical complete answer must match the reference with stereochemistry retained. This agrees with the released reaction labels. The denominators fall from 2,362 to 2,168 for Chem-R and from 2,476 to 2,442 for Chem-RF. These are within-checkpoint comparisons. The two checkpoints have different eligible records.
 
 ## Coverage and sensitivity analyses
 
 The original draft detector requires a parseable SMILES-like span with at least six characters, a structural marker and at least four atoms. For the revised panel, an additional reading tries stripping trailing periods and one pair of enclosing parentheses if needed, retaining the same thresholds. This changes only the coverage labels. Count distinct, stereo-aware canonical reference components, ignoring order and multiplicity.
 
-| Stratum | Rule, applied in order | Chem-R, draft / FG flips out of n | Faithful, draft / FG flips out of n |
+| Stratum | Rule, applied in order | Chem-R, draft / FG flips out of n | Chem-RF, draft / FG flips out of n |
 |---|---|---:|---:|
-| `single_span` | One span matches the complete reference | 56 / 15 of 427 | 279 / 11 of 697 |
-| `distributed` | All reference components detected without a single full match | 172 / 41 of 1,074 | 775 / 7 of 1,495 |
-| `incomplete` | At least one reference component remains undetected | 94 / 60 of 688 | 99 / 5 of 272 |
+| `single_span` | One span matches the complete reference | 56 / 15 of 420 | 274 / 11 of 687 |
+| `distributed` | All reference components detected without a single full match | 170 / 41 of 1,067 | 770 / 7 of 1,486 |
+| `incomplete` | At least one reference component remains undetected | 93 / 60 of 681 | 98 / 5 of 269 |
 
-In the last group, original draft candidates included the input product in 677/688 and 269/272 records. After excluding every detected product, reference and archived-answer component, only five and zero records remained. The figure measures sensitivity to the joint edit. It cannot isolate a local fragment or establish chemical relevance. The single-span group also contains many single-reactant references (388/427 and 629/697).
+In the last group, original draft candidates included the input product in 670/681 and 266/269 records. After excluding every detected product, reference and archived-answer component, only five and zero records remained. The figure measures sensitivity to the joint edit. It cannot isolate a local fragment or establish chemical relevance. The single-span group also contains many single-reactant references (381/420 and 620/687).
 
-For text-to-molecule generation, `strict_cap` requires correct archived and replayed answers, no single-span match, no complete reference or archived component even after punctuation cleanup, and every original candidate component to be a proper subgraph of a target component. Each embedding must have fewer atoms or bonds, respect chirality and match element, charge, aromaticity and isotope. Draft and functional-group flips were 11 and 13 of 286 for Chem-R, and 1 and 7 of 137 for Faithful. Free-text `mol2cap` uses the recorded token Jaccard threshold of 0.5 and is reported separately.
+For text-to-molecule generation, `strict_cap` requires correct archived and replayed answers, no single-span match, no complete reference or archived component even after punctuation cleanup, and every original candidate component to be a proper subgraph of a target component. Each embedding must have fewer atoms or bonds, respect chirality and match element, charge, aromaticity and isotope. Draft and functional-group flips were 11 and 13 of 286 for Chem-R, and 1 and 7 of 137 for Chem-RF. Free-text `mol2cap` uses the recorded token Jaccard threshold of 0.5 and is reported separately.
 
 ## Data tables
 
@@ -45,4 +45,4 @@ For text-to-molecule generation, `strict_cap` requires correct archived and repl
 
 Rates and bounds are percentages. Columns ending in `_lo` and `_hi` in the two plot tables and rates table are two-sided 95% Wilson intervals treating rows as independent. The separate bootstrap table accounts for patent clustering. Differences are draft minus functional-group rate in percentage points. Empty rates indicate zero eligible records.
 
-The pooled `legacy_match` and `legacy_unmatched` rows reproduce the old aggregation for reconciliation only. That flag compared the first whitespace-delimited archived answer token against any parseable span of at least six characters. A negative flag does not establish absence of the answer. The revised panel uses full reference coverage on the double-correct retrosynthesis subset.
+The pooled `legacy_match` and `legacy_unmatched` rows use the old definition on the filtered cohort for reconciliation only. That flag compared the first whitespace-delimited archived answer token against any parseable span of at least six characters. A negative flag does not establish absence of the answer. The revised panel uses full reference coverage on the double-correct retrosynthesis subset.

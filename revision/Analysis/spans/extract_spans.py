@@ -63,10 +63,13 @@ if args.paired:
     with args.paired.open(encoding='utf-8-sig',newline='') as f:
         old=[r for r in csv.DictReader(f) if r['task']==task and r['plot_stratum']]
     paired={(r['model'],r['uid']):r for r in old}
-    assert len(old)==len(paired)==4653
+    assert len(old)==len(paired)==4610
 spans=[];supp=[];literals=[];records=[];hashes={}
 sourcefile=repo/'eval/cot_drift.py'
 hashes['eval/cot_drift.py']=sha(sourcefile.read_bytes())
+with (repo / "revision/cohort.csv").open() as f:
+    take = {r["id"] for r in csv.DictReader(f) if int(r["keep"])}
+assert len(take) == 4956
 for model in models:
     response_file=repo/'data/responses'/model/task/'output.json.gz'
     archive_file=repo/'data/raw'/('drift_'+model+'.json')
@@ -76,6 +79,7 @@ for model in models:
     rows=[r for r in json.loads(archive_file.read_text())['per_example'] if r['task']==task]
     assert len({r['uid'] for r in rows})==len(rows)==len(answers)==len(raw)==5007
     for r in rows:
+        if r["uid"].split("|")[1] not in take: continue
         if not (r['base_correct']==1 and r['n_draft']>0 and r.get('corrupt_draft_dperf') is not None
                 and r.get('all_wrong_cot_dperf') is not None):continue
         uid=r['uid']
@@ -131,8 +135,8 @@ for model in models:
                 if k in a:assert str(v)==a[k],(model,uid,k,v,a[k])
         records.append(z)
     print(model,'verified',sum(r['model']==model for r in records),flush=True)
-assert len(records)==len({(x['model'],x['uid']) for x in records})==4653
-expected=[(427,56,15),(1074,172,41),(688,94,60),(697,279,11),(1495,775,7),(272,99,5)]
+assert len(records)==len({(x['model'],x['uid']) for x in records})==4610
+expected=[(420,56,15),(1067,170,41),(681,93,60),(687,274,11),(1486,770,7),(269,98,5)]
 summary=[]
 for model in models:
     for group_name in ['single_span','distributed','incomplete']:

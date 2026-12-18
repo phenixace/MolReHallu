@@ -19,7 +19,6 @@ Chem-R,retrosynthesis|uspto_test_1031,retrosynthesis,distributed,distributed,3,3
 Chem-R,retrosynthesis|uspto_test_2252,retrosynthesis,incomplete,incomplete,2,2,1,0,1,1,2,1,1,0,1,0,0,7,2285,4d054d52dff9c3e1fbffdd420e20a5ec0b2c84b73261d3e925b10517729b79ed
 Chem-R,retrosynthesis|uspto_test_1810,retrosynthesis,incomplete,distributed,2,2,1,0,1,1,2,1,2,0,0,0,0,7,2133,c807778ddfd6c9b7ad49524f71ca0f98e8e33954a7a96e178786e414825ceefd
 Chem-R,retrosynthesis|uspto_test_4613,retrosynthesis,distributed,distributed,4,4,0,1,1,1,2,2,2,1,1,0,0,7,1790,4219b6d8b42b839cda26455b0b45c0cb5bf6e25fb8a808f9ea08073c87ba56de
-Chem-R,retrosynthesis|uspto_test_613,retrosynthesis,single_span,single_span,2,2,0,0,1,1,1,1,1,0,0,0,0,7,2436,fd0cdc064496bc2997d2e9e8ef57b9f832daa9519087854a161410862b4c3283
 Chem-R,retrosynthesis|uspto_test_4181,retrosynthesis,distributed,distributed,3,3,2,0,1,1,2,2,2,0,1,0,0,7,2281,b554826ede8fa97c302b8b5eecf0dda3263db2ec136da0c3da0a5e32c123398c
 Chem-R,retrosynthesis|uspto_test_567,retrosynthesis,distributed,distributed,5,5,0,0,1,1,2,2,2,1,1,1,0,7,2568,ae5a9d7f0943e87201b470ebf7848699b823a80f3992d628762b105e8c40b111
 Chem-R,retrosynthesis|uspto_test_66,retrosynthesis,incomplete,incomplete,3,3,0,0,1,1,2,0,0,1,1,0,0,7,2974,d498d43edf2fc3510c26648aff6f2915709eb2b4c82bd6a8d4341849a1a0b435
@@ -47,7 +46,6 @@ Chem-R,retrosynthesis|uspto_test_3602,retrosynthesis,distributed,distributed,6,6
 Chem-R,retrosynthesis|uspto_test_1877,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,0,0,7,1925,fe39ec8fe264907789346b00106a4598a56c07443eda90674748747002b0d6b2
 Chem-R,retrosynthesis|uspto_test_2626,retrosynthesis,distributed,distributed,3,3,3,0,1,1,2,2,2,0,1,0,0,7,1990,c435a0216d1e64bfaafced94d977957c22a23caa79c4738d88af6acdf3bcf62c
 Chem-R,retrosynthesis|uspto_test_3713,retrosynthesis,incomplete,incomplete,2,2,1,0,1,1,2,1,1,0,1,0,0,7,2147,b9db9d51b6eaa01b01bd67f0d8ed87b3ab5df336518545c806f3e78a388b75fa
-Chem-R,retrosynthesis|uspto_test_4026,retrosynthesis,single_span,single_span,2,2,0,0,1,1,1,1,1,0,0,0,0,7,1745,ccc6c7867906abd2f4fc13df7f05cea445ab3f91d3bd3319c00edad0a954f1b1
 Chem-R,retrosynthesis|uspto_test_4247,retrosynthesis,incomplete,incomplete,2,3,0,0,1,1,2,0,0,1,1,0,0,7,2790,36c18fb09f730040d0cd302b72315a6fd1b61b911ff81d96460014192e37c8a6
 Chem-R,retrosynthesis|uspto_test_3268,retrosynthesis,incomplete,incomplete,1,1,4,0,1,1,2,0,0,0,1,0,1,7,2527,31e2b7c2cfc982f98d517dacf66c3c507d9e965dbcdd5df0e8888b0b764515cc
 Chem-R,retrosynthesis|uspto_test_1194,retrosynthesis,incomplete,single_span,2,2,1,0,1,1,1,0,1,1,1,0,0,7,2153,bdee2bd97e1f8d641dd8f6e11136ca0650e2b309cae80e19245e2ee02e39f1a2
@@ -70,7 +68,6 @@ Chem-R,retrosynthesis|uspto_test_3320,retrosynthesis,distributed,distributed,6,6
 Chem-R,retrosynthesis|uspto_test_2118,retrosynthesis,incomplete,incomplete,1,1,3,0,1,1,2,0,0,0,1,0,0,7,2333,9269fb863bea1631cf7ea2acb523d9e846b66c1c96e1f5eb9be66a80b7b655f1
 Chem-R,retrosynthesis|uspto_test_57,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,0,0,7,2328,c335f0dd391a1e98254de4e932e3617a5ea964035258906c3c03b0d35046da08
 Chem-R,retrosynthesis|uspto_test_3160,retrosynthesis,single_span,single_span,2,2,1,0,1,1,1,1,1,0,1,0,0,7,2188,d08280c0a628a70cc32436ead5dc0394f2160ed5788792a8afdd16f93de2d431
-Chem-R,retrosynthesis|uspto_test_3954,retrosynthesis,distributed,distributed,5,5,0,0,1,1,2,2,2,1,1,0,0,7,2833,185d643f90e57e0c2d8b079cacc735c560597927b6d747d8420611e6eab4edbf
 Chem-R,retrosynthesis|uspto_test_4515,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,0,0,7,2643,364b00e4c929a0292fbfae1c61faba8848f326fa6b050bdf13ad84622d746de9
 Chem-R,retrosynthesis|uspto_test_4561,retrosynthesis,distributed,distributed,3,3,0,1,1,1,2,2,2,0,0,1,0,7,2423,6a68556b732fc25273d80ac52d251cb63ce398dd9273bbf0f32979835d7d7150
 Chem-R,retrosynthesis|uspto_test_1312,retrosynthesis,incomplete,incomplete,2,2,0,0,1,1,1,0,0,1,1,0,0,7,2656,2360c20c13c4d82f3469a852da14d1a26fd8ff2e8e546923e998dddf60267102
@@ -235,7 +232,6 @@ Chem-R,retrosynthesis|uspto_test_2586,retrosynthesis,incomplete,incomplete,1,1,1
 Chem-R,retrosynthesis|uspto_test_117,retrosynthesis,incomplete,incomplete,3,3,1,0,1,1,2,1,1,1,1,0,0,7,2575,50b601472a5d88e4480080682dd66c36004960f08a5d7fdfb60869f48ba075aa
 Chem-R,retrosynthesis|uspto_test_494,retrosynthesis,distributed,distributed,5,7,2,4,1,1,2,2,2,1,1,0,0,7,2648,c446b0d4b30f0e2ea75c0c53215d029c324dedb493482f44e6d80fa6f823a919
 Chem-R,retrosynthesis|uspto_test_2194,retrosynthesis,incomplete,incomplete,3,4,0,2,1,1,2,1,1,1,1,0,0,7,2426,a392fa3d447bbaa139d2832943b23b4087ace35d578f4f1339115302e318910f
-Chem-R,retrosynthesis|uspto_test_4816,retrosynthesis,incomplete,incomplete,3,3,1,0,1,1,2,1,1,1,1,0,0,7,1919,5c6141eb63e5fbba4c468992855a5fac449d71a1e761c2a564d1709fbe61b3a6
 Chem-R,retrosynthesis|uspto_test_3178,retrosynthesis,incomplete,incomplete,1,1,1,0,1,1,2,0,0,0,1,0,0,7,2542,8ee7c685f889c2c0c21b6f5131abb260fe0b516e9b0dcbabcaf010e6182a048b
 Chem-R,retrosynthesis|uspto_test_33,retrosynthesis,incomplete,incomplete,3,3,1,1,1,1,2,0,0,1,1,1,0,7,2309,16a4a193af8a01eec1eb1e6f666bde0d4040065781fffc236c3762c004699590
 Chem-R,retrosynthesis|uspto_test_4362,retrosynthesis,incomplete,incomplete,2,2,1,0,1,1,1,0,0,1,1,1,0,7,2914,6a0b707ffc3386591b8314a3448a874fcc150843afcc0c1722ed7706f26cdc5a
@@ -312,7 +308,6 @@ Chem-R,retrosynthesis|uspto_test_1559,retrosynthesis,single_span,single_span,2,2
 Chem-R,retrosynthesis|uspto_test_3658,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,0,0,7,2628,228b6989a05d6f436e6ffcd3d4924367f376bedb4dd8f3a8d74ac8746759caf8
 Chem-R,retrosynthesis|uspto_test_2398,retrosynthesis,incomplete,incomplete,2,2,0,0,1,1,1,0,0,1,1,0,0,7,2418,bd592892e61a8e368a202bba3e429e832d742cf663a37d6252b4dae47ce422e4
 Chem-R,retrosynthesis|uspto_test_3593,retrosynthesis,single_span,single_span,2,2,1,0,1,1,1,1,1,0,1,1,0,7,2179,7239582a6f67d27c0660ea4d68c48cda1d6a386fe8c1333359d6e30695834cce
-Chem-R,retrosynthesis|uspto_test_1071,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,1,0,7,2246,77b8e67b20829b2c961372510f1489cb06786662add3a6ea33a5ba61bb8dfc1b
 Chem-R,retrosynthesis|uspto_test_1129,retrosynthesis,single_span,single_span,2,2,1,0,1,1,1,1,1,0,1,0,0,7,2496,469324986deafe559f16e7f903f70dd6b5d459ddc15b581e0553bff14697b285
 Chem-R,retrosynthesis|uspto_test_1422,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,0,0,7,2805,538a0fe2d59189a23afdb34d7fef8d610e6ccf315b83c47c7836205159032207
 Chem-R,retrosynthesis|uspto_test_3597,retrosynthesis,incomplete,incomplete,2,3,1,1,1,1,1,0,0,1,1,1,1,7,3300,5b6d55de43f75f064214862d16d658ae55aac45346181f27fa1b81ea3f0fa976
@@ -498,7 +493,6 @@ Chem-R,retrosynthesis|uspto_test_2678,retrosynthesis,distributed,distributed,3,3
 Chem-R,retrosynthesis|uspto_test_3280,retrosynthesis,incomplete,incomplete,2,2,0,0,1,1,2,1,1,0,0,0,0,7,1801,a3f37905756a60492f88d7637fc4364dca27cdad598e1be3bd027003f6331063
 Chem-R,retrosynthesis|uspto_test_811,retrosynthesis,distributed,distributed,3,3,3,0,1,1,2,2,2,0,1,0,1,7,2559,532968fd6408390617ca06a18d65d230a014966c1f96d349a25d3a4b5c5724ea
 Chem-R,retrosynthesis|uspto_test_2424,retrosynthesis,distributed,distributed,4,4,0,0,1,1,2,2,2,1,1,0,0,7,2130,1495aebf75960d656041fa63bb99085b7b6315d1c60396c35cc37fb89a8a897a
-Chem-R,retrosynthesis|uspto_test_14,retrosynthesis,distributed,distributed,4,5,2,1,1,1,2,2,2,1,1,0,0,7,2413,45d7eb66c0f36f63a192cd6731109d6b9bd861933ddf468974a3b685a1bd76d8
 Chem-R,retrosynthesis|uspto_test_2529,retrosynthesis,incomplete,incomplete,1,1,3,0,1,1,2,0,1,0,1,0,0,7,2066,b2b47f8716d1a391e6870efbbfd5a34d4760019249161bc00c37e81ceb7467b9
 Chem-R,retrosynthesis|uspto_test_4530,retrosynthesis,single_span,single_span,2,2,0,0,1,1,1,1,1,0,0,0,0,7,2301,603a83e2086d60c1ce4bc43627e8cfb33da92fd72fb3b6bd412da5bd3b6e8532
 Chem-R,retrosynthesis|uspto_test_2800,retrosynthesis,single_span,single_span,2,2,0,0,1,1,1,1,1,0,0,0,0,7,2618,61821aca542f5b47929e2e0ffee236c73432b3cd474fc9104e460a129f82e0b3
@@ -653,7 +647,6 @@ Chem-R,retrosynthesis|uspto_test_2383,retrosynthesis,distributed,distributed,3,4
 Chem-R,retrosynthesis|uspto_test_2515,retrosynthesis,incomplete,incomplete,1,1,0,0,1,1,2,0,0,0,0,0,0,7,2475,51599cdbcc9e2d0abef2623a817cb3e92079d0917e80a32ddd0298a08ae37b48
 Chem-R,retrosynthesis|uspto_test_1853,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,0,0,7,2559,b25747f9974a95ef03f76e00d74dcbded2dfe604947a544589b10f5c58266bed
 Chem-R,retrosynthesis|uspto_test_4267,retrosynthesis,incomplete,incomplete,2,2,0,0,1,1,1,0,0,1,1,0,0,7,2737,4ba519c0e7d23fe21bca043010eefee1b7a9fa66f00ebe72e8aa518259314f3d
-Chem-R,retrosynthesis|uspto_test_4646,retrosynthesis,single_span,single_span,2,2,2,0,1,1,1,1,1,0,1,0,0,7,2118,7dc4761af889485e6b278c3d33fc37336c57950639aaf60d61085f463b90139e
 Chem-R,retrosynthesis|uspto_test_1259,retrosynthesis,incomplete,incomplete,2,2,1,0,1,1,2,1,1,0,1,0,0,7,2449,2442e0f6a55c31416323069779540f08aecc67fc2e356560815f21e9bae352ac
 Chem-R,retrosynthesis|uspto_test_147,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,0,0,7,2230,547b954749b740bb5a004e7d79aeebadb1ec970feb9ccc4309a5de08d9c0fdf2
 Chem-R,retrosynthesis|uspto_test_1534,retrosynthesis,incomplete,single_span,2,3,2,1,1,1,2,1,2,0,1,0,0,7,2026,0a1c1201eccf1738aa526de3ee5052cc0ae79fda423d0b3a64eeef28d43606b2
@@ -835,7 +828,6 @@ Chem-R,retrosynthesis|uspto_test_2178,retrosynthesis,distributed,distributed,3,3
 Chem-R,retrosynthesis|uspto_test_1310,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,1,0,7,2259,00225a6a94c726ce989d0dcf721f1687e56109b6504a032f65bf9404e51fd596
 Chem-R,retrosynthesis|uspto_test_1451,retrosynthesis,distributed,distributed,3,3,3,0,1,1,2,2,2,0,1,0,0,7,2745,5e6a23bf2585cd1380d8ae60431962c63c50f0ee77b20622126793dce78d7bcb
 Chem-R,retrosynthesis|uspto_test_3745,retrosynthesis,incomplete,incomplete,2,2,3,0,1,1,2,1,1,0,1,0,0,7,2401,157ea34c74860043f13172d490058ddc80b4f212181b9db199232370052566fa
-Chem-R,retrosynthesis|uspto_test_4017,retrosynthesis,single_span,single_span,2,2,0,0,1,1,1,1,1,0,0,0,0,7,2398,8b83657292a096c8ce05376a5a67e128222cf491549a0003e5e8762f24fea3b1
 Chem-R,retrosynthesis|uspto_test_4224,retrosynthesis,distributed,distributed,4,4,0,0,1,1,2,2,2,1,1,1,0,7,2434,62b35de35fbee38b902a79f4fecc52ef559dc80ae15462ab1d854cd5a889c435
 Chem-R,retrosynthesis|uspto_test_1883,retrosynthesis,incomplete,incomplete,3,3,0,0,1,1,2,1,1,1,1,0,0,7,2602,6f7371033b3bd525c394b1182e149278b16f122bb0f51092baf2021e30dbf22f
 Chem-R,retrosynthesis|uspto_test_4124,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,0,0,7,1537,64d59bd64119a66799e6a0281009a9439bc84ed64855d544be590f27c8c7c5ae
@@ -922,7 +914,6 @@ Chem-R,retrosynthesis|uspto_test_181,retrosynthesis,distributed,distributed,3,3,
 Chem-R,retrosynthesis|uspto_test_642,retrosynthesis,incomplete,incomplete,3,4,1,2,1,1,1,0,0,1,1,0,0,7,1902,82104690e2ee794dc8a9ff45a7e1b907197fc156fa62727684fdffa645e801fe
 Chem-R,retrosynthesis|uspto_test_4888,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,0,0,7,2101,3f0d753aeaa10fa07ff5b62205384667eeea5b6b1ee95fcfb382fc4fa912f55c
 Chem-R,retrosynthesis|uspto_test_3384,retrosynthesis,incomplete,incomplete,2,2,0,2,1,1,2,0,0,1,1,0,0,7,2061,3e8ac50d1f32f4ad9f4331c039049e06c76cac94a9ee138d16082be286f28122
-Chem-R,retrosynthesis|uspto_test_1580,retrosynthesis,distributed,distributed,4,4,0,2,1,1,2,2,2,1,1,1,0,7,2217,7e26f658ecc3538180b9b42ab1680e5a11bed08dde706300d8ec3e8149b5f9fb
 Chem-R,retrosynthesis|uspto_test_4666,retrosynthesis,distributed,distributed,3,3,2,0,1,1,2,2,2,0,1,1,0,7,2828,ec83c64f4f8bb10569fccaa01a6ecb4eb2585ea780e5fab34d947af4cadc0a77
 Chem-R,retrosynthesis|uspto_test_4873,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,1,0,7,2217,d73c7b1c334833b66138ed6f57b7c88ca1eb14488dcc0a9c5218f9813403b0a7
 Chem-R,retrosynthesis|uspto_test_815,retrosynthesis,single_span,single_span,2,2,0,0,1,1,1,1,1,0,0,0,0,7,1612,c957865872d2ede94ee3ff002d9271e8e7405f1568dee41b194790232c3e25ed
@@ -993,7 +984,6 @@ Chem-R,retrosynthesis|uspto_test_4806,retrosynthesis,distributed,distributed,3,3
 Chem-R,retrosynthesis|uspto_test_2624,retrosynthesis,incomplete,incomplete,3,3,3,1,1,1,2,1,1,1,1,0,0,7,2557,aef170926d0cd2ef71701181a187169f55e38bfefa59aca1990aa59015454ca0
 Chem-R,retrosynthesis|uspto_test_18,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,1,0,7,2102,b041aefa1c3e4abd9e7ec5879a507f01346eba7d11a7b51eefabff1d624e40e0
 Chem-R,retrosynthesis|uspto_test_1400,retrosynthesis,single_span,single_span,3,3,0,0,1,1,1,1,1,1,1,1,1,7,3175,f870b2e1930295d19c92d469980f17b75ee5a07103a6d1abee7f720f2c55374d
-Chem-R,retrosynthesis|uspto_test_38,retrosynthesis,distributed,distributed,3,3,4,0,1,1,2,2,2,0,1,0,0,7,2170,dbafabe0534796adfa82d0b7bcd3d920f06f626fd4f2f67d2d8d4b5d7416d535
 Chem-R,retrosynthesis|uspto_test_4443,retrosynthesis,distributed,distributed,3,3,1,1,1,1,2,2,2,0,1,0,0,7,2442,34df3fe0b9f0452a4bc932c163ccb6d5223d3de0df276bab66da3fce707d4d0c
 Chem-R,retrosynthesis|uspto_test_862,retrosynthesis,distributed,distributed,2,2,2,0,0,0,2,2,2,0,1,0,0,7,2240,2d08e40c18c5af859ae4d10a14643d490fbcaf34a053126cc6fe66d2da68fad3
 Chem-R,retrosynthesis|uspto_test_2840,retrosynthesis,distributed,distributed,3,3,1,1,1,1,2,2,2,0,1,0,0,7,2398,54a295ff3c6c755a5efeb71bc5871ab0c18121d97f8505c39946761d888e339f
@@ -1056,7 +1046,6 @@ Chem-R,retrosynthesis|uspto_test_2091,retrosynthesis,distributed,distributed,3,3
 Chem-R,retrosynthesis|uspto_test_2737,retrosynthesis,incomplete,distributed,2,2,4,0,1,1,2,1,2,0,1,1,0,7,2362,27e5400ef1f36c99d92575c81b0dc856192488f1422b9f362146b5273d1825d1
 Chem-R,retrosynthesis|uspto_test_267,retrosynthesis,distributed,distributed,2,2,0,0,0,0,2,2,2,0,0,0,0,7,2068,d10c12274d1731c59dc743f0602b9ae7dad537e22e62522f40b69cf829c844b5
 Chem-R,retrosynthesis|uspto_test_4372,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,0,0,7,2434,c2c9fdec49a9f0e7f24a8c6b2ee0cb9dd8337b4548175a87872f5aead99fc058
-Chem-R,retrosynthesis|uspto_test_17,retrosynthesis,incomplete,incomplete,5,5,2,3,1,1,2,1,1,1,1,0,0,7,2097,bb4d671ad25d09e71fe91a470f044dd5e9974c101e08d66b7b959cf351627c17
 Chem-R,retrosynthesis|uspto_test_1909,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,0,0,7,2406,be6692e95a9e57f0ae735a64e65e3d00c4332c11ec76d3673aed89fcbbae6d85
 Chem-R,retrosynthesis|uspto_test_3327,retrosynthesis,distributed,distributed,4,4,3,2,1,1,2,2,2,1,1,0,0,7,2225,4809f933af65b1026aee0acac6f8074567e8292ae404ce14c7204c0447ee3c96
 Chem-R,retrosynthesis|uspto_test_3751,retrosynthesis,incomplete,incomplete,2,2,0,0,1,1,2,1,1,0,0,0,0,7,2213,4c0ee8619f5f40eb14722d07b13691ef95df562650d47208466633377e288db9
@@ -1184,7 +1173,6 @@ Chem-R,retrosynthesis|uspto_test_4860,retrosynthesis,single_span,single_span,2,2
 Chem-R,retrosynthesis|uspto_test_3348,retrosynthesis,incomplete,incomplete,3,3,2,0,1,1,2,0,0,1,1,1,0,7,2402,3ef3ba293b4b81f999fe88962eb15684ed8dcdc79f933e29f14984af25ea492d
 Chem-R,retrosynthesis|uspto_test_4889,retrosynthesis,distributed,distributed,4,4,3,5,1,1,2,2,2,1,1,0,0,7,2671,e6d637e5118e2002ba90a083ab854739cf59f39188cac25e3fd3d6244c2571d2
 Chem-R,retrosynthesis|uspto_test_4289,retrosynthesis,single_span,single_span,2,2,0,0,1,1,1,1,1,0,0,0,0,7,2561,d1efc93c5b30845d1ebb0241c25e33375ac5cda283e63a7fa0c43c1d662aa76e
-Chem-R,retrosynthesis|uspto_test_1142,retrosynthesis,distributed,distributed,4,4,2,1,1,1,2,2,2,1,1,0,0,7,2442,08ce11f33d256696a3c5911199c11887655be43f63d2fa48b36d559ee16a158e
 Chem-R,retrosynthesis|uspto_test_2722,retrosynthesis,single_span,single_span,2,2,2,0,1,1,1,1,1,0,1,0,0,7,2465,54a8a7a11b29df2e439503d62272abd9db286c975fb261233d0335bb69d465f3
 Chem-R,retrosynthesis|uspto_test_4951,retrosynthesis,incomplete,single_span,1,1,2,0,1,1,2,0,2,0,0,0,0,7,2043,97fba787c9de0ee1eb0f7d4f2bdd90ea297efa0bf7e6353e006d4d1afc763cf2
 Chem-R,retrosynthesis|uspto_test_3227,retrosynthesis,distributed,distributed,3,3,1,1,1,1,2,2,2,0,1,0,0,7,2286,90a5631477ab9600c58237a0f0b269019485141bfa0a8c6b0db43d33ed66b7e0
@@ -1274,13 +1262,11 @@ Chem-R,retrosynthesis|uspto_test_3332,retrosynthesis,incomplete,incomplete,5,5,2
 Chem-R,retrosynthesis|uspto_test_4125,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,0,0,7,2172,7e08c084e22a9242dbb74a45ed53f9f8102cc0d68a86eb2142b7e05016c40794
 Chem-R,retrosynthesis|uspto_test_647,retrosynthesis,distributed,distributed,3,3,2,0,1,1,2,2,2,0,1,0,0,7,2696,d33f833874233d44e67291a1ad24738a0bef6ac0aca6c5f2ddf44d69f5e6f825
 Chem-R,retrosynthesis|uspto_test_4378,retrosynthesis,distributed,distributed,5,5,0,1,1,1,2,2,2,1,1,0,0,7,2921,b446d3f60412e196287f431a3d7c24b618d7975f2d46c7f05c27a3bf0aa18323
-Chem-R,retrosynthesis|uspto_test_1511,retrosynthesis,incomplete,single_span,1,1,2,0,1,1,1,0,1,0,1,0,0,7,1703,ebadb55df0199170be0d6a2c6eb39746b9f8751df7a9122bb56c3588dd8f61ff
 Chem-R,retrosynthesis|uspto_test_2540,retrosynthesis,distributed,distributed,3,3,3,0,1,1,2,2,2,0,1,0,0,7,2360,0784f6cebffe3107040350b8bb754227e59bb27dbd72595d6c9b388cca3a9a27
 Chem-R,retrosynthesis|uspto_test_803,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,0,0,7,2291,563a620691d06a7bf0007449f0cc1add20c9c62da887cae8a777aff131daf88d
 Chem-R,retrosynthesis|uspto_test_3900,retrosynthesis,single_span,single_span,2,2,0,0,1,1,1,1,1,0,0,0,0,7,1946,d06c5f04b3408ec16c62b4172e7a28a581c3abba86898b14a6d886633817ea1c
 Chem-R,retrosynthesis|uspto_test_923,retrosynthesis,distributed,distributed,2,2,1,0,0,0,2,2,2,0,1,0,0,7,1964,0c4e38f372e64c3de470e89695c2e15f2dde5dda1ff42cd0bb2e7aef0e0ee02d
 Chem-R,retrosynthesis|uspto_test_3872,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,0,0,7,2382,32981de5249104d328d1771b6d0aa299b9b7aca960ee677b5e28afb2f0f278d0
-Chem-R,retrosynthesis|uspto_test_2284,retrosynthesis,incomplete,incomplete,1,1,2,0,1,1,2,0,0,0,1,1,0,7,2676,fd8c6c2fd4159d48856100dfc8072fd92351924c5cb64a0a5c0dbbd7976df3c5
 Chem-R,retrosynthesis|uspto_test_836,retrosynthesis,incomplete,distributed,2,2,4,0,1,1,2,1,2,0,1,0,0,7,1870,d5a7955597e3d18b828d2c7cb200172cab05355f386b70593cb0f966e2215bf3
 Chem-R,retrosynthesis|uspto_test_4462,retrosynthesis,distributed,distributed,2,2,0,0,0,0,2,2,2,0,0,0,0,7,2245,e79338bc9685f9359acfaf496573a9405e725b009f01245e0b5d38514c444063
 Chem-R,retrosynthesis|uspto_test_1804,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,0,0,7,2292,6d32ccaebd4e811c45b315b57732f251c7b896dd46504538774fb89eab0a0541
@@ -1448,7 +1434,6 @@ Chem-R,retrosynthesis|uspto_test_4649,retrosynthesis,incomplete,distributed,2,3,
 Chem-R,retrosynthesis|uspto_test_2271,retrosynthesis,single_span,single_span,2,2,1,0,1,1,1,1,1,0,1,0,0,7,1787,061ffe31bd1532b9c703f84fd9bf54862f1e856306a254c59366de5b154a6cf6
 Chem-R,retrosynthesis|uspto_test_3674,retrosynthesis,distributed,distributed,5,5,0,0,1,1,2,2,2,1,1,0,0,7,2703,106ec9ac0a5af4e5e3b9eff4c38e87baf6c9b26bdf7e3810a33a43b7c9d5640f
 Chem-R,retrosynthesis|uspto_test_3252,retrosynthesis,distributed,distributed,3,3,2,0,1,1,2,2,2,0,1,0,0,7,2276,22aba48e8e1c59c5264fe20373ba7af205cafbf1bfd255456f55fe705519c740
-Chem-R,retrosynthesis|uspto_test_1477,retrosynthesis,incomplete,distributed,2,2,1,1,1,1,2,1,2,0,0,0,0,7,1677,56c40c7f327d7c86a65008d0a3272abef3f38f47bed5fd62c62dd6f0af57b05d
 Chem-R,retrosynthesis|uspto_test_3721,retrosynthesis,incomplete,incomplete,3,3,1,0,1,1,1,0,0,1,1,0,0,7,2179,4495d241754d1b87e1df82e6c7d0f9943d842b37708b1dee3ed2edc90d9e20e5
 Chem-R,retrosynthesis|uspto_test_2307,retrosynthesis,incomplete,incomplete,3,3,4,0,1,1,2,1,1,1,1,0,0,7,2308,cb53338f96f5ef7bbafd04fa80caacb98a182921afaadb93597008f7dda5a33d
 Chem-R,retrosynthesis|uspto_test_1440,retrosynthesis,incomplete,incomplete,1,2,2,0,1,1,2,0,0,0,1,0,0,7,3086,401663213e57468ce3b8f4d08fe4206e2ccd8c2bbba41da5c3138d032c359170
@@ -1568,7 +1553,6 @@ Chem-R,retrosynthesis|uspto_test_1503,retrosynthesis,single_span,single_span,2,2
 Chem-R,retrosynthesis|uspto_test_726,retrosynthesis,single_span,single_span,3,3,0,1,1,1,1,1,1,1,1,1,1,7,2083,36b3efb43ccb1729e0757ca707cba420fd965b046acc188ebeaf6a1500e4cd09
 Chem-R,retrosynthesis|uspto_test_2936,retrosynthesis,distributed,distributed,3,3,3,0,1,1,2,2,2,0,1,1,0,7,2567,a8bcbac8e7aff839ab20b27a452f7813ac4a2c8e30883d95812d0e60aa8422c3
 Chem-R,retrosynthesis|uspto_test_538,retrosynthesis,distributed,distributed,3,3,1,1,1,1,2,2,2,0,1,0,0,7,2099,3fc8f96baeac8e44b8fa04e09e2a9f108574d8f5d4672a9a1c0c1ee0ffbd2f4a
-Chem-R,retrosynthesis|uspto_test_2434,retrosynthesis,single_span,single_span,2,2,1,0,1,1,1,1,1,0,1,0,0,7,2224,829ac69179fabd35496dbb96c7f976884111ecac4411f92061a24cbe10707b79
 Chem-R,retrosynthesis|uspto_test_1811,retrosynthesis,incomplete,incomplete,1,1,3,0,1,1,1,0,0,0,1,0,0,7,2234,5024aa8159680842bd377668b0e90aae87ac327feb4f02422c1e51eddc549cef
 Chem-R,retrosynthesis|uspto_test_4431,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,0,0,7,2365,8e4e8cace037ee330f2160a941bf8a783ccc0abf12efb0de8f86063a5bfa5c8c
 Chem-R,retrosynthesis|uspto_test_2065,retrosynthesis,incomplete,incomplete,2,2,0,0,1,1,2,1,1,0,0,0,0,7,2423,f83c7bba8a51f62a5f4bb2259c2c3edc1303b5a3f8ff8ada381a15e086beb8a4
@@ -1613,10 +1597,8 @@ Chem-R,retrosynthesis|uspto_test_292,retrosynthesis,incomplete,incomplete,2,3,4,
 Chem-R,retrosynthesis|uspto_test_4762,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,1,1,7,2249,a7b412e3e0edd5ee03d1aef80f51b238816d14e6dc5ed8f2083de8347598e3c5
 Chem-R,retrosynthesis|uspto_test_4410,retrosynthesis,incomplete,incomplete,3,3,4,1,1,1,2,1,1,1,1,0,0,7,2197,580d6f1751643e7bb7ff081a7a6757f6a4dc0a1980044886e7700909a7128271
 Chem-R,retrosynthesis|uspto_test_2340,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,0,0,7,2752,ca0fe64bc7825d39583e2ff7a5a5fa928ac4068ac1ac3f393ee32ed8ce91ae61
-Chem-R,retrosynthesis|uspto_test_2700,retrosynthesis,single_span,single_span,2,2,0,0,1,1,1,1,1,0,0,0,0,7,2291,00489b33a4406b4216f0e3f1ac4dd2e7479c9eab114c93adda28dfb742712314
 Chem-R,retrosynthesis|uspto_test_3508,retrosynthesis,single_span,single_span,2,2,1,0,1,1,1,1,1,0,1,0,0,7,2247,d712de495c8115ef34072e5a14235066d1175aeace82036301e26867684b179d
 Chem-R,retrosynthesis|uspto_test_4652,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,0,0,7,2049,a31bdbd557e6e97586ae52e33d41052598243af5ef47eedb492bc96f17d13819
-Chem-R,retrosynthesis|uspto_test_21,retrosynthesis,incomplete,incomplete,2,2,1,0,1,1,2,1,1,0,1,0,0,7,2451,4c53592f89c1125a476eee720c18ef1956daa30e89c15068f1c6810fbd9b7df5
 Chem-R,retrosynthesis|uspto_test_3194,retrosynthesis,distributed,distributed,4,4,1,1,1,1,2,2,2,1,1,0,0,7,2367,62615f6f3bdf26422fa0b5e540e96e93bd823635056191f1dd06e793380c02e8
 Chem-R,retrosynthesis|uspto_test_807,retrosynthesis,distributed,distributed,3,3,2,0,1,1,2,2,2,0,1,0,0,7,2476,2bcc0237e90a38cf1fb4dab31d1738d24af4ee021132f4362eafd9e6bd075478
 Chem-R,retrosynthesis|uspto_test_936,retrosynthesis,incomplete,incomplete,1,1,0,0,1,1,1,0,0,0,0,0,0,7,2263,65b23031911ebe8c3d26ad580499c638a051353ca4b9f35bb700f7ba879c206f
@@ -1655,7 +1637,6 @@ Chem-R,retrosynthesis|uspto_test_2547,retrosynthesis,distributed,distributed,3,3
 Chem-R,retrosynthesis|uspto_test_778,retrosynthesis,incomplete,incomplete,3,3,0,0,1,1,2,1,1,1,1,0,0,7,2654,adcb77616d2241b5357c44a662de8191a205a2c9f55df163a1b6d7b55d2731dd
 Chem-R,retrosynthesis|uspto_test_3063,retrosynthesis,single_span,single_span,3,3,0,0,1,1,1,1,1,1,1,0,0,7,2667,5a4632afe2d2aa868ca5d6ebb642b154309f1d6a4867dc106f72c614eb8c4c7b
 Chem-R,retrosynthesis|uspto_test_4600,retrosynthesis,incomplete,single_span,1,1,4,0,1,1,2,0,2,0,1,0,0,7,2217,8b02b7098023de55e69422dc50e2c6bfbaf0938fa42f59c4f7de54bee86e2486
-Chem-R,retrosynthesis|uspto_test_3101,retrosynthesis,incomplete,incomplete,5,5,0,0,1,1,2,1,1,1,1,0,0,7,2118,20cb7e004492aaaef164dfa7ede31b51eb36802c7c66a8e95ea45708af9ebb9c
 Chem-R,retrosynthesis|uspto_test_556,retrosynthesis,distributed,distributed,3,3,4,1,1,1,2,2,2,0,1,0,0,7,2383,713ff6076e8b014ff0f558ff964a57e5fa4efe76134fa8142f79029f23162691
 Chem-R,retrosynthesis|uspto_test_215,retrosynthesis,incomplete,incomplete,6,7,0,8,1,1,1,0,0,1,1,0,0,7,2377,27600e6c200ec5f020c303849e6e29dd92c065dd20a6ecf40f9f23c312809d8a
 Chem-R,retrosynthesis|uspto_test_1932,retrosynthesis,single_span,single_span,2,2,0,0,1,1,1,1,1,0,0,0,0,7,2084,19a1525c4568f3260ee99f5ae6be6ecbfc0cbccc01e45dd8cffd55239e88394b
@@ -1897,7 +1878,6 @@ Chem-R,retrosynthesis|uspto_test_4790,retrosynthesis,distributed,distributed,5,5
 Chem-R,retrosynthesis|uspto_test_4555,retrosynthesis,distributed,distributed,4,4,1,0,1,1,2,2,2,1,1,1,0,7,2562,30daa78fcedb97be6ac0f033311e4c024f1ccfd08324e6a801323b4ff248ed4a
 Chem-R,retrosynthesis|uspto_test_1089,retrosynthesis,incomplete,incomplete,1,1,2,0,1,1,1,0,0,0,1,0,0,7,2285,159fcefc7f1bd301b4eb401d2fb0b65c7245f2b3bc7477ae4e2d3be31a0815ac
 Chem-R,retrosynthesis|uspto_test_1182,retrosynthesis,distributed,distributed,3,3,2,0,1,1,2,2,2,0,1,0,0,7,2492,bda91d0c22765d937fe5f73a6b8e01dd0fbbe8e442593e35f7662462d4628808
-Chem-R,retrosynthesis|uspto_test_3392,retrosynthesis,incomplete,incomplete,3,3,3,0,1,1,2,1,1,1,1,0,0,7,2436,d75210d847821c9f8eccee9dcb2fbb02d39e086fba2e24489e1fbbdb399de46c
 Chem-R,retrosynthesis|uspto_test_675,retrosynthesis,distributed,distributed,5,5,0,0,1,1,2,2,2,1,1,0,0,7,2282,37fc5ccf27da43be86f2437a5632c7b80e0ac6f54546f28dfbbbf54dfb2138b1
 Chem-R,retrosynthesis|uspto_test_4401,retrosynthesis,incomplete,incomplete,3,3,1,0,1,1,2,0,0,1,1,0,1,7,2477,47dc3bef69510148fde388a416f402ebf94b9ed218499d6b2cfc0081b417b9f4
 Chem-R,retrosynthesis|uspto_test_4039,retrosynthesis,incomplete,incomplete,3,3,0,0,1,1,1,0,0,1,1,1,0,7,2353,372c09e947b5514521442d409cb54494273f797bcb23c5c76dbdf9648a428090
@@ -1956,7 +1936,6 @@ Chem-R,retrosynthesis|uspto_test_3476,retrosynthesis,distributed,distributed,3,3
 Chem-R,retrosynthesis|uspto_test_4742,retrosynthesis,incomplete,incomplete,3,3,1,0,1,1,2,1,1,1,1,0,0,7,2565,e56f362f73da748394a253dc71ca0276208fac90596fbbc073f5ae39195f30e5
 Chem-R,retrosynthesis|uspto_test_166,retrosynthesis,incomplete,incomplete,2,2,2,0,1,1,2,0,0,1,1,0,0,7,2480,c4e3b7fbda96d73cd2199488b919a11e162bc6d4f7b23652ea3e6bde2a1e0206
 Chem-R,retrosynthesis|uspto_test_1348,retrosynthesis,incomplete,incomplete,1,1,1,0,1,1,2,0,0,0,1,0,0,7,2541,91faa138b44eb7906d9c58303e30ac110d3431e530fc6af68f0a2859de090a48
-Chem-R,retrosynthesis|uspto_test_853,retrosynthesis,incomplete,incomplete,1,2,1,0,1,1,2,0,0,0,1,0,0,7,3257,45d4bb9465ca1eba36d3e062ed26040f76ea9c8343f4c8bc694df257d39e3b81
 Chem-R,retrosynthesis|uspto_test_4902,retrosynthesis,distributed,distributed,2,2,2,0,0,0,2,2,2,0,1,0,0,7,1902,d0e664e84f8337d947f17aa25477f46113394e2282d240bbd6c067369779f111
 Chem-R,retrosynthesis|uspto_test_4730,retrosynthesis,single_span,single_span,2,2,2,0,1,1,1,1,1,0,1,0,0,7,2259,f9bf2f9af6f182ca4731901ff1af5e81e585d61c432a7b7818f9421934d50c08
 Chem-R,retrosynthesis|uspto_test_1300,retrosynthesis,incomplete,incomplete,2,2,1,0,1,1,2,1,1,0,1,1,0,7,2244,e4cf1f42f819e64f99a9daf211fd4c4c9a8108bc40096fb3a98073a51c32ea04
@@ -2200,7 +2179,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_2981,retrosynthesis,single_span,single
 Chem-R-Faithful,retrosynthesis|uspto_test_4600,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,0,0,7,2126,9a198395a5bb74ee702a74f89142430eee56ec272c04a455a3f5803bd513f474
 Chem-R-Faithful,retrosynthesis|uspto_test_1514,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,0,0,7,2198,d05d91e2ef3c3a66cd422357896cf52793073e12a307ee38cd5465e0097466b6
 Chem-R-Faithful,retrosynthesis|uspto_test_4496,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,1,0,7,2846,4278a5eb19f4242ae8bb28b7f994afb8df26ad3accf3f6e4a2b94b01807f8a53
-Chem-R-Faithful,retrosynthesis|uspto_test_4312,retrosynthesis,single_span,single_span,2,2,1,0,1,1,1,1,1,0,1,1,0,7,2011,ddee86fe648d13284c658257bb3f6a06db8869dfc0ad0615da0a3a4c76d3e418
 Chem-R-Faithful,retrosynthesis|uspto_test_1756,retrosynthesis,incomplete,incomplete,2,2,0,0,1,1,2,1,1,0,0,0,0,7,1851,52a28de003622785536eb4b6e46c84d29fb85d0e565f06ae26ec69843d536028
 Chem-R-Faithful,retrosynthesis|uspto_test_4100,retrosynthesis,distributed,distributed,4,4,0,0,1,1,2,2,2,1,1,0,0,7,2397,ff1fde7e0d57852d40a0258205fca2ac006fa3ba3a39ecb87c5c1845a862ff3b
 Chem-R-Faithful,retrosynthesis|uspto_test_4625,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,0,0,7,1955,dfca77115cc4521b19c0c25e475092597876712642462080ca51c8ddaf4797a6
@@ -2292,7 +2270,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_3262,retrosynthesis,incomplete,incompl
 Chem-R-Faithful,retrosynthesis|uspto_test_1174,retrosynthesis,distributed,distributed,3,3,3,0,1,1,2,2,2,0,1,1,0,7,2142,011dce15d0ffa7997155e05cdc6cd8400011eaefaf630d5cbef1a145f7d41223
 Chem-R-Faithful,retrosynthesis|uspto_test_3747,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,0,0,7,1864,c06fc39996f9c7accdfc7d12e7fb22b34e11e4edb05e60914ef94950585b3243
 Chem-R-Faithful,retrosynthesis|uspto_test_3997,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,1,0,7,2251,b814aca4f16b48332c9469efce2c31fbf8bd1d02bee2538113ba54a0a9435314
-Chem-R-Faithful,retrosynthesis|uspto_test_4026,retrosynthesis,single_span,single_span,2,2,1,0,1,1,1,1,1,0,1,0,0,7,2365,d5ac232d4e1e85af0b794d3b9b1a93fbbf15e879036d26d00f42b961cac66b57
 Chem-R-Faithful,retrosynthesis|uspto_test_533,retrosynthesis,distributed,distributed,3,3,0,1,1,1,2,2,2,0,0,0,0,7,2617,d719b32acbefce1f123798eb99a2a67eba5ae0b4f7470a849d3d88eb846b9fec
 Chem-R-Faithful,retrosynthesis|uspto_test_3778,retrosynthesis,distributed,distributed,4,4,1,0,1,1,2,2,2,1,1,1,0,7,2537,082c9d349711a455e7eb044aec963baec3f69bea7be4cbd3201883f64e73e693
 Chem-R-Faithful,retrosynthesis|uspto_test_3060,retrosynthesis,single_span,single_span,2,2,1,0,1,1,1,1,1,0,1,1,0,7,2708,f0cc128bf670329b268bce9f6044254f58aac1ef53742012822d06d04dc17d50
@@ -2451,7 +2428,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_1877,retrosynthesis,distributed,distri
 Chem-R-Faithful,retrosynthesis|uspto_test_2995,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,1,0,7,2234,eb7aeec3823c3c7ffabc6ed9457a49afa53f493754f5ae40ddeabe1deafd0081
 Chem-R-Faithful,retrosynthesis|uspto_test_2923,retrosynthesis,single_span,single_span,2,2,1,0,1,1,1,1,1,0,1,0,0,7,2446,ccacdbd8c2363e70996573efe01a791d243d6b6a33b1eb140b8333ae9da36181
 Chem-R-Faithful,retrosynthesis|uspto_test_2575,retrosynthesis,distributed,distributed,4,4,0,2,1,1,2,2,2,1,1,0,0,7,2380,4958c523dee9baf6d9254f540afcab5b761534768d6b5b35046ff3d1cd2ee0e0
-Chem-R-Faithful,retrosynthesis|uspto_test_3077,retrosynthesis,single_span,single_span,2,2,0,0,1,1,1,1,1,0,0,1,0,7,2092,1e9df71755b7f521c4a4d9d096a765bd5608ffa995c3f34f5864a1984ce2b1eb
 Chem-R-Faithful,retrosynthesis|uspto_test_4229,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,1,0,7,2016,0a8e44129c601ad1d630a21f0e0f0346ec9b9298cfe7268fd29f8ffe02b4f118
 Chem-R-Faithful,retrosynthesis|uspto_test_3636,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,1,0,7,2624,5b9c8161a4da8b0874f96060ad4be6692297344bbf232a10ebb223cad39fdfb7
 Chem-R-Faithful,retrosynthesis|uspto_test_1259,retrosynthesis,incomplete,incomplete,3,3,1,1,1,1,2,0,0,1,1,1,0,7,2397,4f4126127a392cff806b8e4eb9cc5223763afbe83e6d0e58b86720f080d40084
@@ -2479,7 +2455,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_4481,retrosynthesis,distributed,distri
 Chem-R-Faithful,retrosynthesis|uspto_test_1312,retrosynthesis,incomplete,incomplete,1,1,0,0,1,1,1,0,0,0,0,0,0,7,2638,ea39405517ab959dea8c0a7342bfccaaf0092dab234049fea38118bdd4d4ef00
 Chem-R-Faithful,retrosynthesis|uspto_test_784,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,1,0,7,2532,1a717928ab34a62df2e40200d3efeeb70808e7a856d18233385913c29cf3030f
 Chem-R-Faithful,retrosynthesis|uspto_test_1190,retrosynthesis,single_span,single_span,2,2,0,0,1,1,1,1,1,0,0,0,0,7,2012,181ed5f0f1f1ddf52f44a6512351eedec56531fe7606b0cbb272ec822cafc9b5
-Chem-R-Faithful,retrosynthesis|uspto_test_1071,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,1,0,7,2249,63c0d4e9c5719f97e54fda09623a974a4258b210876b58d65999688d9464b52e
 Chem-R-Faithful,retrosynthesis|uspto_test_1191,retrosynthesis,distributed,distributed,4,4,0,0,1,1,2,2,2,1,1,0,0,7,2380,b2df7650d7f5f0e7562f31e3a9141b76dea36eb2869a1d641829b77441d5bd32
 Chem-R-Faithful,retrosynthesis|uspto_test_832,retrosynthesis,distributed,distributed,4,4,0,0,1,1,2,2,2,1,1,1,0,7,2393,124db9ee7c7e8917b398ec02ac8bbaca3c56482a485a81662a31bfac05740522
 Chem-R-Faithful,retrosynthesis|uspto_test_4210,retrosynthesis,incomplete,incomplete,2,2,1,0,1,1,2,1,1,0,1,1,0,7,1827,39185794e40e9be8517878f4ad8dd7419e7da9909261b0875f2c21ffb5fd5eee
@@ -2522,7 +2497,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_1720,retrosynthesis,distributed,distri
 Chem-R-Faithful,retrosynthesis|uspto_test_2175,retrosynthesis,distributed,distributed,4,4,0,0,1,1,2,2,2,1,1,0,0,7,2812,6ff69eaf18991ca70756bf6535fae1f6585be4c9ac06227cf013f61bda42ccae
 Chem-R-Faithful,retrosynthesis|uspto_test_3640,retrosynthesis,single_span,single_span,2,2,0,0,0,0,1,1,1,1,1,1,0,7,2170,6a36dccb5bd9e5f69c8343a5cd0dee15ec0d6f3e83691ee019e5b79ce9f68deb
 Chem-R-Faithful,retrosynthesis|uspto_test_3288,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,1,0,7,2315,a72adf3c29761442ee158f6224c899cea6ea27675d7fef05758775eac417bfb0
-Chem-R-Faithful,retrosynthesis|uspto_test_21,retrosynthesis,incomplete,incomplete,2,2,0,0,1,1,2,1,1,0,0,1,0,7,2384,005726c64b3556cc5289de162709e30ca63a47083d855089d9b51775640c5f88
 Chem-R-Faithful,retrosynthesis|uspto_test_2697,retrosynthesis,single_span,single_span,2,2,0,0,1,1,1,1,1,0,0,0,0,7,2014,583d1ebf4a21f209fd4c80e329d0df30727731900cdffdbeb9fc069bd3bc27ef
 Chem-R-Faithful,retrosynthesis|uspto_test_1628,retrosynthesis,incomplete,incomplete,2,2,0,0,1,1,2,1,1,0,0,0,0,7,2001,cc53b377d1026f7de60d482e53de5a6a98be181929bcb38af849576c01327e5f
 Chem-R-Faithful,retrosynthesis|uspto_test_432,retrosynthesis,single_span,single_span,2,2,0,0,1,1,1,1,1,0,0,0,0,7,1949,e3da6a3bbdfd20239f1a76917af6458987981866b7ce24839b9a9c4f1e20b50a
@@ -2810,7 +2784,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_4146,retrosynthesis,single_span,single
 Chem-R-Faithful,retrosynthesis|uspto_test_1579,retrosynthesis,distributed,distributed,2,2,1,0,0,0,2,2,2,0,1,0,0,7,2308,14dd6f7de7b8d55fca2994ce91fb63dc7693fbb4e1f2b46c946c85d0109d7c76
 Chem-R-Faithful,retrosynthesis|uspto_test_4183,retrosynthesis,distributed,distributed,3,3,1,1,1,1,2,2,2,0,1,1,0,7,2439,bbdd825e5e7e26f0b881d3f1b3766f9f73744cd42fd1e31dbe1082d5a2a42d25
 Chem-R-Faithful,retrosynthesis|uspto_test_3469,retrosynthesis,single_span,single_span,2,2,0,0,0,0,1,1,1,1,1,0,0,7,2129,11a66268c433bfcfda34c9e2ae5d5042e8b8d0edb1cab40244bd169f9e12e7b2
-Chem-R-Faithful,retrosynthesis|uspto_test_2700,retrosynthesis,single_span,single_span,2,2,0,0,1,1,1,1,1,0,0,0,0,7,2205,9036b3a934dc46853d53d46e38ed56ebc8b8fdc0c1de25f2acd97de035249bc2
 Chem-R-Faithful,retrosynthesis|uspto_test_307,retrosynthesis,distributed,distributed,4,4,1,2,1,1,2,2,2,1,1,0,0,7,2670,14a1cf4f5a7987ad3c8dde17f78e65898590657c50b67c27757752002d74a990
 Chem-R-Faithful,retrosynthesis|uspto_test_1567,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,1,0,7,2478,c33b06a9bc0183f2be7ae909e4309c4fc5f471c518782b60104d774adece5139
 Chem-R-Faithful,retrosynthesis|uspto_test_4376,retrosynthesis,single_span,single_span,2,2,2,0,1,1,1,1,1,0,1,0,0,7,2296,085e0576ac77befd8b67d286dc2db8b33704afc76eb68682e1032f21472abdf5
@@ -3036,7 +3009,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_3230,retrosynthesis,single_span,single
 Chem-R-Faithful,retrosynthesis|uspto_test_2210,retrosynthesis,single_span,single_span,2,2,2,0,1,1,1,1,1,0,1,1,0,7,2171,081dabbd33ba8a8a8a44305a16e3e7a52d7c8ea024e163421e014c16bbac8fe7
 Chem-R-Faithful,retrosynthesis|uspto_test_1202,retrosynthesis,single_span,single_span,2,2,2,1,1,1,1,1,1,0,1,0,0,7,2445,fa8a0b4631c69213548ce36216749b42b649797249ce1c07b1d3e12fa8e16cb7
 Chem-R-Faithful,retrosynthesis|uspto_test_1410,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,1,0,7,2493,ae39a19672c6c43d6cca42229e6266099085223538a346e9a224b9e041248524
-Chem-R-Faithful,retrosynthesis|uspto_test_4017,retrosynthesis,single_span,single_span,2,2,0,0,1,1,1,1,1,0,0,0,0,7,2369,fe77a762fd6e832ea60abdaf8524e8817c015f458e26a8c74d79ab31b9264812
 Chem-R-Faithful,retrosynthesis|uspto_test_1207,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,0,0,7,2393,fafc91008442a4a4daab62f4e459a01b0ec8de5e4f6b6c4290cb0fb98eeb68da
 Chem-R-Faithful,retrosynthesis|uspto_test_326,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,0,0,7,2271,22906a52bafde74bb4591b34b2881641e1efe9114dcf9a2085865f3b476ec7bc
 Chem-R-Faithful,retrosynthesis|uspto_test_584,retrosynthesis,distributed,distributed,3,3,2,0,1,1,2,2,2,0,1,1,0,7,2213,831ead4a9f53e1970741248f6c9ba03bc1ad344881e07f1512b6f4e1dc2505f5
@@ -3105,7 +3077,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_2866,retrosynthesis,distributed,distri
 Chem-R-Faithful,retrosynthesis|uspto_test_213,retrosynthesis,distributed,distributed,3,3,0,1,1,1,2,2,2,0,0,0,0,7,2219,562d4b68190f0535165946484ed2c29debc4ce2119d19e66ea9aac3c6167246f
 Chem-R-Faithful,retrosynthesis|uspto_test_2885,retrosynthesis,distributed,distributed,3,3,2,0,1,1,2,2,2,0,1,1,0,7,2044,72c639d39af82e98c313e4c325ce1ed2675b67fd36655abb1c7b541cd20c3154
 Chem-R-Faithful,retrosynthesis|uspto_test_2412,retrosynthesis,distributed,distributed,3,3,4,0,1,1,2,2,2,0,1,0,0,7,2108,eaeb029bfef74236564654edd0b50fd45546cfa3263b7152c495ea922e10d060
-Chem-R-Faithful,retrosynthesis|uspto_test_1477,retrosynthesis,distributed,distributed,3,3,4,1,1,1,2,2,2,0,1,1,0,7,2091,cc542d56c70f893ce72caae839b3364c7767d2f0c941390e2ad0dfad3a4d6868
 Chem-R-Faithful,retrosynthesis|uspto_test_1018,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,0,0,7,1997,67285371892cef789464e4fb599956ad3fbd43364116113bbffc9574403634dd
 Chem-R-Faithful,retrosynthesis|uspto_test_920,retrosynthesis,distributed,distributed,3,3,2,0,1,1,2,2,2,0,1,0,0,7,2248,ed1d4388f29ccc0c51e1abc5375f539cd718084b391f8b416f15c20b2c7578f1
 Chem-R-Faithful,retrosynthesis|uspto_test_4064,retrosynthesis,distributed,distributed,3,3,1,1,1,1,2,2,2,0,1,0,0,7,2138,a514365629244d5f9ec2d2d1335160104e0d6bbe6c39a56fb02dc85e9322b30f
@@ -3222,7 +3193,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_583,retrosynthesis,distributed,distrib
 Chem-R-Faithful,retrosynthesis|uspto_test_3819,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,1,0,7,2319,a66ae8b30673fdfffb270c44e31eeb7ba2efc9abb48d67b2b0662b4aaa727ffc
 Chem-R-Faithful,retrosynthesis|uspto_test_1074,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,0,0,7,2268,ab74f71d436f32107c446360591dae60b1de1baa0e738b35adc20c7ee83cda2f
 Chem-R-Faithful,retrosynthesis|uspto_test_1038,retrosynthesis,incomplete,incomplete,3,3,0,0,1,1,2,1,1,1,1,0,0,7,2776,b779a9e3ee1ddd1c07b7a04f512df21e4d8fb0cb268f5b16b1fef38f51e52b96
-Chem-R-Faithful,retrosynthesis|uspto_test_14,retrosynthesis,distributed,distributed,3,3,3,0,1,1,2,2,2,0,1,1,0,7,2352,b48793f5f47e50bd815659aec912ede89f2bf0d79add1bebffb085611e89760a
 Chem-R-Faithful,retrosynthesis|uspto_test_1261,retrosynthesis,distributed,distributed,3,3,2,0,1,1,2,2,2,0,1,1,0,7,2264,a01bfa44dca50025dcaa509a2fb9471d4eb7735502990e5e589a5121560f3848
 Chem-R-Faithful,retrosynthesis|uspto_test_3437,retrosynthesis,distributed,distributed,3,3,3,0,1,1,2,2,2,0,1,1,0,7,2799,ea389e3b55361fc8479c3f30c37aa2f7fab54be991fbe2f3fa98f791d4dbf857
 Chem-R-Faithful,retrosynthesis|uspto_test_3391,retrosynthesis,single_span,single_span,2,2,1,0,1,1,1,1,1,0,1,0,0,7,2346,6dbe982d1c9b52713c63d5149967eb8a807a4e09e66d2bb48ec8bff6144811c4
@@ -3435,7 +3405,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_2612,retrosynthesis,single_span,single
 Chem-R-Faithful,retrosynthesis|uspto_test_508,retrosynthesis,distributed,distributed,3,3,2,1,1,1,2,2,2,0,1,0,0,7,2345,80ea6d19b0fc6ae7039071fae7ebc675c96e347339d499fe9f7a1bb95c5ba851
 Chem-R-Faithful,retrosynthesis|uspto_test_1035,retrosynthesis,distributed,distributed,3,3,0,1,1,1,2,2,2,0,0,0,0,7,2604,544935f4a82ea8a4d164760e190f61c9972a0de2f23cb5514ee573db2ea2c3f1
 Chem-R-Faithful,retrosynthesis|uspto_test_1456,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,1,0,7,2001,dca9e8baf090c801aebf8c033fde3fd9de89c2bff4ac60e23ceb6dd341772f48
-Chem-R-Faithful,retrosynthesis|uspto_test_3056,retrosynthesis,incomplete,single_span,2,5,1,1,1,1,2,1,2,0,0,1,0,7,2724,e0611f76173ab7e394859e99e5470c979779be1e7eb5d5e42944b6870fa96dfe
 Chem-R-Faithful,retrosynthesis|uspto_test_4732,retrosynthesis,single_span,single_span,2,2,0,0,1,1,1,1,1,0,0,0,0,7,2175,197e823b1bf77704369f0bb72e7bbe8c6a35bbd7331e1afb2b06d467f6f62b58
 Chem-R-Faithful,retrosynthesis|uspto_test_2977,retrosynthesis,distributed,distributed,3,3,0,1,1,1,2,2,2,0,0,0,0,7,1991,44e544c1565e610dcbf7c9c60ef10fcc34a8109fe7e8f4fe48dd466cfd89582d
 Chem-R-Faithful,retrosynthesis|uspto_test_4056,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,1,0,7,2134,9055ef39037dcb384b70c9caeb051813b309a85286aeb815f59e3c7266ba6f8f
@@ -3481,7 +3450,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_2251,retrosynthesis,single_span,single
 Chem-R-Faithful,retrosynthesis|uspto_test_3253,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,1,0,7,2588,e44e32ebfaa5be8c7e58d0b4581e38fd3e72d32341aee99122f166f729642080
 Chem-R-Faithful,retrosynthesis|uspto_test_2657,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,0,0,7,2278,eff62317496ecc868b7299502acb5dd534ce5d7981fa1b8c8575ef0492ac0987
 Chem-R-Faithful,retrosynthesis|uspto_test_1052,retrosynthesis,distributed,distributed,3,3,1,1,1,1,2,2,2,0,0,1,0,7,2199,9bb63aea36ba29155ec4cf5e95bf7497510a0ccb747bbb44aa374b5a195d21c8
-Chem-R-Faithful,retrosynthesis|uspto_test_3954,retrosynthesis,distributed,distributed,3,3,2,0,1,1,2,2,2,0,1,1,0,7,2436,ed2b5cdb35387e85310ad8b11951da8cafd1e5252e82ee7668ccb5d7cc0e135b
 Chem-R-Faithful,retrosynthesis|uspto_test_329,retrosynthesis,single_span,single_span,2,2,0,0,1,1,1,1,1,0,0,0,0,7,2559,4c7d44ca6d2e4df83c9c30c57320ea151e71d230da0106bf93f185864f9f6780
 Chem-R-Faithful,retrosynthesis|uspto_test_3812,retrosynthesis,distributed,distributed,4,5,2,2,1,1,2,2,2,1,1,0,0,7,2452,fe0d0a9460b3aae6ed7448fb9c8666eb129a8501f75f38032e2af89444792a25
 Chem-R-Faithful,retrosynthesis|uspto_test_441,retrosynthesis,distributed,distributed,3,3,1,1,1,1,2,2,2,0,1,0,0,7,2552,fa113c734cb35778861b580f5b890b03ef29a167f70ff735682fc912b96b1686
@@ -3681,7 +3649,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_3107,retrosynthesis,distributed,distri
 Chem-R-Faithful,retrosynthesis|uspto_test_2481,retrosynthesis,single_span,single_span,2,2,0,1,1,1,1,1,1,0,0,0,0,7,1928,312cf9bc8345cb55c3cf688c908dcca2a687e19b0b2675caeb8bb33cc7c254fa
 Chem-R-Faithful,retrosynthesis|uspto_test_3504,retrosynthesis,incomplete,incomplete,2,2,0,0,1,1,2,1,1,0,0,0,0,7,2380,96bf15012ac52fcad563820fd8e57de4b56dcc6b74db1ae54de53560ab4913c3
 Chem-R-Faithful,retrosynthesis|uspto_test_4990,retrosynthesis,incomplete,incomplete,2,2,1,0,1,1,1,0,0,0,1,1,0,7,2515,648c0bb5010a5016d305fc839161d0ab246327181434b0778b6db0ea33b963de
-Chem-R-Faithful,retrosynthesis|uspto_test_3101,retrosynthesis,incomplete,incomplete,2,2,3,0,1,1,2,1,1,0,1,0,0,7,2184,5219cd0a30cc5a10a190e3ac1441d978279fbb1502659c6135fd5133649f95c5
 Chem-R-Faithful,retrosynthesis|uspto_test_2791,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,1,0,7,2031,18c0e3f32cbd406b68f7a4b92f68718c6c9ffbbd248518bbac3b99f29a69d291
 Chem-R-Faithful,retrosynthesis|uspto_test_1398,retrosynthesis,single_span,single_span,2,2,0,0,1,1,1,1,1,0,0,1,0,7,1632,06490e48394b96f4e5bec51bacf783836a0de36ce603d386d1cf261fa0b9960b
 Chem-R-Faithful,retrosynthesis|uspto_test_963,retrosynthesis,distributed,distributed,3,3,2,0,1,1,2,2,2,0,1,1,0,7,2322,2b522364aa9f639d1d3f5098388b4209df7683bc2b60cdac74abce93bf86a936
@@ -3775,7 +3742,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_1772,retrosynthesis,distributed,distri
 Chem-R-Faithful,retrosynthesis|uspto_test_2607,retrosynthesis,single_span,single_span,2,2,0,0,1,1,1,1,1,0,0,0,0,7,1976,f3ab1b65c1e70a9e617724e6b2a9ffa60c20d7a26fb2ab8c774c7d16af420e7e
 Chem-R-Faithful,retrosynthesis|uspto_test_3292,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,0,0,7,2178,8e68c5ba4a9dcdfa35d6a8113c7762c47a0abd90e2708c52494db73ab8eda5ba
 Chem-R-Faithful,retrosynthesis|uspto_test_2960,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,0,0,7,2173,4b85d9884e41f9236647cc20ce2084428a3897f6c2974629c900fdc8ac8ca1bc
-Chem-R-Faithful,retrosynthesis|uspto_test_613,retrosynthesis,single_span,single_span,2,2,1,0,1,1,1,1,1,0,1,0,0,7,2086,f7325f825d7da0e32f723b7b489567e795058b4ee7b3827b9a101a9d777a2a8d
 Chem-R-Faithful,retrosynthesis|uspto_test_390,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,0,0,7,2332,6eb73a369105a9007116b93d08ecee7094db465ea6373320865e42e3165ffdf1
 Chem-R-Faithful,retrosynthesis|uspto_test_2703,retrosynthesis,single_span,single_span,2,2,1,0,1,1,1,1,1,0,1,1,0,7,2275,ae3504d798bff55ae249dbb724646848396751cdab53eedc4791e54c1f53faf9
 Chem-R-Faithful,retrosynthesis|uspto_test_4430,retrosynthesis,single_span,single_span,2,2,0,1,1,1,1,1,1,0,0,0,0,7,2559,2b775487ce368e16b9aafa35034b2a5630bb507c9414c73c2d8425615fef2ed1
@@ -3795,10 +3761,8 @@ Chem-R-Faithful,retrosynthesis|uspto_test_3338,retrosynthesis,distributed,distri
 Chem-R-Faithful,retrosynthesis|uspto_test_3611,retrosynthesis,distributed,distributed,3,3,4,1,1,1,2,2,2,0,1,0,0,7,2410,b64ca2aed21b2f5f07a8d664d5d52e47eb27fb5db88203a666f6c724c3dea86a
 Chem-R-Faithful,retrosynthesis|uspto_test_4788,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,1,0,7,2545,6e937ed40c8eaaf9fd798fd9e6807e549e6e014550e4e65a82c42a33d8227c2e
 Chem-R-Faithful,retrosynthesis|uspto_test_194,retrosynthesis,distributed,distributed,3,3,2,1,1,1,2,2,2,0,1,0,0,7,2049,a56b391d3bd21d0537c9b12acb4cbb5dc208a31cf39cec0eefc9fc8f3aa02b5b
-Chem-R-Faithful,retrosynthesis|uspto_test_1142,retrosynthesis,distributed,distributed,4,4,0,0,1,1,2,2,2,1,1,0,0,7,2200,1e0299abdb2c1d17a863196fabdd5ce279e8b46a2e318494e987cb2e56331b71
 Chem-R-Faithful,retrosynthesis|uspto_test_3613,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,1,0,7,1792,77082fbb5bbcb6e0d629d2628f0220edfb39fce0eed389980ac1f28ae197b61e
 Chem-R-Faithful,retrosynthesis|uspto_test_46,retrosynthesis,single_span,single_span,2,2,0,0,1,1,1,1,1,0,0,0,0,7,2248,28bd345cbd8d21e9fa1a57330beda635dc0fd87e18d9cd0b9c2625117bc569c7
-Chem-R-Faithful,retrosynthesis|uspto_test_4236,retrosynthesis,distributed,distributed,3,3,3,0,1,1,2,2,2,0,1,1,0,7,2642,df33f31b3b5f65e6da99137decd0cb093bebfeee9056a9bff4d4ce2c139e53da
 Chem-R-Faithful,retrosynthesis|uspto_test_2597,retrosynthesis,incomplete,incomplete,3,4,0,1,1,1,2,1,1,1,1,1,0,7,2283,32196744ac8fe9f79b540fb972c390307082e911e1e1bd9000ffe1d8c932c390
 Chem-R-Faithful,retrosynthesis|uspto_test_4541,retrosynthesis,single_span,single_span,2,2,1,0,1,1,2,2,2,0,1,0,0,7,2545,a2312513a25d2599b09e2d5f8e634eba7bfed9331614ae2bbfd9a0e047c2d037
 Chem-R-Faithful,retrosynthesis|uspto_test_344,retrosynthesis,single_span,single_span,2,2,0,0,1,1,1,1,1,0,0,0,0,7,2184,03900a259b3e036c6f38a58ca2432a3b2769c73bc308e32b284c100441302a16
@@ -3832,7 +3796,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_4691,retrosynthesis,distributed,distri
 Chem-R-Faithful,retrosynthesis|uspto_test_284,retrosynthesis,distributed,distributed,3,5,2,3,1,1,2,2,2,0,1,1,0,7,2250,13cc3955ad7851a50ef37c0ab526a75e956a6560b0e562db1f606e4a2d48955c
 Chem-R-Faithful,retrosynthesis|uspto_test_2415,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,0,0,7,2076,267c4800620452aef6d09f9b41781b5eef8d5dacb0b5b5730f25450341c5ed74
 Chem-R-Faithful,retrosynthesis|uspto_test_1449,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,1,0,7,2063,c0dfc6f78dab926a9861b576b73b10bb7d2a9a37dd54fdfeafa7b517c09681cf
-Chem-R-Faithful,retrosynthesis|uspto_test_2727,retrosynthesis,incomplete,incomplete,2,3,1,0,1,1,2,1,1,0,1,0,0,7,2932,349e2aedbbfee21d7be8cae0e6152b6fdb55f5c0bf246d89739cb926276417db
 Chem-R-Faithful,retrosynthesis|uspto_test_2123,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,0,0,7,2475,d79410420cb32c4e816387452e93be4eddf4b6cbc9c065bec87a2e08a6fabc0a
 Chem-R-Faithful,retrosynthesis|uspto_test_2619,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,1,0,7,2169,acb0fd8254b18419677d5ddcd7029e4b959f7d90f271629506bb02171c10f259
 Chem-R-Faithful,retrosynthesis|uspto_test_2634,retrosynthesis,distributed,distributed,2,2,1,0,0,0,2,2,2,0,1,1,0,7,2116,4f49de6aa6d93380ac905b1783aa6e1c3948c8f993a8092977efafc6f68f1b53
@@ -3872,7 +3835,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_71,retrosynthesis,distributed,distribu
 Chem-R-Faithful,retrosynthesis|uspto_test_3894,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,1,0,7,2469,740f8b19f281033623132d48653fed8b856fd5d2b95b137320b21651cbd968cf
 Chem-R-Faithful,retrosynthesis|uspto_test_20,retrosynthesis,distributed,distributed,3,3,3,0,1,1,2,2,2,0,1,0,0,7,2740,a0bebc1e2b5be5b353e8bc1c50f48a93c486c182e4ad757e13f8dae969c826a2
 Chem-R-Faithful,retrosynthesis|uspto_test_1274,retrosynthesis,distributed,distributed,3,3,2,0,1,1,2,2,2,0,1,1,0,7,2492,befc837493b428fcc7257dd219f76fd857f058ad53b8eabd6a252302bff42158
-Chem-R-Faithful,retrosynthesis|uspto_test_2284,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,0,0,7,2598,eecfb4144bcd43895801b33789e21904b3f43f64ace88fdb8f4b970f8138016e
 Chem-R-Faithful,retrosynthesis|uspto_test_2781,retrosynthesis,single_span,single_span,2,2,0,0,1,1,1,1,1,0,0,1,1,7,2092,f978067baff6c7a19c5961bff1142614451a5b13a26518d189c6fe77a7149885
 Chem-R-Faithful,retrosynthesis|uspto_test_1064,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,0,0,7,2412,4a8fdec61f76009244ad4918c87d1c3b3d157bbfb97bd154db67cbb28bfd94f5
 Chem-R-Faithful,retrosynthesis|uspto_test_3700,retrosynthesis,distributed,distributed,3,3,2,0,1,1,2,2,2,0,1,1,0,7,2715,5b362bfa82d8ca2c7bbeaf3bd8538f980a23263239a0aa8a1a7ee639356ca94d
@@ -4012,7 +3974,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_4398,retrosynthesis,distributed,distri
 Chem-R-Faithful,retrosynthesis|uspto_test_1490,retrosynthesis,distributed,distributed,3,3,2,0,1,1,2,2,2,0,1,0,0,7,2236,13fc31482185c01126c1a3df49fe33134aec490b5ab131696cc8fc2bf1492b27
 Chem-R-Faithful,retrosynthesis|uspto_test_4650,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,0,0,7,2414,02970a1c2dc16b7b866a6ff3e85d00b15f40b1e3040781d7f13435afb4f7323f
 Chem-R-Faithful,retrosynthesis|uspto_test_1114,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,1,0,7,2282,77e57bd3dedef3eb29634b4e387ed1b6fd79821e62c62f316a49bcb0abbb59d6
-Chem-R-Faithful,retrosynthesis|uspto_test_2202,retrosynthesis,distributed,distributed,3,3,1,1,1,1,2,2,2,0,1,0,0,7,2164,29869b3fe4bb47b0fbe0a4c5e4c0b5e3ba49157093170ec054b538f95b504758
 Chem-R-Faithful,retrosynthesis|uspto_test_4208,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,0,0,7,2241,49cf05fff976b2558cdff131da6484033d83ff6a930d2dd09c22add013ee09b7
 Chem-R-Faithful,retrosynthesis|uspto_test_4120,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,1,0,7,2360,0452f3562d8b3da6b63f7f25db0cf6492600a468329f8933e0810bfd826e82b8
 Chem-R-Faithful,retrosynthesis|uspto_test_3208,retrosynthesis,single_span,single_span,2,2,1,0,1,1,1,1,1,0,1,1,0,7,2382,1d4df0d076e58219739f116c15854fcbdf71f856908905548c20cb8fbb3a25f2
@@ -4077,7 +4038,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_3428,retrosynthesis,single_span,single
 Chem-R-Faithful,retrosynthesis|uspto_test_1749,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,1,0,7,2658,eb76f3b4c2c169f090bf934f82023ed5a1ecf3131177eaf55ff09ce7c6aa9679
 Chem-R-Faithful,retrosynthesis|uspto_test_4023,retrosynthesis,distributed,distributed,2,2,2,0,0,0,2,2,2,0,1,0,0,7,1991,168e8e6c2f4c1dd396565cfeb3842bda6825d1972a0c38349738aec3066937be
 Chem-R-Faithful,retrosynthesis|uspto_test_809,retrosynthesis,distributed,distributed,3,3,0,1,1,1,2,2,2,0,0,0,0,7,2459,da7e23eccb39438af064eaf9ba430ab2aef9d5a44b4f927870b2c76f9d23aac6
-Chem-R-Faithful,retrosynthesis|uspto_test_38,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,0,0,7,2718,fce8a632a240d9573317f65bb99fe74fdf605f9ccf9931d3baa449479281dd1e
 Chem-R-Faithful,retrosynthesis|uspto_test_954,retrosynthesis,distributed,distributed,3,3,2,0,1,1,2,2,2,0,1,1,0,7,2240,275de6876b93f2b052b2794bcd9c5e97912d2104bd7421ac4eb2160ac4015bde
 Chem-R-Faithful,retrosynthesis|uspto_test_2572,retrosynthesis,single_span,single_span,2,2,1,0,1,1,2,2,2,0,1,0,0,7,2234,20b1747e36824f016f714f224bf76bb04e0423753af4cd55579067f914036eae
 Chem-R-Faithful,retrosynthesis|uspto_test_1554,retrosynthesis,distributed,distributed,3,3,1,1,1,1,2,2,2,0,1,0,0,7,2308,1d378c65c6cf3b61ca09587cf31b3fc3c6c440a7bc8aa390ad47fce98ee845a4
@@ -4192,7 +4152,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_1654,retrosynthesis,incomplete,incompl
 Chem-R-Faithful,retrosynthesis|uspto_test_2536,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,1,0,7,2846,3679303849ca91b8ab3f0545d428e48165839cf100c82e067f11d1e5539f1bfd
 Chem-R-Faithful,retrosynthesis|uspto_test_2924,retrosynthesis,incomplete,incomplete,2,2,1,0,1,1,2,1,1,0,1,1,0,7,2370,eb6b734832528e0efae6c3fbc341a4ec6b42baa0113686082e45a77fe121b4e2
 Chem-R-Faithful,retrosynthesis|uspto_test_2109,retrosynthesis,distributed,distributed,3,4,2,0,1,1,2,2,2,0,1,0,0,7,2275,3db97108bf11f46cb8b63f78a111bc0334d76f88006dcc12227ebdaa9b31ee29
-Chem-R-Faithful,retrosynthesis|uspto_test_2434,retrosynthesis,single_span,single_span,2,2,1,0,1,1,1,1,1,0,1,1,0,7,1861,b5e4d8fa8f1adda4adf17e12d36e1e58e64500f485869abe6ca209aa8a474250
 Chem-R-Faithful,retrosynthesis|uspto_test_2906,retrosynthesis,distributed,single_span,3,3,2,2,1,1,2,2,2,0,1,0,0,7,2251,c7f5268f8ca976f33f77bf6c5f34282472be2378c2cfe625e564bee0b6c9657c
 Chem-R-Faithful,retrosynthesis|uspto_test_3026,retrosynthesis,single_span,single_span,2,2,1,0,1,1,1,1,1,0,1,1,0,7,1971,3dd9fd7ee2fd98ef950a9c52b6f1204904f52abd0059625dbddc529a411b1460
 Chem-R-Faithful,retrosynthesis|uspto_test_1359,retrosynthesis,single_span,single_span,2,2,3,0,1,1,1,1,1,0,1,1,0,7,2238,e503ec96c03d1c0b29271c65d7d2998b6590f8140a7eee3df2d7bc1ff4df1913
@@ -4393,7 +4352,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_4008,retrosynthesis,single_span,single
 Chem-R-Faithful,retrosynthesis|uspto_test_2218,retrosynthesis,distributed,distributed,3,3,1,1,1,1,2,2,2,0,1,0,0,7,2144,4af0120adb8b30b073fdbef8d90a1b785074ac78977daf80f6f1b73de9ae5486
 Chem-R-Faithful,retrosynthesis|uspto_test_2431,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,0,0,7,2494,99b070ae37b3959eac5510282e86ea5d2d46f06ae63f5088f1fcaca43996ad29
 Chem-R-Faithful,retrosynthesis|uspto_test_1888,retrosynthesis,distributed,distributed,3,3,0,0,1,1,2,2,2,0,0,1,0,7,2190,d05b40579436815161797339d754d8f1553cdff42fd57a1824a5bf9f71183d91
-Chem-R-Faithful,retrosynthesis|uspto_test_4646,retrosynthesis,single_span,single_span,2,2,2,0,1,1,1,1,1,0,1,0,0,7,1948,7643f0c5e4049dc4cc4d823f0ed7cd641afb13584a4b6cf512674e72a6b65de7
 Chem-R-Faithful,retrosynthesis|uspto_test_537,retrosynthesis,incomplete,incomplete,3,5,0,0,1,1,2,1,1,1,1,0,0,7,1750,acef2dd4b720980fe797d39e6db593116b2f6c3523007d29095114cfc6c0816c
 Chem-R-Faithful,retrosynthesis|uspto_test_3623,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,1,0,7,2586,031082671f1889db950edd50182eeb5060213ca376305f557802fa6d42b6f566
 Chem-R-Faithful,retrosynthesis|uspto_test_1904,retrosynthesis,incomplete,distributed,2,2,3,1,1,1,2,1,2,0,1,1,0,7,2204,4035fe2ba41f2e1dd4bba96ab1eda9295f622ab30ae7ae26bb65ccbfe69006e0
@@ -4605,7 +4563,6 @@ Chem-R-Faithful,retrosynthesis|uspto_test_4902,retrosynthesis,distributed,distri
 Chem-R-Faithful,retrosynthesis|uspto_test_3289,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,0,0,7,2454,da28a03e49771c50026cd61f879a27f42c1eb1f29298184b7a15475ac7d9dc39
 Chem-R-Faithful,retrosynthesis|uspto_test_971,retrosynthesis,single_span,single_span,2,2,0,0,1,1,1,1,1,0,0,1,0,7,2018,2b19f7224e60ac776ee35cb30a955e9e57f9aff2047a23ba96806de7509f46cc
 Chem-R-Faithful,retrosynthesis|uspto_test_1796,retrosynthesis,single_span,single_span,2,2,1,0,1,1,2,2,2,0,1,0,0,7,2115,668dbc71c360400b71e42eaca434a2148e69a286800472db9af987fd86ea7090
-Chem-R-Faithful,retrosynthesis|uspto_test_1511,retrosynthesis,single_span,single_span,2,2,0,0,1,1,1,1,1,0,0,1,0,7,1846,ae789103c3dc00f426ed707a4a50cd3c41c9c2764cf99b1e5845ce081dca8726
 Chem-R-Faithful,retrosynthesis|uspto_test_2010,retrosynthesis,distributed,distributed,4,4,0,1,1,1,2,2,2,1,1,0,0,7,2327,0593687a64f734bd1ba90bb6c884dc391c5e4128309c387b7cfceca0212880d6
 Chem-R-Faithful,retrosynthesis|uspto_test_2521,retrosynthesis,distributed,distributed,3,3,1,0,1,1,2,2,2,0,1,0,0,7,2042,2e009402bc1c70d28f4d98a4840e65fa62ac5b56d0c511c17cfa86f44e4f1b9c
 Chem-R-Faithful,retrosynthesis|uspto_test_3586,retrosynthesis,distributed,distributed,4,4,0,1,1,1,2,2,2,1,1,1,0,7,2166,bc31e442b6a5ea10a469db0c86fb0bd74e56c56807908bbd2c54112a7c84be55
