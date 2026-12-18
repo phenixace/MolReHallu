@@ -2,7 +2,7 @@
 
 Official Repository of Paper "Chemical Chain-of-Thought Functions as a Hallucination-Prone Molecular Scratchpad".
 
-**Revised article · [v1.1.1](https://github.com/phenixace/MolReHallu/tree/v1.1.1)**
+**Revised article · [v1.1.2](https://github.com/phenixace/MolReHallu/tree/v1.1.2)**
 Use the [revision index](revision/README.md) for the revised figure panels, ten workbooks,
 per-prediction checks and blinded assessment protocol. Run `python revision/verify.py --full`
 from this directory to check the archived results. The original `figures/` and

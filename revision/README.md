@@ -1,13 +1,13 @@
-# MolReHallu v1.1.1
+# MolReHallu v1.1.2
 
-This directory contains the analysis files and source data for the revised *Chemical Chain-of-Thought Functions as a Hallucination-Prone Molecular Scratchpad*. Use [this tag](https://github.com/phenixace/MolReHallu/tree/v1.1.1) to keep the data, code and tables together. Model identifiers in the archives use Chem-R-Faithful for Chem-RF.
+This directory contains the analysis files and source data for the revised *Chemical Chain-of-Thought Functions as a Hallucination-Prone Molecular Scratchpad*. Use [this tag](https://github.com/phenixace/MolReHallu/tree/v1.1.2) to keep the data, code and tables together. Model identifiers in the archives use Chem-R-Faithful for Chem-RF.
 
 ## Where to find each result
 
 | Result | Files in this directory |
 | --- | --- |
 | Six main figures and two supplementary figures | [Source data](Source_Data/) and the [main figure panels](Figures/). Fig. 1 has two PDF components. |
-| Fig. 4, teacher-forced substitutions and matched attribution | [Answer log probabilities](Analysis/fig4a/), [matched records](Analysis/fig6/revised/fig4c_matched.csv) and [workbook](Source_Data/Source_Data_Figure_4.xlsx) |
+| Fig. 4, teacher-forced substitutions and matched attribution | [Answer log probabilities](Analysis/fig4a/), [matched records](Analysis/fig6/revised/fig4c_matched.csv), [word-boundary check](Analysis/fig6/bounds4c.csv) and [workbook](Source_Data/Source_Data_Figure_4.xlsx) |
 | Fig. 5, draft interventions, early answers and reactant coverage | [Paired records and summaries](Analysis/fig5e/), [candidate spans](Analysis/spans/), [copy analysis](Analysis/fig6/revised/fig5d_copy.csv) and [workbook](Source_Data/Source_Data_Figure_5.xlsx) |
 | Fig. 6, all four attribution runs, displayed tokens and colours | [Saved scores and reconstruction](Analysis/fig6/) and [workbook](Source_Data/Source_Data_Figure_6.xlsx) |
 | Forward predictions on USPTO-50k | [Supplementary Table 1](Source_Data/Supplementary_Table_1.xlsx), sheets USPTO records, USPTO subsets and USPTO checks. [Graph matching](overlap.py) and [paired patent bootstrap](reactions.py). |
@@ -18,7 +18,7 @@ This directory contains the analysis files and source data for the revised *Chem
 
 ## Run the checks
 
-Run these commands from the root of a checkout of v1.1.1. The first verifies SHA-256 checksums, matches tables and regenerates summaries on a temporary copy. The second also reconstructs results using the original responses, archived drift data and continuation file in the repository. Both work offline on a CPU.
+Run these commands from the root of a checkout of v1.1.2. The first verifies SHA-256 checksums, matches tables and regenerates summaries on a temporary copy. The second also reconstructs results using the original responses, archived drift data and continuation file in the repository. Both work offline on a CPU.
 
 ```sh
 python revision/verify.py

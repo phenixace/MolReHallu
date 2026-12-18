@@ -65,6 +65,7 @@ def verify(tmp, full):
         run(HERE / "overlap.py")
         run(HERE / "structures.py")
         run("fig123/rebuild.py")
+        run("fig6/bounds4c.py", ROOT, analysis)
         run("check_figure_tables.py", "--books", DATA)
         run("protocol/filter_entropy.py")
         run("scoring/context_check.py", "--out", analysis / "scoring")

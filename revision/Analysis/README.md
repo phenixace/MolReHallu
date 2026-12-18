@@ -1,6 +1,6 @@
 # Additional analyses for Chemical Chain-of-Thought Functions as a Hallucination-Prone Molecular Scratchpad
 
-The [revision index](../README.md) lists inputs and automated checks for v1.1.1. The archived benchmark and original detector are at [MolReHallu, 60b858a](https://github.com/phenixace/MolReHallu/tree/60b858a4818c1297bf613517515592c976df564e). The revised article and its Source Data workbooks give the figure values for this revision. The original plotting inputs use earlier conventions, including a repeated-sampling series from a different checkpoint for Faithful. Fig. 2b now reports all five checkpoints. We drew ten new responses per prompt from the evaluated Chem-RF checkpoint (step 936). Its hallucination scores are unchanged.
+The [revision index](../README.md) lists inputs and automated checks for v1.1.2. The archived benchmark and original detector are at [MolReHallu, 60b858a](https://github.com/phenixace/MolReHallu/tree/60b858a4818c1297bf613517515592c976df564e). The revised article and its Source Data workbooks give the figure values for this revision. The original plotting inputs use earlier conventions, including a repeated-sampling series from a different checkpoint for Faithful. Fig. 2b now reports all five checkpoints. We drew ten new responses per prompt from the evaluated Chem-RF checkpoint (step 936). Its hallucination scores are unchanged.
 
 ## Table checks without model weights
 
