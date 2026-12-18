@@ -1,0 +1,9 @@
+Absent,Subset,Targets,base-a,SFT,Chem-R,Chem-R-Faithful
+O,All,172,8,22,37,7
+O,Same specific count,106,2,8,8,3
+O,R length < 2000,102,2,9,12,4
+O,R length >= 2000,70,6,13,25,3
+N,All,1490,9,15,27,5
+N,Same specific count,506,3,2,5,0
+N,R length < 2000,677,1,5,4,1
+N,R length >= 2000,813,8,10,23,4

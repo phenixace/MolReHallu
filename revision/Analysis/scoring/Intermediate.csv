@@ -1,0 +1,5 @@
+Model,Subset,N,Original_flags,Residual_flags,Categories_before,Categories_after,ER_before,ER_after
+Chem-R,All,5007,4389,4384,10750,10701,15.102021,15.063607
+Chem-R,Explicit,314,286,281,720,671,15.868089,15.255541
+Chem-R-Faithful,All,5007,468,467,512,511,0.813707,0.812628
+Chem-R-Faithful,Explicit,281,38,37,44,43,1.297794,1.278577

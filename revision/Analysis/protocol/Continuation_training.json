@@ -1,0 +1,42 @@
+{
+  "merge_sampling_and_shuffle_seed": 42,
+  "training_loader_seed": 1,
+  "checkpoint_step": 936,
+  "trainer": "EasyR1",
+  "single_continuation_run": true,
+  "inputs": {
+    "chebi20": {
+      "records": 26407,
+      "sha256": "f145fe67455a51b16dbe31b303abb42b4ce748de879561084ce79b9c3e632e4e"
+    },
+    "mol2cap": {
+      "records": 26407,
+      "sha256": "af158ce0c3871e2cc9273272411c66c7276ee92a7c7f262315b3ef971ffd90e8"
+    },
+    "retrosynthesis": {
+      "records": 40002,
+      "sha256": "622f0f605c74ed916cdcd440632deaa51adf149b9cf350643871b516c50ec29a"
+    },
+    "openmolins_s2": {
+      "records": 44100,
+      "sha256": "72054330b3bcf896b20b651069acd187d5014b411ece4caf2bf54e3a5f079f78"
+    }
+  },
+  "records": 80000,
+  "merge_verified_in_order": true,
+  "sha256": "a6804d3c280877ceac277c06945d23e0b352011df8eac9510f07e5248fc7d3bf",
+  "task_counts": {
+    "retrosynthesis": 20000,
+    "cap2mol": 20000,
+    "mol2cap": 20000,
+    "s2_MolEdit_SubComponent": 2288,
+    "s2_MolOpt_LogP": 2258,
+    "s2_MolOpt_QED": 2256,
+    "s2_MolOpt_MR": 2244,
+    "s2_MolCustom_BondNum": 2227,
+    "s2_MolEdit_DelComponent": 2207,
+    "s2_MolCustom_AtomNum": 2178,
+    "s2_MolCustom_FunctionalGroup": 2172,
+    "s2_MolEdit_AddComponent": 2170
+  }
+}

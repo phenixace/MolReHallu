@@ -1,0 +1,5 @@
+model,n_all,n_copy,draft_copy,n_valid,n_changed,n_copy_first_word,n_molecule,n_valid_molecule,n_copy_molecule,n_changed_molecule,n_mol2cap,n_valid_mol2cap,n_copy_mol2cap,n_changed_mol2cap
+Chem-R,16103,3196,0.19847233434763709,12257,1,3197,12803,12257,3196,1,3300,0,0,0
+Chem-R-Faithful,16102,4799,0.2980375108682151,12328,1,4800,12802,12328,4799,1,3300,0,0,0
+ChemDFM-R,16064,23,0.001431772908366534,12542,0,23,12768,12540,22,0,3296,2,1,0
+ether-0,15763,8653,0.5489437289855992,13259,0,8653,12492,10505,6018,0,3271,2754,2635,0

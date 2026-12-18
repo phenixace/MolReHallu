@@ -1,0 +1,11 @@
+model,coverage,n,draft_flips,group_flips,draft_pct,group_pct,extra_original,extra_reread,product,flip_product,flip_extra,diff_pp,lo,hi
+Chem-R,single_span,427,56,15,13.1,3.5,58,268,417,56,10,9.6,6.1,13.2
+Chem-R,distributed,1074,172,41,16.0,3.8,208,753,1019,163,41,12.2,10.0,14.4
+Chem-R,incomplete,688,94,60,13.7,8.7,340,560,677,91,57,4.9,2.0,7.9
+Chem-R,complete,1501,228,56,15.2,3.7,266,1021,1436,219,51,,,
+Chem-R,no_component,438,59,43,13.5,9.8,218,369,433,57,38,,,
+Chem-RF,single_span,697,279,11,40.0,1.6,57,387,683,273,23,38.5,34.8,42.2
+Chem-RF,distributed,1495,775,7,51.8,0.5,143,950,1458,754,66,51.4,48.8,54.0
+Chem-RF,incomplete,272,99,5,36.4,1.8,75,178,269,99,31,34.6,28.8,40.6
+Chem-RF,complete,2192,1054,18,48.1,0.8,200,1337,2141,1027,89,,,
+Chem-RF,no_component,41,18,3,43.9,7.3,32,38,41,18,14,,,

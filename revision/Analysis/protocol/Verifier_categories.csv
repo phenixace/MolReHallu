@@ -1,0 +1,100 @@
+category,status,scope,aliases_json,SMARTS
+aromatic_ring,generic,all tasks,"[""aromatic ring"", ""aromatic"", ""aryl"", ""aromatic system"", ""aromatic moiety"", ""aromatic core""]",[a]
+ring,generic,all tasks,"[""ring system"", ""cyclic"", ""carbocycle"", ""ring structure""]",[R]
+heterocycle,generic,all tasks,"[""heterocycle"", ""heterocyclic"", ""heteroaromatic"", ""heterocyclic ring"", ""heteroatom in the ring""]",[!#6;R]
+halogen,generic,all tasks,"[""halogen"", ""halide"", ""halo"", ""halogenated""]","[F,Cl,Br,I]"
+double_bond,generic,all tasks,"[""double bond"", ""unsaturation"", ""unsaturated""]","[$(*=*),a]"
+triple_bond,generic,all tasks,"[""triple bond""]",*#*
+hydroxyl,specific,all tasks,"[""hydroxy"", ""hydroxyl"", ""alcohol"", ""-oh"", ""phenol"", ""phenolic""]",[OX2H]
+carboxyl,specific,all tasks,"[""carboxyl"", ""carboxylic acid"", ""cooh"", ""carboxy""]","[CX3](=O)[OX2H1,OX1-]"
+carboxylate,specific,all tasks,"[""carboxylate""]",[CX3](=O)[O-]
+ester,specific,all tasks,"[""ester"", ""acetate"", ""methyl ester"", ""ethyl ester"", ""ester linkage"", ""ester bond"", ""lactone""]",[#6][CX3](=[OX1])[OX2H0][#6]
+ether,specific,all tasks,"[""ether"", ""methoxy"", ""ethoxy"", ""alkoxy""]",[OX2;!a;!$(O[CX3]=[OX1])]([#6])[#6]
+ketone,specific,all tasks,"[""ketone"", ""keto""]",[#6][CX3](=O)[#6]
+aldehyde,specific,all tasks,"[""aldehyde"", ""formyl"", ""-cho""]",[CX3H1](=O)[#6]
+carbonyl,specific,all tasks,"[""carbonyl"", ""acyl"", ""acetyl"", ""oxo""]",[CX3]=[OX1]
+carbonate,specific,all tasks,"[""carbonate"", ""carbonate ester""]",[CX3](=[OX1])([OX2])[OX2]
+anhydride,specific,all tasks,"[""anhydride""]",[CX3](=[OX1])[OX2][CX3]=[OX1]
+epoxide,specific,all tasks,"[""epoxide"", ""oxirane"", ""epoxy""]",[OX2r3]
+peroxide,specific,all tasks,"[""peroxide"", ""peroxy""]",[OX2][OX2]
+acetal,specific,all tasks,"[""acetal"", ""ketal""]",[CX4]([OX2])[OX2]
+enol,specific,all tasks,"[""enol""]",[OX2H][CX3]=[CX3]
+amino,specific,all tasks,"[""amino"", ""amine"", ""nh2"", ""primary amine"", ""secondary amine"", ""tertiary amine"", ""ammonium""]","[$([NX3;!$(NC=O);!$(N=*);!$([NX3]([OX1])=O)]),$([NX4+;!$(NC=O)])]"
+amide,specific,all tasks,"[""amide"", ""amido"", ""carboxamide"", ""peptide bond"", ""amide bond"", ""lactam""]",[NX3][CX3](=[OX1])
+imine,specific,all tasks,"[""imine"", ""schiff base"", ""schiff"", ""azomethine""]",[CX3]=[NX2]
+amidine,specific,all tasks,"[""amidine""]",[NX3][CX3]=[NX2]
+guanidine,specific,all tasks,"[""guanidine"", ""guanidinium""]",[NX3][CX3](=[NX2])[NX3]
+nitrile,specific,all tasks,"[""nitrile"", ""cyano"", ""carbonitrile""]",[NX1]#[CX2]
+nitro,specific,all tasks,"[""nitro"", ""nitro group"", ""-no2""]","[$([NX3](=O)=O),$([NX3+](=O)[O-])]"
+nitroso,specific,all tasks,"[""nitroso""]",[NX2]=[OX1]
+n_oxide,specific,all tasks,"[""n-oxide"", ""n oxide"", ""amine oxide"", ""pyridine n-oxide""]",[#7+][OX1-]
+hydrazine,specific,all tasks,"[""hydrazine"", ""hydrazino""]",[NX3;!$(NC=O)][NX3;!$(NC=O)]
+hydrazone,specific,all tasks,"[""hydrazone""]",[NX3][NX2]=[CX3]
+oxime,specific,all tasks,"[""oxime""]",[CX3]=[NX2][OX2H]
+azo,specific,all tasks,"[""azo""]",[NX2]=[NX2]
+azide,specific,all tasks,"[""azide"", ""azido""]","[$([#7]=[#7+]=[#7-]),$([#7-][#7+]#[#7])]"
+isocyanate,specific,all tasks,"[""isocyanate""]",[NX2]=[CX2]=[OX1]
+isothiocyanate,specific,all tasks,"[""isothiocyanate""]",[NX2]=[CX2]=[SX1]
+carbamate,specific,all tasks,"[""carbamate"", ""urethane""]",[NX3][CX3](=[OX1])[OX2][#6]
+urea,specific,all tasks,"[""urea""]",[NX3][CX3](=[OX1])[NX3]
+thiourea,specific,all tasks,"[""thiourea""]",[NX3][CX3](=[SX1])[NX3]
+sulfhydryl,specific,all tasks,"[""thiol"", ""sulfhydryl"", ""mercapto"", ""-sh""]",[#16X2H]
+thioether,specific,all tasks,"[""thioether"", ""sulfide""]",[#16X2]([#6])[#6]
+disulfide,specific,all tasks,"[""disulfide""]",[SX2][SX2]
+sulfoxide,specific,all tasks,"[""sulfoxide""]",[$([SX3]=[OX1])]
+sulfonyl,specific,all tasks,"[""sulfonyl"", ""sulfone""]",[SX4](=[OX1])(=[OX1])
+sulfonamide,specific,all tasks,"[""sulfonamide""]",[SX4](=[OX1])(=[OX1])[NX3]
+sulfonic_acid,specific,all tasks,"[""sulfonic acid"", ""sulfonate"", ""sulfo""]","[SX4](=[OX1])(=[OX1])[OX2H,OX1-]"
+thioester,specific,all tasks,"[""thioester""]",[#6][CX3](=[OX1])[SX2]
+thioamide,specific,all tasks,"[""thioamide"", ""thioamido""]",[#6][CX3](=[SX1])[NX3]
+phosphate,specific,all tasks,"[""phosphate"", ""phospho"", ""phosphoryl""]","[PX4](=[OX1])([OX2,OX1-])([OX2,OX1-])[OX2,OX1-]"
+phosphonate,specific,all tasks,"[""phosphonate"", ""phosphonic""]","[PX4](=[OX1])([#6])([OX2,OX1-])"
+phosphine,specific,all tasks,"[""phosphine"", ""phosphino""]",[PX3;!$(P=O)]
+boronic_acid,specific,all tasks,"[""boronic"", ""boronate""]","[BX3]([OX2H,OX1-])[OX2H,OX1-]"
+silyl,specific,all tasks,"[""silyl"", ""silane"", ""siloxane"", ""tms""]",[Si]
+halide_f,specific,all tasks,"[""fluoro"", ""fluoride"", ""fluorine"", ""fluorinated""]","[F;X0,X1]"
+halide_cl,specific,all tasks,"[""chloro"", ""chloride"", ""chlorine"", ""chlorinated""]","[Cl;X0,X1]"
+halide_br,specific,all tasks,"[""bromo"", ""bromide"", ""bromine"", ""brominated""]","[Br;X0,X1]"
+halide_i,specific,all tasks,"[""iodo"", ""iodide"", ""iodine"", ""iodinated""]","[I;X0,X1]"
+vinyl,specific,all tasks,"[""alkene"", ""vinyl"", ""olefin"", ""ethylene""]",[CX3]=[CX3]
+alkyne,specific,all tasks,"[""alkyne"", ""acetylene""]",[CX2]#[CX2]
+phenyl,specific,all tasks,"[""phenyl"", ""benzene"", ""benzene ring"", ""benzyl"", ""benzo""]",c1ccccc1
+naphthalene,specific,all tasks,"[""naphthalene"", ""naphthyl"", ""naphtho""]",c1ccc2ccccc2c1
+pyridine,specific,all tasks,"[""pyridine"", ""pyridyl"", ""pyridinyl""]",c1ccncc1
+pyrimidine,specific,all tasks,"[""pyrimidine"", ""pyrimidinyl""]",c1cncnc1
+pyrazine,specific,all tasks,"[""pyrazine""]",c1cnccn1
+pyridazine,specific,all tasks,"[""pyridazine""]",c1ccnnc1
+pyrrole,specific,all tasks,"[""pyrrole"", ""pyrrolyl""]",c1cc[n]c1
+pyrazole,specific,all tasks,"[""pyrazole""]",c1cc[n]n1
+imidazole,specific,all tasks,"[""imidazole"", ""imidazolyl""]",c1c[n]cn1
+triazole,specific,all tasks,"[""triazole""]","[$(c1nc[n]n1),$(c1cn[n]n1),$(c1nn[n]n1)]"
+tetrazole,specific,all tasks,"[""tetrazole""]",c1nnn[n]1
+furan,specific,all tasks,"[""furan"", ""furyl"", ""furanyl"", ""furo""]",c1ccoc1
+thiophene,specific,all tasks,"[""thiophene"", ""thienyl"", ""thiophenyl"", ""thieno""]",c1ccsc1
+oxazole,specific,all tasks,"[""oxazole""]",c1ocnc1
+isoxazole,specific,all tasks,"[""isoxazole""]",c1conc1
+thiazole,specific,all tasks,"[""thiazole""]",c1scnc1
+isothiazole,specific,all tasks,"[""isothiazole""]",c1ccsn1
+indole,specific,all tasks,"[""indole"", ""indolyl"", ""indolo""]",c1ccc2[n]ccc2c1
+benzofuran,specific,all tasks,"[""benzofuran""]",c1ccc2occc2c1
+benzothiophene,specific,all tasks,"[""benzothiophene""]",c1ccc2sccc2c1
+benzimidazole,specific,all tasks,"[""benzimidazole""]",c1ccc2[n]cnc2c1
+benzoxazole,specific,all tasks,"[""benzoxazole""]",c1ccc2ocnc2c1
+benzothiazole,specific,all tasks,"[""benzothiazole""]",c1ccc2scnc2c1
+quinoline,specific,all tasks,"[""quinoline"", ""quinolyl"", ""quinolinyl""]",c1ccc2ncccc2c1
+isoquinoline,specific,all tasks,"[""isoquinoline""]",c1ccc2cnccc2c1
+quinazoline,specific,all tasks,"[""quinazoline""]",c1ccc2ncncc2c1
+purine,specific,all tasks,"[""purine""]",c1ncc2nc[n]c2n1
+carbazole,specific,all tasks,"[""carbazole""]",c1ccc2c(c1)[n]c1ccccc12
+coumarin,specific,all tasks,"[""coumarin""]",O=c1ccc2ccccc2o1
+piperidine,specific,all tasks,"[""piperidine"", ""piperidinyl""]",[NX3]1[CX4][CX4][CX4][CX4][CX4]1
+piperazine,specific,all tasks,"[""piperazine""]",[NX3]1[CX4][CX4][NX3][CX4][CX4]1
+morpholine,specific,all tasks,"[""morpholine"", ""morpholino"", ""morpholinyl""]",[OX2]1[CX4][CX4][NX3][CX4][CX4]1
+pyrrolidine,specific,all tasks,"[""pyrrolidine"", ""pyrrolidinyl""]",[NX3]1[CX4][CX4][CX4][CX4]1
+tetrahydrofuran,specific,all tasks,"[""tetrahydrofuran"", ""oxolane""]",[OX2]1[CX4][CX4][CX4][CX4]1
+tetrahydropyran,specific,all tasks,"[""tetrahydropyran"", ""oxane""]",[OX2]1[CX4][CX4][CX4][CX4][CX4]1
+aziridine,specific,all tasks,"[""aziridine""]",[NX3]1[CX4][CX4]1
+oxetane,specific,all tasks,"[""oxetane""]",[OX2]1[CX4][CX4][CX4]1
+cyclopropane,specific,all tasks,"[""cyclopropane"", ""cyclopropyl""]",[CX4]1[CX4][CX4]1
+cyclopentane,specific,all tasks,"[""cyclopentane"", ""cyclopentyl""]",[CX4]1[CX4][CX4][CX4][CX4]1
+cyclohexane,specific,all tasks,"[""cyclohexane"", ""cyclohexyl""]",[CX4]1[CX4][CX4][CX4][CX4][CX4]1

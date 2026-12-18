@@ -1,0 +1,9 @@
+edit,model,n,valid,success,input_scaffold,same_scaffold,joint,mean_valid_tanimoto,joint_both,flagged_joint_both
+Add,Chem-R,500,490,433,498,369,316,0.700444,298,142
+Add,Chem-R-Faithful,500,495,465,498,364,341,0.727106,298,7
+Del,Chem-R,500,480,456,498,155,150,0.608406,145,46
+Del,Chem-R-Faithful,500,486,469,498,155,152,0.619013,145,3
+Sub,Chem-R,500,497,336,500,492,336,0.752096,329,92
+Sub,Chem-R-Faithful,500,499,340,500,491,340,0.751983,329,23
+all,Chem-R,1500,1467,1225,1496,1016,802,0.687829,772,280
+all,Chem-R-Faithful,1500,1480,1274,1496,1010,833,0.699998,772,33

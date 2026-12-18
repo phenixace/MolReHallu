@@ -1,0 +1,7 @@
+model,task,stratum,n,draft_flips,fg_flips,draft_pct,draft_lo,draft_hi,fg_pct,fg_lo,fg_hi,both_flip,draft_only_flip,fg_only_flip,neither_flip,draft_minus_fg_pp,input_echo_n,reread_input_echo_n,reread_all_ref_n,single_reactant_n,classification
+Chem-R,retrosynthesis,single_span,369,51,10,13.821138,10.670974,17.716819,2.710027,1.478566,4.915964,4,47,6,312,11.111111,359,359,369,355,original
+Chem-R,retrosynthesis,distributed,949,167,36,17.597471,15.306707,20.149502,3.793467,2.752538,5.206966,27,140,9,773,13.804004,909,910,949,0,original
+Chem-R,retrosynthesis,incomplete,871,104,70,11.940299,9.952212,14.262628,8.036739,6.410118,10.031885,25,79,45,722,3.903559,845,845,183,205,original
+Chem-R-Faithful,retrosynthesis,single_span,664,267,10,40.210843,36.547999,43.986304,1.506024,0.820063,2.749865,6,261,4,393,38.704819,651,651,664,624,original
+Chem-R-Faithful,retrosynthesis,distributed,1471,767,7,52.1414,49.586365,54.68528,0.475867,0.230699,0.979021,3,764,4,700,51.665534,1435,1437,1471,0,original
+Chem-R-Faithful,retrosynthesis,incomplete,329,119,6,36.170213,31.165377,41.494279,1.823708,0.838435,3.921026,3,116,3,207,34.346505,324,324,57,23,original

@@ -1,0 +1,11 @@
+{
+  "structural_patterns": {
+    "B": "[#5]",
+    "original": "[BX3]([OX2H,OX1-])[OX2H,OX1-]",
+    "acid_like": "[#6]~[BX3]([OX2H,OX1-])[OX2H,OX1-]",
+    "ester_like": "[#6]~[BX3]([OX2]~[#6])[OX2]~[#6]",
+    "N_neighbor": "[#5]~[#7]",
+    "four_coordinate": "[#5X4]"
+  },
+  "broad_mention_or_original_alias": "\\b(?:boron[a-z]*|boran[a-z]*|borox[a-z]*|bpin|bcat|bodipy)\\b"
+}

@@ -1,0 +1,36 @@
+{
+  "model": "ChemDFM-R",
+  "checkpoint": "d428014430af2a303687b1cd33c073d84bd20f0b",
+  "template": "cd8e9439f0570856fd70470bf8889ebd8b5d1107207f67a5efb46e342330527f",
+  "torch": "2.11.0+cu129",
+  "transformers": "5.9.0",
+  "device": "NVIDIA B200",
+  "examples": [
+    [
+      "cap2mol",
+      "53239731"
+    ],
+    [
+      "cap2mol",
+      "69527"
+    ],
+    [
+      "mol2cap",
+      "5471966"
+    ],
+    [
+      "retrosynthesis",
+      "uspto_test_31"
+    ]
+  ],
+  "classes": [
+    "SMILES_frag",
+    "FG_word",
+    "position_digit",
+    "other_word",
+    "punct",
+    "space"
+  ],
+  "n_input": 16107,
+  "max_tokens": 6400
+}

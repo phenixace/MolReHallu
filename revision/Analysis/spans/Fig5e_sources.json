@@ -1,0 +1,10 @@
+{
+  "rdkit": "2026.03.1",
+  "sha256": {
+    "eval/cot_drift.py": "9dab3d8320c0ab24c06fc853ab717d8574bb79a73f51be2f3233222026faf277",
+    "data/responses/Chem-R/retrosynthesis/output.json.gz": "fe7c9e3856334bff8129cb3185e72491ad87756ea381b3b526e1065cb71ff562",
+    "data/raw/drift_Chem-R.json": "7ebb88afe279a854e6a3d81e72a8a6cb34efb82a5312c9cfa86b6f8aeb19afe6",
+    "data/responses/Chem-R-Faithful/retrosynthesis/output.json.gz": "aa889e5fe27eda73ba7818ee25f04dc7003f9975a1aecf40def7d6b0c02090c0",
+    "data/raw/drift_Chem-R-Faithful.json": "42da6f8a82cb9c1e44b568cc9037538f16003156a8e9c4e69d8d2866d96b2e3c"
+  }
+}

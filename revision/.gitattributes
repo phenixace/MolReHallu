@@ -1,0 +1,6 @@
+# The published SHA-256 digests cover exact bytes, including original line endings.
+* -text
+*.xlsx binary
+*.pdf binary
+*.csv -diff
+*.jsonl -diff

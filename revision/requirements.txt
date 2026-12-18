@@ -1,0 +1,9 @@
+# Tested with Python 3.13. The CPU build of torch suffices.
+numpy==2.4.4
+pandas==3.0.2
+openpyxl==3.1.5
+rdkit==2026.3.1
+pyarrow==24.0.0
+tqdm==4.67.3
+torch==2.15.0
+matplotlib==3.10.9

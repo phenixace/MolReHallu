@@ -2,6 +2,12 @@
 
 Official Repository of Paper "Chemical Chain-of-Thought Functions as a Hallucination-Prone Molecular Scratchpad".
 
+**Revised article · [v1.1.0](https://github.com/phenixace/MolReHallu/tree/v1.1.0)**
+Use the [revision index](revision/README.md) for the revised figure panels, ten workbooks,
+per-prediction checks and blinded assessment protocol. Run `python revision/verify.py --full`
+from this directory to check the archived results. The original `figures/` and
+`data/source_data.xlsx` remain available for comparisons with the initial release.
+
 In this paper, we made reasoning hallucination in chemical reasoning models structurally checkable. A chemical
 chain-of-thought states functional-group claims that can be decided against the molecular graph,
 so the rationale can be audited claim by claim rather than judged as fluent text.

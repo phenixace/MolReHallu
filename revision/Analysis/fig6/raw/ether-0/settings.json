@@ -1,0 +1,34 @@
+{
+  "model": "ether-0",
+  "checkpoint": "d2155a6a6c992d0da6f6c49234f0a7cb4d780e94",
+  "template": "dcf5caa238b38dd541ac6b0df75b70e5481e9e0c4c74c997151150d5bc23ed66",
+  "torch": "2.11.0+cu129",
+  "transformers": "5.9.0",
+  "device": "NVIDIA B200",
+  "examples": [
+    [
+      "cap2mol",
+      "5780"
+    ],
+    [
+      "cap2mol",
+      "73271"
+    ],
+    [
+      "retrosynthesis",
+      "uspto_test_76"
+    ]
+  ],
+  "classes": [
+    "SMILES_frag",
+    "FG_word",
+    "position_digit",
+    "other_word",
+    "punct",
+    "space"
+  ],
+  "n_input": 16107,
+  "max_tokens": 6400,
+  "tokenizer_json_sha256": "6396233c0e3e593eb1c4b2dc2e4ec1a8bdb88bf7747c36175b14011b95125508",
+  "native_json": true
+}

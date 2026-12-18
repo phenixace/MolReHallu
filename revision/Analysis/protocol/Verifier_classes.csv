@@ -1,0 +1,10 @@
+molecular_class,scope,aliases_json,min_rings,requires_N,inactive_hints_json
+steroid,cap2mol,"[""steroid"", ""pregnane"", ""androstane"", ""estrane"", ""cholest""]",4,False,"{""min_carbons"": 17}"
+sugar,cap2mol,"[""saccharide"", ""sugar"", ""glucose"", ""galactose"", ""glycosyl"", ""glycoside""]",,False,"{""min_oxygens"": 3}"
+amino_acid,cap2mol,"[""amino acid"", ""alanine"", ""glycine"", ""valine"", ""leucine""]",,True,"{""requires_O"": true}"
+nucleotide,cap2mol,"[""nucleotide"", ""nucleoside"", ""adenine"", ""guanine"", ""purine""]",,True,"{""requires_P"": true}"
+fatty_acid,cap2mol,"[""fatty acid"", ""long-chain"", ""oleic"", ""palmitic"", ""stearic""]",,False,"{""min_carbons"": 8}"
+alkaloid,cap2mol,"[""alkaloid""]",2,True,{}
+peptide,cap2mol,"[""peptide"", ""dipeptide"", ""tripeptide""]",,True,"{""requires_O"": true}"
+terpene,cap2mol,"[""terpene"", ""terpenoid"", ""monoterpene"", ""sesquiterpene""]",,False,"{""min_carbons"": 10}"
+flavonoid,cap2mol,"[""flavonoid"", ""flavone"", ""isoflavone"", ""catechin""]",3,False,{}

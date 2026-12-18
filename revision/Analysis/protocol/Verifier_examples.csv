@@ -1,0 +1,11 @@
+phrase,category,structure_SMILES,text_match,query_match,flag_if_only_evidence,interpretation
+phenol,hydroxyl,Oc1ccccc1,1,1,0,Phenol contains a hydroxyl group.
+phenol,hydroxyl,CCO,1,1,0,Ethanol also passes the broad query. The rule cannot establish phenol identity.
+phenol,hydroxyl,COC,1,0,1,Dimethyl ether lacks a hydroxyl group.
+boronic acid,boronic_acid,CB(O)O,1,1,0,Methylboronic acid satisfies the query.
+boronate,boronic_acid,CC1(C)OB(C)OC1(C)C,1,0,1,An ester can be missed because neither ester oxygen bears hydrogen or a negative charge.
+boronic acid,boronic_acid,OB(O)O,1,1,0,The query accepts boric acid because it does not require a carbon neighbour.
+boronate,boronic_acid,C[B-](O)(O)O,1,0,1,Tetracoordinate boron does not satisfy the tricoordinate query.
+there is no ester,ester,CCO,1,0,1,The original mention rule does not resolve negation.
+esters,ester,CC(=O)OC,1,1,0,Plural forms are recognized.
+together,ether,COC,0,1,0,Letter boundaries suppress the substring match.

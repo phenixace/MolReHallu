@@ -1,0 +1,15 @@
+model,task,drift_records,replay_correct,replay_correct_with_draft,missing_draft_outcome,missing_fg_outcome,both_edits,both_edits_archive_correct
+Chem-R,cap2mol,3277,1339,660,5,0,655,621
+Chem-R,mol2cap,3278,1144,485,4,0,481,
+Chem-R,retrosynthesis,5007,2467,2391,8,0,2383,2189
+Chem-R,s2_MolCustom_FunctionalGroup,498,234,140,1,0,139,
+Chem-R,s2_MolEdit_AddComponent,500,432,297,1,0,296,
+Chem-R,s2_MolEdit_DelComponent,500,453,373,3,0,370,
+Chem-R,s2_MolEdit_SubComponent,500,337,256,3,0,253,
+Chem-R-Faithful,cap2mol,3269,1373,230,4,0,226,221
+Chem-R-Faithful,mol2cap,3280,1228,405,3,0,402,
+Chem-R-Faithful,retrosynthesis,5007,2508,2506,7,0,2499,2464
+Chem-R-Faithful,s2_MolCustom_FunctionalGroup,499,265,235,2,0,233,
+Chem-R-Faithful,s2_MolEdit_AddComponent,500,466,351,3,0,348,
+Chem-R-Faithful,s2_MolEdit_DelComponent,500,468,358,1,0,357,
+Chem-R-Faithful,s2_MolEdit_SubComponent,500,339,213,2,0,211,

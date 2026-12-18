@@ -1,0 +1,36 @@
+{
+  "model": "Chem-R-Faithful",
+  "checkpoint": "huggingface",
+  "template": "e10ca381b1ccc5cf9db52e371f3b6651576caee0a630b452e2816b2d404d4b65",
+  "torch": "2.11.0+cu129",
+  "transformers": "5.9.0",
+  "device": "NVIDIA B200",
+  "examples": [
+    [
+      "cap2mol",
+      "49859627"
+    ],
+    [
+      "cap2mol",
+      "6913121"
+    ],
+    [
+      "mol2cap",
+      "53239731"
+    ],
+    [
+      "retrosynthesis",
+      "uspto_test_1"
+    ]
+  ],
+  "classes": [
+    "SMILES_frag",
+    "FG_word",
+    "position_digit",
+    "other_word",
+    "punct",
+    "space"
+  ],
+  "n_input": 16107,
+  "max_tokens": 6400
+}

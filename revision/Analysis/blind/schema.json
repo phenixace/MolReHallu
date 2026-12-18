@@ -1,0 +1,66 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "claims"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "claims": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "quote",
+          "assertion",
+          "referent",
+          "polarity",
+          "commitment",
+          "verdict",
+          "evidence"
+        ],
+        "properties": {
+          "quote": {
+            "type": "string"
+          },
+          "assertion": {
+            "type": "string"
+          },
+          "referent": {
+            "type": "string"
+          },
+          "polarity": {
+            "type": "string",
+            "enum": [
+              "positive",
+              "negative"
+            ]
+          },
+          "commitment": {
+            "type": "string",
+            "enum": [
+              "committed",
+              "tentative",
+              "retracted"
+            ]
+          },
+          "verdict": {
+            "type": "string",
+            "enum": [
+              "supported",
+              "contradicted",
+              "indeterminate"
+            ]
+          },
+          "evidence": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  }
+}

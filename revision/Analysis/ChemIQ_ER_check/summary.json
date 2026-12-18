@@ -1,0 +1,84 @@
+{
+  "archive_sha256": "6c12e8543b2b0f09dccd13f019025abcf5f31c52e3ccc76ef380dc2e0ba37082",
+  "rdkit": "2026.03.1",
+  "all": {
+    "Chem-R": {
+      "n": 72,
+      "with_trace": 72,
+      "matched": 17,
+      "flagged": 26,
+      "pct": 36.1
+    },
+    "Chem-R-Faithful": {
+      "n": 72,
+      "with_trace": 72,
+      "matched": 17,
+      "flagged": 8,
+      "pct": 11.1
+    }
+  },
+  "canonical": {
+    "Chem-R": {
+      "n": 36,
+      "with_trace": 36,
+      "matched": 14,
+      "flagged": 11,
+      "pct": 30.6
+    },
+    "Chem-R-Faithful": {
+      "n": 36,
+      "with_trace": 36,
+      "matched": 15,
+      "flagged": 3,
+      "pct": 8.3
+    }
+  },
+  "randomized": {
+    "Chem-R": {
+      "n": 36,
+      "with_trace": 36,
+      "matched": 3,
+      "flagged": 15,
+      "pct": 41.7
+    },
+    "Chem-R-Faithful": {
+      "n": 36,
+      "with_trace": 36,
+      "matched": 2,
+      "flagged": 5,
+      "pct": 13.9
+    }
+  },
+  "both_correct": {
+    "Chem-R": {
+      "n": 15,
+      "with_trace": 15,
+      "matched": 15,
+      "flagged": 5,
+      "pct": 33.3
+    },
+    "Chem-R-Faithful": {
+      "n": 15,
+      "with_trace": 15,
+      "matched": 15,
+      "flagged": 0,
+      "pct": 0.0
+    }
+  },
+  "both_valid": {
+    "Chem-R": {
+      "n": 65,
+      "with_trace": 65,
+      "matched": 17,
+      "flagged": 23,
+      "pct": 35.4
+    },
+    "Chem-R-Faithful": {
+      "n": 65,
+      "with_trace": 65,
+      "matched": 17,
+      "flagged": 6,
+      "pct": 9.2
+    }
+  }
+}

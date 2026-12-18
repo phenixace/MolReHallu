@@ -1,0 +1,23 @@
+{
+  "n": 15763,
+  "gradient_sample": 1500,
+  "gradients": 1503,
+  "skipped": {
+    "format": 280,
+    "long": 64
+  },
+  "examples": [
+    [
+      "cap2mol",
+      "5780"
+    ],
+    [
+      "cap2mol",
+      "73271"
+    ],
+    [
+      "retrosynthesis",
+      "uspto_test_76"
+    ]
+  ]
+}

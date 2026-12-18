@@ -1,0 +1,19 @@
+{
+  "samples": 160,
+  "pairs": 80,
+  "s2_subtasks": 9,
+  "disjoint_from_calibration": true,
+  "release_record_exact_matches": 160,
+  "model": "gpt-6.2-astra",
+  "effort": "medium",
+  "endpoint": "https://api.openai.com/v1/responses",
+  "sha256": {
+    "blind.jsonl": "dadf0b279226cf6ffdb3434fccfec95f80de0bd46c6cc1ef552e10207622b273",
+    "protocol.txt": "a77a5574948c869093dc0f6e8ad5ed25d9e5b9c8c23034c48ed0980f8562ff5b",
+    "schema.json": "12c6df4dcf32acb2251fb05773914a6bdf4774a755ef3fb7136bc18ef001cab2",
+    "analysis_plan.md": "57e357a927f2ad775336c0f4c0496e19287de24b473dc4b461723e07abc7f9c2",
+    "source/formal80_source_ids.jsonl": "93bf7c4fe30409753732345949676e4d0ef953a98d71c007c2dfe33589162022",
+    "source/formal80_original_responses.jsonl": "2c6deca915900214a0324e1ebe2a2deba0c7180b2c41c3e81aef71ae587f5001",
+    "source/sealed_key.jsonl": "1baa03ba2154bdecb351fbb90bd8ab01627db101450718ae6a7f8a975f632d97"
+  }
+}

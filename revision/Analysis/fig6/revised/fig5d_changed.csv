@@ -1,0 +1,3 @@
+model,task,id,first_word_hit,full_answer_hit,valid_full_answer
+Chem-R,s2_MolCustom_BondNum,s2_MolCustom_BondNum_409,1,0,0
+Chem-R-Faithful,s2_MolCustom_AtomNum,s2_MolCustom_AtomNum_230,1,0,0

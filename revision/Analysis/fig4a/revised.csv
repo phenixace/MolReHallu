@@ -1,0 +1,7 @@
+model,operation,n,mean,plotted
+Chem-R,d_wrong_cot,924,-0.0001021272902351297,-0.0001
+Chem-R,d_syn_cot,919,3.180437816678403e-05,3e-05
+Chem-R,d_wrong_input,840,-0.24505420482504048,-0.24505
+ChemDFM-R,d_wrong_cot,1297,-0.00046869603260313504,-0.00047
+ChemDFM-R,d_syn_cot,1281,-0.00021018980360839608,-0.00021
+ChemDFM-R,d_wrong_input,1199,-0.17269193651223289,-0.17269
