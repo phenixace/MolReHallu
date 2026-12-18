@@ -64,11 +64,11 @@ def draft_statistics(data):
     for model in MODELS:
         correct = [r for r in data[model] if r['base_correct'] == 1]
         drafts = [r for r in correct if r.get('n_draft', 0) > 0]
-        edits = {cond: flip_summary([r for r in drafts if r.get(cond + '_dperf') is not None], cond)
-                 for cond in DRAFT}
-        paired = [r for r in drafts if r.get('corrupt_draft_dperf') is not None
-                  and r.get('all_wrong_cot_dperf') is not None]
-        both = [flip_summary(paired, c) for c in ('all_wrong_cot', 'corrupt_draft')]
+        # The four interventions share one set of correct replays per model.
+        # Coverage (5b) counts drafts before intervention outcomes are required.
+        paired = [r for r in drafts if all(r.get(c + '_dperf') is not None for c in DRAFT)]
+        edits = {c: flip_summary(paired, c) for c in DRAFT}
+        both = [edits[c] for c in ('all_wrong_cot', 'corrupt_draft')]
         yield model, len(correct), len(drafts), edits, both
 
 
